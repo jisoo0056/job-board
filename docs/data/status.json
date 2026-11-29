@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T10:19+09:00",
+ "updated": "2026-11-29T12:04+09:00",
  "companies": {
   "__alio__": {
    "ok": true,
@@ -306,8 +306,9 @@
    "method": "static"
   },
   "OD-컴퍼니": {
-   "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.odmusical.com/community/carreers\", waiting until \"load\"\n"
+   "ok": true,
+   "count": 0,
+   "method": "static"
   },
   "KBS교향악단-사무국": {
    "ok": true,
