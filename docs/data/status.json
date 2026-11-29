@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-28T12:56+09:00",
+ "updated": "2026-11-29T10:19+09:00",
  "companies": {
   "__alio__": {
    "ok": true,
    "count": 7,
-   "total_api": 577,
+   "total_api": 575,
    "matched": [
     "국악방송",
     "세종학당재단",
@@ -242,7 +242,7 @@
   },
   "경기문화재단": {
    "ok": true,
-   "count": 0,
+   "count": 11,
    "method": "static"
   },
   "부천문화재단": {
