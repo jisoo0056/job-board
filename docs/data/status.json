@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30T10:56+09:00",
+ "updated": "2026-11-30T12:28+09:00",
  "companies": {
   "__alio__": {
    "ok": true,
    "count": 7,
-   "total_api": 584,
+   "total_api": 592,
    "matched": [
     "국악방송",
     "세종학당재단",
@@ -143,7 +143,7 @@
   },
   "아트모아": {
    "ok": true,
-   "count": 232,
+   "count": 233,
    "method": "artmore"
   },
   "LG아트센터": {
@@ -291,8 +291,9 @@
    "method": "static"
   },
   "우란문화재단": {
-   "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.jobkorea.co.kr/company/42220970/recruit\", waiting until \"load\"\n"
+   "ok": true,
+   "count": 1,
+   "method": "static"
   },
   "삼성문화재단-리움": {
    "ok": true,
