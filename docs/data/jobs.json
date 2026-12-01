@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:24+09:00",
+ "updated": "2026-12-01T19:56+09:00",
  "jobs": [
   {
    "id": "alio-306917",
@@ -11920,6 +11920,47 @@
    "detail_checked": false,
    "last_seen": "2026-12-01",
    "closed": true
+  },
+  {
+   "id": "ff74b000e0ec",
+   "company": "인천문화재단",
+   "company_id": "인천문화재단",
+   "group": "공공문화재단",
+   "title": "일반공고 제목 2026 인천아트플랫폼 작가교환 프로그램(호주, 2027년) 참여 예술가 모집 공고 2026-11-26 203 인천아트플랫폼",
+   "url": "https://www.ifac.or.kr/bbs/list.do?key=m2501152808232",
+   "type": null,
+   "tags": [],
+   "career": null,
+   "posted": "2026-11-26",
+   "deadline": null,
+   "closed_mark": false,
+   "source": "기관 홈페이지",
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "closed": false
+  },
+  {
+   "id": "artmore-95916",
+   "company": "보자르갤러리",
+   "company_id": null,
+   "group": "기타 문화예술 기관",
+   "title": "[보자르갤러리] 현대미술 갤러리 큐레이터 모집",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=95916",
+   "type": "계약직",
+   "type_detail": "계약직",
+   "tags": [],
+   "career": "경력",
+   "posted": "2026-12-01",
+   "deadline": null,
+   "region": "서울 강남구 압구정로79길 8 (청담동)",
+   "source": "아트모아",
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "closed": false
   }
  ]
 }

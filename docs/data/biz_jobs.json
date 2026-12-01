@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-01T18:39+09:00",
+ "updated": "2026-12-01T20:12+09:00",
  "sources": {
   "사람인": {
    "ok": true,
-   "count": 591
+   "count": 671
   },
   "네이버 채용": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "토스 채용": {
    "ok": true,
-   "count": 491
+   "count": 490
   }
  },
  "targets": [
@@ -1251,7 +1251,7 @@
    "initial": true,
    "requirements": "· 경영기획, 전략기획, 사업기획 등 관련 분야 경력 4년 이상인 분\n· 뷰티, 화장품, 소비재 또는 이커머스 산업 경험이 있는 분\n· 사업계획, 예산, KPI, 손익 등 경영기획 전반을 이해하고 실무로 다뤄본 분\n· ChatGPT, Claude, Gemini 등 생성형 AI와 자동화 도구를 일상 업무에 능숙하게 쓰는 분\n· 복잡하고 흩어진 정보를 구조화해 양식, 프로세스, 체계로 설계해 본 분\n· 데이터를 직접 수집·정리·분석해 의사결정용 리포트로 만들어 본 분\n· (Excel, Google Sheets 고급 활용 필수)\n· 경영진과 실무자 사이에서 핵심을 짧고 정확하게 전달하고, 서로 다른 입장을 조율할 수 있는 분\n· 경영 정보를 다루는 자리에 맞는 높은 책임감과 기밀 유지 의식을 갖춘 분",
    "req_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -1674,7 +1674,7 @@
    "initial": true,
    "requirements": "· HR 관련 업무\n· 5년 이상\n· 의 경험\n· 평가 또는 HRM 제도를 직접 기획하고 운영해 본 경험\n· HR 프로그램을 단순 운영하는 수준을 넘어 직접 기획하고 실행해 본 경험\n· 조직과 사람의 문제를 구조적으로 분석하고 대안을 제시할 수 있는 분\n· 다양한 이해관계자 및 리더와 원활하게 Communication 할 수 있는 분\n· 정답이 명확하지 않은 문제에 대해 가설을 세우고 실행하며 개선할 수 있는 분\n· 새로운 Technology와 AI를 업무에 적극적으로 활용하는 분\n· [이런 분이면 더욱 좋습니다!]\n· 성장에 미친 듯이 목말라 있는 분\n· HR의 특정 영역에만 머무르지 않고",
    "req_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -2036,6 +2036,36 @@
    "closed": false
   },
   {
+   "id": "saramin-55241819",
+   "company": "(주)데이원컴퍼니",
+   "title": "[제로베이스] 사업·상품 기획 매니저",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55241819",
+   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55241819&rec_seq=0",
+   "career": "경력",
+   "career_detail": "경력3년↑",
+   "education": "학력무관",
+   "emp_type": "정규직",
+   "location": "서울 강남구",
+   "deadline": null,
+   "always_open": true,
+   "source": "사람인",
+   "jobs": [
+    "경영전략·경영기획"
+   ],
+   "target": null,
+   "target_cat": null,
+   "wish": null,
+   "wish_roles": [],
+   "headhunter": false,
+   "intern": false,
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "requirements": null,
+   "req_checked": true,
+   "last_seen": "2026-12-01",
+   "closed": false
+  },
+  {
    "id": "saramin-55247182",
    "company": "아주메디칼(주)",
    "title": "아주메디칼(주) 제조혁신팀장 경력사원 모집",
@@ -2062,8 +2092,8 @@
    "initial": true,
    "requirements": null,
    "req_checked": true,
-   "last_seen": "2026-11-26",
-   "closed": true
+   "last_seen": "2026-12-01",
+   "closed": false
   },
   {
    "id": "saramin-55250543",
@@ -2153,7 +2183,7 @@
    "initial": false,
    "requirements": "· 경력 3년 이상\n· 대학교졸업(4년)이상",
    "req_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -2301,9 +2331,9 @@
    "intern": false,
    "first_seen": "2026-11-26",
    "initial": true,
-   "requirements": null,
-   "req_checked": false,
-   "last_seen": "2026-11-26",
+   "requirements": "· 학력 : 무관\n· 법인 경영컨설팅 정책자금 기업금융 기업인증 바우처사업(신입&경력)\n· 기업지원팀 3명\n· 담당업무\n· 주요업무\n· 지원자격\n· 경력 : 무관\n· 신입도 지원 가능\n· , 매니저, 지점장급)\n· ㆍ기타 필수 사항",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -2483,7 +2513,7 @@
    "initial": true,
    "requirements": "· 경력 무관 (신입 지원 가능)\n· 고등학교졸업이상\n·  고객 응대 커뮤니케이션이 좋으신 분\n·  기본 문서작성 도구 활용 가능하신 분\n·  문의 내용을 정확히 정리할 수 있는 분\n·  일정·우선순위 관리에 강하신 분\n·  팀과 원활히 협업하실 수 있는 분",
    "req_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -2809,8 +2839,8 @@
    "initial": true,
    "requirements": null,
    "req_checked": true,
-   "last_seen": "2026-11-26",
-   "closed": true
+   "last_seen": "2026-12-01",
+   "closed": false
   },
   {
    "id": "saramin-55310921",
@@ -3142,8 +3172,8 @@
    "initial": true,
    "requirements": "·   물류 플래닝 및 운영 관리 경력 8년 이상인 분\n·   피킹·패킹·소팅 등 창고 내부 공정을 직접 분석·개선하고, 운영 시나리오 설계부터 실행까지 연결해 본 경험이 있는 분\n·   물동량 변화에 따라 공정 재설계·인력 재배치·CAPA 산정 등 운영 의사결정을 리딩한 경험이 있는 분\n·   주문량·AOV·KPI 등 데이터를 기반으로 운영 전략을 수립·변경해 본 경험이 있는 분\n·   3PL 운영 관리, WMS 구축/고도화 또는 물류 자동화 설비 도입 프로젝트를 직접 리딩해 본 분",
    "req_checked": true,
-   "last_seen": "2026-11-26",
-   "closed": true
+   "last_seen": "2026-12-01",
+   "closed": false
   },
   {
    "id": "saramin-55325666",
@@ -4602,7 +4632,7 @@
    "education": "대졸↑",
    "emp_type": "정규직",
    "location": "서울 서초구",
-   "deadline": "2026-11-27",
+   "deadline": "2026-12-11",
    "always_open": false,
    "source": "사람인",
    "jobs": [
@@ -4618,8 +4648,8 @@
    "initial": true,
    "requirements": "· 경력 3년 이상 ~ 7년 이하\n· 대학교졸업(4년)이상\n·  SAP 유지보수 및 운영(SD/LE)\n· SAP ABAP 개발",
    "req_checked": true,
-   "last_seen": "2026-11-26",
-   "closed": true
+   "last_seen": "2026-12-01",
+   "closed": false
   },
   {
    "id": "saramin-55393782",
@@ -4678,7 +4708,7 @@
    "initial": true,
    "requirements": "· 영업기획, 영업전략, 사업기획, 영업운영 등 관련 경력 5년 이상인 분\n· 영업 성과 및 목표 달성 현황을 분석하고, 실행 가능한 개선 과제를 수립해 본 경험이 있는 분\n· 영업 퍼널 등 데이터를 직접 분석하여 개선 방향을 제시해 본 경험이 있는 분\n· 제휴·영업 채널의 운영 현황을 파악하고 성과 개선을 위한 실행 계획을 수립할 수 있는 분",
    "req_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -4738,7 +4768,7 @@
    "initial": true,
    "requirements": "· 사업기획, 사업개발 관련 분야에서 5년 이상의 경험\r\n· 사업계획 수립, 손익·비용 관리 경험\r\n· 데이터를 직접 분석하여 사업 인사이트를 도출하고, 의사결정을 주도한 경험\r\n· 전략 수립에 그치지 않고, 실행의 마지막 단계까지 오너십을 갖고 완수한 경험",
    "req_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -4852,10 +4882,10 @@
    "intern": false,
    "first_seen": "2026-11-26",
    "initial": true,
-   "requirements": null,
-   "req_checked": false,
-   "last_seen": "2026-11-26",
-   "closed": true
+   "requirements": "· 경력 무관 (신입 지원 가능)\n· 학력무관\n· 팀 협업 능력이 뛰어난 분 환영해요\n· 분석 및 문제 해결 능력 보유자에요\n· 확고한 의사소통 능력 필요해요\n· 고객 중심의 서비스 마인드 필요해요",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
+   "closed": false
   },
   {
    "id": "saramin-55404413",
@@ -5665,7 +5695,7 @@
    "initial": true,
    "requirements": "· 경력 3년 이상 ~ 20년 이하\n· 대학교졸업(4년)이상\n· [POSITION] 전략컨설턴트 (컨설팅·사업전략/기획업무지원)\n· ● 담당 업무\n·  공공기관 ISP·BPR·ISMP·AX(AI 전환) 컨설팅 수행 (현황 분석, 개선과제 도출, 목표모델 설계)\n·  정보화 전략 및 중장기 로드맵 설계, 단계별 이행계획 수립 및 산출물 작성\n·  회사의 경영전략과 부합하는 사업전략수립 지원 및 사업기획 업무 지원\n·  사업 제안(RFP 분석, 제안 전략 수립) 및 경영진 보고\n· ● 자격 요건\n·  ISP·ISMP·BPR 등 IT 컨설팅 수행 경력 3년 이상과 사업전략·사업기획 업무 경험이 있는 분\n·  회사의 경영전략을 이해하고 사업전략·사업기획으로 구체화할 수 있는 역량\n·  공공기관 SI/SM, IT 산업 분야에 대한 이해",
    "req_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -6729,7 +6759,7 @@
    "education": "학력무관",
    "emp_type": "정규직",
    "location": "서울 강남구",
-   "deadline": "2026-11-30",
+   "deadline": "2026-12-29",
    "always_open": false,
    "source": "사람인",
    "jobs": [
@@ -6745,8 +6775,8 @@
    "initial": true,
    "requirements": null,
    "req_checked": true,
-   "last_seen": "2026-11-26",
-   "closed": true
+   "last_seen": "2026-12-01",
+   "closed": false
   },
   {
    "id": "saramin-55441915",
@@ -7046,36 +7076,6 @@
    "first_seen": "2026-11-26",
    "initial": true,
    "requirements": "· 경력 무관\n· 대학졸업(2,3년)이상",
-   "req_checked": true,
-   "last_seen": "2026-12-01",
-   "closed": false
-  },
-  {
-   "id": "saramin-55451287",
-   "company": "하이온넷(주)",
-   "title": "하이온넷(주) H.R 인사관리 총괄 업무 담당자 모집 [정규직]",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55451287",
-   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55451287&rec_seq=0",
-   "career": "경력",
-   "career_detail": "경력 3~7년",
-   "education": "초대졸↑",
-   "emp_type": "정규직",
-   "location": "서울 구로구",
-   "deadline": "2026-12-02",
-   "always_open": false,
-   "source": "사람인",
-   "jobs": [
-    "HR Planning"
-   ],
-   "target": null,
-   "target_cat": null,
-   "wish": null,
-   "wish_roles": [],
-   "headhunter": false,
-   "intern": false,
-   "first_seen": "2026-11-27",
-   "initial": false,
-   "requirements": "· 인사관리 총괄 담당\n· ( 00\n· 인사관리\n· 입/퇴사관리, 노무이슈관리\n· 직원 근로계약, 근태,\n· 휴가, 수습계약 등 전반관리\n· 조직문화개선\n· 급여(Payroll)\n· 더존 급여처리,원천세신고진행\n· 대보험 취득/상실처리\n· 퇴직연금(DC)형 운영관리\n· 채용계획 취합, 공고운영",
    "req_checked": true,
    "last_seen": "2026-12-01",
    "closed": false
@@ -7437,8 +7437,8 @@
    "initial": true,
    "requirements": null,
    "req_checked": true,
-   "last_seen": "2026-11-26",
-   "closed": true
+   "last_seen": "2026-12-01",
+   "closed": false
   },
   {
    "id": "saramin-55459003",
@@ -7467,8 +7467,8 @@
    "initial": true,
    "requirements": null,
    "req_checked": true,
-   "last_seen": "2026-11-26",
-   "closed": true
+   "last_seen": "2026-12-01",
+   "closed": false
   },
   {
    "id": "saramin-55459333",
@@ -7947,7 +7947,7 @@
    "initial": false,
    "requirements": null,
    "req_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -8066,8 +8066,8 @@
    "first_seen": "2026-11-26",
    "initial": true,
    "requirements": null,
-   "req_checked": false,
-   "last_seen": "2026-11-26",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -8368,7 +8368,7 @@
    "initial": true,
    "requirements": "· 경력 10년 이상\n· 대학교졸업(4년)이상\n· 인사/노무/총무/법인운영 등 유관직무 경력자\n· 주요 업무에 대한 기획,운영 경험을 보유하신 분",
    "req_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -9027,10 +9027,10 @@
    "intern": false,
    "first_seen": "2026-11-26",
    "initial": true,
-   "requirements": null,
-   "req_checked": false,
-   "last_seen": "2026-11-26",
-   "closed": true
+   "requirements": "· 신입 / 경력 3년 이상\n· 대학교졸업(4년)이상\n·  운전가능자",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
+   "closed": false
   },
   {
    "id": "saramin-55480212",
@@ -9267,6 +9267,36 @@
    "first_seen": "2026-11-26",
    "initial": true,
    "requirements": "·  정보보안 컨설팅, 보안 진단·평가 또는 정보화 전략 컨설팅 수행 경험을 보유하신 분\n·  고객 요구사항 분석 및 기술적·관리적 보안 개선 방안 도출이 가능하신 분\n·  컨설팅 보고서 및 제안서 작성, 고객 커뮤니케이션 역량을 보유하신 분\n·  아래 5개 분야 중 2개 이상의 영역에서 전문성과 실무 경험을 보유하신 분\n· 1) 취약점 진단: 서버·네트워크·DB·웹·클라우드 등 IT 환경의 취약점 분석 및 개선\n· 2) 모의해킹: 웹·모바일·API·시스템 대상 침투 테스트 및 보안 취약점 검증\n· 3) 보안 위험평가: 정보자산 식별, 보안 위험 분석, 보안 수준 진단 및 개선과제 수립\n· 4) 인증 컨설팅: ISMS-P, ISO 27001 등 정보보호 관리체계 구축 및 인증 대응\n· 5) 정보화 전략 컨설팅: ISP, IT 정보화 마스터 플랜 및 중장기 IT·보안 전략 수립",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
+   "closed": false
+  },
+  {
+   "id": "saramin-55482911",
+   "company": "(주)데이터메티카",
+   "title": "[판교/정규직] 사업 기획 매니저(팀원/사원 대리급)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55482911",
+   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55482911&rec_seq=0",
+   "career": "신입 가능",
+   "career_detail": "경력무관",
+   "education": "대졸↑",
+   "emp_type": "정규직",
+   "location": "경기 성남시 분당구",
+   "deadline": "2026-12-04",
+   "always_open": false,
+   "source": "사람인",
+   "jobs": [
+    "경영전략·경영기획"
+   ],
+   "target": null,
+   "target_cat": null,
+   "wish": null,
+   "wish_roles": [],
+   "headhunter": false,
+   "intern": false,
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "requirements": "· 신입 / 경력 (연수 무관)\n· 대학교졸업(4년)이상",
    "req_checked": true,
    "last_seen": "2026-12-01",
    "closed": false
@@ -9690,8 +9720,8 @@
    "initial": true,
    "requirements": "· 경력 3년 이상\n· 학력무관\n·  회계·세무·자금: 해당업무 경력자\n·  결산 경험이 있으신 분",
    "req_checked": true,
-   "last_seen": "2026-11-26",
-   "closed": true
+   "last_seen": "2026-12-01",
+   "closed": false
   },
   {
    "id": "saramin-55486181",
@@ -10050,7 +10080,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": true,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -10470,7 +10500,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -10620,7 +10650,7 @@
    "initial": true,
    "requirements": "· 경력 10년 이상\n· 대학교졸업(4년)이상\n·  관련 업무 경력 10년 이상\n·  글로벌 조직과의 영어 커뮤니케이션 능력 (필수)\n·  영업 또는 사업 조직의 프로세스·성과 관리 경험\n·  BPR·PI 또는 프로세스 리엔지니어링 경험\n·  변화관리 프로젝트 리딩 및 현업 정착 경험\n·  데이터 분석 기반의 문제 해결 및 개선 실행 역량\n·  불명확한 사항을 능동적으로 질문하고 확인하는 업무 태도\n·  경청과 명확한 의사소통을 통한 유관부서 협업·조율 역량\n·  리더 또는 팀장 경험 보유자",
    "req_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -10799,8 +10829,8 @@
    "first_seen": "2026-11-26",
    "initial": true,
    "requirements": null,
-   "req_checked": false,
-   "last_seen": "2026-11-26",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -10921,7 +10951,7 @@
    "initial": false,
    "requirements": "· ㆍIT 서비스 관리(ITSM/SI/SM) 프로젝트 수행 또는 운영 관리 경력 7년 이상 12년 이하\n· ㆍ대내외 SLA(서비스 수준 계약) 지표 수립, 체결 및 관리 프로세스를\n· 주도적으로 리드해 본 경험자\n· ㆍITIL 프레임워크 및 IT 프로세스 혁신(PI)에 대한 깊은 이해가 있는 자\n· ㆍ다수의 이해관계자(고객사 현업, 경영진, 개발자) 간의 이해관계를 조율할 수 있는\n· 커뮤니케이션 및 문서화(보고서 작성) 능력\n· ㆍ해외여행 결격사유가 없는 자",
    "req_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -11297,7 +11327,7 @@
    "education": "대졸↑",
    "emp_type": "정규직",
    "location": "서울 강서구",
-   "deadline": "2026-11-27",
+   "deadline": "2026-12-18",
    "always_open": false,
    "source": "사람인",
    "jobs": [
@@ -11313,8 +11343,8 @@
    "initial": true,
    "requirements": null,
    "req_checked": true,
-   "last_seen": "2026-11-26",
-   "closed": true
+   "last_seen": "2026-12-01",
+   "closed": false
   },
   {
    "id": "saramin-55506302",
@@ -11343,7 +11373,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -11401,10 +11431,10 @@
    "intern": false,
    "first_seen": "2026-11-26",
    "initial": true,
-   "requirements": null,
-   "req_checked": false,
-   "last_seen": "2026-11-26",
-   "closed": true
+   "requirements": "· 경력 3년 이상\n· 학력무관\n·  IT 서비스 기획 경력 5년 이상이신 분\n·  복잡한 업무 프로세스를 논리적으로 구조화하여 화면 설계(Wirefr\n· ame) 및 문서화가 가능하신 분\n·  개발자, 디자이너, 현장 실무자 등 다양한 이해관계자와의 원활한 커뮤니케이션 스킬을 보유하신 분\n·  보고서 작성 및 PT 능력이 뛰어나신 분\n·  주도적으로 문제를 정의하고 해결책을 제시할 수 있는 분\n·  운전 가능하고 국내/해외 출장에 결격 사유가 없으신 분",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
+   "closed": false
   },
   {
    "id": "saramin-55507549",
@@ -11999,10 +12029,10 @@
    "intern": false,
    "first_seen": "2026-11-26",
    "initial": true,
-   "requirements": null,
-   "req_checked": false,
-   "last_seen": "2026-11-26",
-   "closed": true
+   "requirements": "· 경력 7년 이상\n· 대학교졸업(4년)이상\n· 전산기획 및 업무 프로세스 개선 경험 보유자\n· 제조업 기획업무 2년 이상 경험 필수\n· 📋 필수역량\n· 제조업 영업(수주)-구매-생산 등 업무 프로레스에 대한 이해 및 개선 경험\n· ERP 또는 사내시스템 및 고도화 프로젝트 경험\n· 실무 부서 및 개발 조직과의 협업 경험\n· 프로젝트 요구사항 정의 및 조율 역량",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
+   "closed": false
   },
   {
    "id": "saramin-55520902",
@@ -12179,9 +12209,9 @@
    "intern": false,
    "first_seen": "2026-11-26",
    "initial": true,
-   "requirements": null,
-   "req_checked": false,
-   "last_seen": "2026-11-26",
+   "requirements": "· 학력 : 고졸 이상\n· 신입·경력 모두 지원 가능\n· 운전면허 보유 및 운전 가능자\n· 전동공구 및 기본적인 현장장비 사용에 거부감이 없는 분\n· 고객 및 동료와 원활하게 소통할 수 있는 분\n· 새로운 장비와 기술을 배우는 데 관심이 있는 분\n· ㅇ 이런 경험이 있으면 더욱 좋습니다\n· 전기·전자·정보통신 관련 전공\n· LED 디스플레이 설치 또는 유지보수 경험\n· 전기배선·통신배선 경험\n· AV / 방송 / 영상 / 사이니지 장비 설치 경험\n· 전기전자 장비 A/S 또는 Field Service 경험",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -12360,37 +12390,7 @@
    "intern": false,
    "first_seen": "2026-11-26",
    "initial": true,
-   "requirements": null,
-   "req_checked": false,
-   "last_seen": "2026-11-26",
-   "closed": false
-  },
-  {
-   "id": "saramin-55523995",
-   "company": "(주)디어유",
-   "title": "[디어유/버블] 전략팀장 채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55523995",
-   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55523995&rec_seq=0",
-   "career": "경력",
-   "career_detail": "경력 8~12년",
-   "education": "대졸↑",
-   "emp_type": "정규직",
-   "location": "서울 강남구",
-   "deadline": "2026-12-09",
-   "always_open": false,
-   "source": "사람인",
-   "jobs": [
-    "경영전략·경영기획"
-   ],
-   "target": null,
-   "target_cat": null,
-   "wish": null,
-   "wish_roles": [],
-   "headhunter": false,
-   "intern": false,
-   "first_seen": "2026-11-27",
-   "initial": false,
-   "requirements": "· 경력 8년 이상 ~ 12년 이하\n·  전략기획/사업기획/PMO 등 관련분야 경력 8년 이상 ~ 12년 이하\n·  End-to-End 프로젝트 리딩 경험\n·  전사 cross-functional 팀 협력 경험자\n·  디지털 서비스/플랫폼 산업의 데이터 기반 의사결정 경험 보유자\n·  계약 및 분쟁·이슈 대응 경험 보유자 (법무·계약관리·소송 지원 포함)\n·  학사 학위 이상",
+   "requirements": "· 경력 5년 이상\n· 학력무관\n·  사업개발(BD), 사업제휴, 파트너십 등 관련 실무 경험이 있는 분\n·  신규 파트너를 직접 발굴하고 제휴 성사까지 주도적으로 추진할 수 있는 분\n·  대외 미팅, 비즈니스 제안 및 협상 역량을 갖춘 분\n·  적극적인 커뮤니케이션과 관계 구축 능력을 갖춘 분\n·  목표를 설정하고 실질적인 성과로 연결할 수 있는 실행력을 갖춘 분\n·  신규 파트너 발굴을 위한 외부 미팅 및 대외 활동이 주요 업무에 포함됩니다.",
    "req_checked": true,
    "last_seen": "2026-12-01",
    "closed": false
@@ -12782,8 +12782,8 @@
    "first_seen": "2026-11-26",
    "initial": true,
    "requirements": null,
-   "req_checked": false,
-   "last_seen": "2026-11-26",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -13299,7 +13299,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": true,
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -13329,7 +13329,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": true,
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -13359,7 +13359,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -13387,9 +13387,9 @@
    "intern": false,
    "first_seen": "2026-11-26",
    "initial": true,
-   "requirements": null,
-   "req_checked": false,
-   "last_seen": "2026-11-26",
+   "requirements": "· IT Director, Head of IT, CIO 등 경력 5년 이상\n· 과거 개발자 또는 시스템 엔지니어 경력 3년 이상",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -14191,6 +14191,36 @@
    "closed": false
   },
   {
+   "id": "saramin-55545028",
+   "company": "(주)지비컴퍼니",
+   "title": "[경력] 경영기획(경영관리)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55545028",
+   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55545028&rec_seq=0",
+   "career": "경력",
+   "career_detail": "경력3년↑",
+   "education": "학력무관",
+   "emp_type": "정규직",
+   "location": "서울 성동구",
+   "deadline": null,
+   "always_open": true,
+   "source": "사람인",
+   "jobs": [
+    "경영전략·경영기획"
+   ],
+   "target": null,
+   "target_cat": null,
+   "wish": null,
+   "wish_roles": [],
+   "headhunter": false,
+   "intern": false,
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "requirements": null,
+   "req_checked": true,
+   "last_seen": "2026-12-01",
+   "closed": false
+  },
+  {
    "id": "saramin-55545134",
    "company": "(주)노디너리",
    "title": "(주)노디너리 화장품 수시채용 : 경영기획본부 HR (동탄,천안)",
@@ -14307,7 +14337,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -14368,7 +14398,7 @@
    "initial": false,
    "requirements": "· 경력 3년 이상 ~ 5년 이하\n· 대학졸업(2,3년)이상\n·  인사 제도 또는 업무 프로세스 경험이 있는 분\n·  다양한 이해관계자와 원활하게 커뮤니케이션 할 수 있는 분\n·  문제를 발견하고 개선 방향을 스스로 고민할 수 있는 분\n·  남성의 경우, 병역필 또는 면제자\n·  해외여행에 결격 사유가 없는 자",
    "req_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -14458,7 +14488,7 @@
    "initial": true,
    "requirements": "· 신입 / 경력 2년 이하\n· 대학졸업(2,3년)이상\n· 보유역량: 컴퓨터활용능력 우수\n· 자격증: 전산세무2급 (국가공인)",
    "req_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -14633,6 +14663,36 @@
    "requirements": "· 신입 / 경력 1년 이상 ~ 5년 이하\n· 학력무관",
    "req_checked": true,
    "last_seen": "2026-11-30",
+   "closed": false
+  },
+  {
+   "id": "saramin-55547714",
+   "company": "(주)태드솔루션",
+   "title": "인사컨설팅 경력채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55547714",
+   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55547714&rec_seq=0",
+   "career": "경력",
+   "career_detail": "경력3년↑",
+   "education": "대졸↑",
+   "emp_type": "정규직",
+   "location": "서울 마포구",
+   "deadline": "2026-12-11",
+   "always_open": false,
+   "source": "사람인",
+   "jobs": [
+    "DX 컨설팅"
+   ],
+   "target": null,
+   "target_cat": null,
+   "wish": null,
+   "wish_roles": [],
+   "headhunter": false,
+   "intern": false,
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "requirements": "· ㆍ대졸 이상(3개월 내 졸업예정인 자 포함)\n· ㆍ인사 분야\n· 이상 경력을 지닌 자\n· ㆍ남성의 경우 병역 필\n· 인사컨설팅팀 0명\n· 담당업무 : 인사컨설팅 실무\n· 역량모델링\n· ㆍ채용, 평가, 승진, 보상 등 인사제도 조사 및 연구개발\n· ㆍ진단도구 개발\n· 인적성검사, 면접과제 등 채용도구 개발\n· 다면진단, Simulation 등 리더십 평가도구 개발\n· 조직문화 진단문항 개발",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -16119,9 +16179,9 @@
    "intern": false,
    "first_seen": "2026-11-26",
    "initial": true,
-   "requirements": null,
-   "req_checked": false,
-   "last_seen": "2026-11-26",
+   "requirements": "· 모집부문\n· 브랜드 전략기획 매니저\n· 주요업무\n· IMC 전략 방향성 및 What to Say 도출\n· 시장·고객·실적 데이터에서 브랜드별 핵심 메시지를 도출하고 전략 브리프로 문서화\n· 마케팅 예산 배분·관리 및 실행 모니터링\n· 브랜드·채널별 배분안 수립, 성과 기반 월 단위 리밸런싱, 집행 현황 점검\n· 브랜드마케팅·바이럴마케팅·CX 간 실행 방향 조율\n· 동일 메시지가 매체·바이럴·상담 접점에서 일관되게 구현되도록 기준 제시 및 갈등 조정\n· 부문 통합 성과 분석 및 개선 방향 도출\n· 매체·소재 단위 성과 전수 점검, 문의→예약→방문→결제 퍼널 정합성 관리, 리포팅\n· 자격요건",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -16573,7 +16633,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -16601,9 +16661,9 @@
    "intern": false,
    "first_seen": "2026-11-26",
    "initial": true,
-   "requirements": null,
-   "req_checked": false,
-   "last_seen": "2026-11-26",
+   "requirements": "· 경력 2년 이상\n· 대학교졸업(4년)이상",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -17024,7 +17084,7 @@
    "initial": true,
    "requirements": "· 4년제 대학교 졸업자 또는 졸업 예정자 • 새로운 분야에 도전하고 배우려는 적극적인 자세를 가진 분\n· 기본적인 문서 작성 및 컴퓨터 활용이 가능한 분\n· 원활한 의사소통과 협업이 가능한 분\n· 맡은 업무에 책임감을 가지고 적극적으로 참여할 수 있는 분",
    "req_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -18344,6 +18404,36 @@
    "closed": false
   },
   {
+   "id": "saramin-55581493",
+   "company": "(주)하이브랩",
+   "title": "[하이브랩] 콘텐츠 기획자, 마케터 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55581493",
+   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55581493&rec_seq=0",
+   "career": "신입",
+   "career_detail": "신입",
+   "education": "학력무관",
+   "emp_type": "정규직",
+   "location": "경기 성남시 분당구",
+   "deadline": "2026-12-16",
+   "always_open": false,
+   "source": "사람인",
+   "jobs": [
+    "경영전략·경영기획"
+   ],
+   "target": "HYBE",
+   "target_cat": "엔터테인먼트",
+   "wish": null,
+   "wish_roles": [],
+   "headhunter": false,
+   "intern": false,
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "requirements": "· 여러 프로젝트를 동시에 운영하고 우선순위를 조율할 수 있는 분\n· 디자이너 및 다양한 직군과 원활한 커뮤니케이션 가능하신 분\n· 책임감과 주도적인 업무 태도를 갖추신 분\n· 생성형 AI 툴에 대한 이해가 있거나 관심이 있으신 분",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
+   "closed": false
+  },
+  {
    "id": "saramin-55581496",
    "company": "(주)삼광",
    "title": "(주)삼광 AI혁신팀 채용 모집 (경력)",
@@ -18671,7 +18761,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -20053,9 +20143,9 @@
    "intern": false,
    "first_seen": "2026-11-26",
    "initial": true,
-   "requirements": null,
-   "req_checked": false,
-   "last_seen": "2026-11-26",
+   "requirements": "·  통합 브랜드 마케팅 경험 있으신 분\n·  조직 리딩 및 프로젝트 관리 경험 있으신 분\n·  유관부서 협업 커뮤니케이션에 능통하신 분\n·  데이터 기반 의사결정 가능하신 분",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -20294,9 +20384,9 @@
    "intern": false,
    "first_seen": "2026-11-26",
    "initial": true,
-   "requirements": null,
-   "req_checked": false,
-   "last_seen": "2026-11-26",
+   "requirements": "· ㆍ학력 : 전문대졸 이상 (2,3년)\n· ㆍ경력 : 8년 이상\n· ㆍ운전 필수",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -20760,7 +20850,7 @@
    "education": "대졸↑",
    "emp_type": "정규직",
    "location": "서울 서초구",
-   "deadline": "2026-11-30",
+   "deadline": "2026-12-11",
    "always_open": false,
    "source": "사람인",
    "jobs": [
@@ -20776,8 +20866,8 @@
    "initial": true,
    "requirements": "· 경력 3년 이상 ~ 7년 이하\n· 대학교졸업(4년)이상\n·  SAP 유지보수 및 운영(PP/MM)\n· SAP ABAP 개발\n· SAP IMG Setting",
    "req_checked": true,
-   "last_seen": "2026-11-26",
-   "closed": true
+   "last_seen": "2026-12-01",
+   "closed": false
   },
   {
    "id": "saramin-55597986",
@@ -21320,36 +21410,6 @@
    "req_checked": true,
    "last_seen": "2026-11-30",
    "closed": false
-  },
-  {
-   "id": "saramin-55604760",
-   "company": "콘센트릭스서비스코리아(유)",
-   "title": "GEO 컨설턴트",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55604760",
-   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55604760&rec_seq=0",
-   "career": "경력",
-   "career_detail": "경력1년↑",
-   "education": "학력무관",
-   "emp_type": "정규직",
-   "location": "서울 강남구",
-   "deadline": "2026-11-30",
-   "always_open": false,
-   "source": "사람인",
-   "jobs": [
-    "DX 컨설팅"
-   ],
-   "target": null,
-   "target_cat": null,
-   "wish": null,
-   "wish_roles": [],
-   "headhunter": false,
-   "intern": false,
-   "first_seen": "2026-11-26",
-   "initial": true,
-   "requirements": null,
-   "req_checked": false,
-   "last_seen": "2026-11-26",
-   "closed": true
   },
   {
    "id": "saramin-55604789",
@@ -21978,7 +22038,7 @@
    "initial": false,
    "requirements": null,
    "req_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -22524,8 +22584,8 @@
    "initial": true,
    "requirements": "· [공통]\n·  관련 경력 3년 이상\n·  AI, 데이터, 소프트웨어 관련 기술에 대한 이해\n·  새로운 기술을 분석하고 실제 서비스에 적용할 수 있는 분\n·  고객 및 프로젝트 구성원과 원활하게 협업할 수 있는 분\n· [AI 개발자]\n·  Python 기반 개발 경험\n·  REST API 및 Backend 서비스 개발 경험\n·  LLM 또는 생성형 AI 서비스 개발 경험\n·  RDB / NoSQL 등 데이터 저장소에 대한 이해\n·  데이터 처리 및 서비스 연계 개발 경험\n· [AI 컨설턴트]",
    "req_checked": true,
-   "last_seen": "2026-11-26",
-   "closed": true
+   "last_seen": "2026-12-01",
+   "closed": false
   },
   {
    "id": "saramin-55610480",
@@ -22945,7 +23005,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -23973,36 +24033,6 @@
    "closed": false
   },
   {
-   "id": "saramin-55622173",
-   "company": "(주)디쉐어",
-   "title": "[디쉐어] 인사총무 팀원 채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55622173",
-   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55622173&rec_seq=0",
-   "career": "경력",
-   "career_detail": "경력3년↑",
-   "education": "대졸↑",
-   "emp_type": "정규직",
-   "location": "서울 강남구",
-   "deadline": "2026-12-19",
-   "always_open": false,
-   "source": "사람인",
-   "jobs": [
-    "HR Planning"
-   ],
-   "target": null,
-   "target_cat": null,
-   "wish": null,
-   "wish_roles": [],
-   "headhunter": false,
-   "intern": false,
-   "first_seen": "2026-12-01",
-   "initial": false,
-   "requirements": "·  HR 관련 실무 경력 3년 이상 또는 이에 준하는 역량을 보유하신 분\n·  인바운드 및 아웃바운드 채용 프로세스에 대한 실무 경험이 있으신 분\n·  다양한 채용 채널을 활용하여 후보자를 발굴하고 채용을 진행한 경험이 있으신 분\n·  채용공고 작성부터 후보자 커뮤니케이션, 면접, 입사까지 채용 전 과정을 이해하고 계신 분\n·  다양한 직무의 실무자 및 경영진과 원활하게 커뮤니케이션할 수 있는 분\n·  업무의 우선순위를 스스로 판단하고 주도적으로 실행할 수 있는 분",
-   "req_checked": true,
-   "last_seen": "2026-12-01",
-   "closed": false
-  },
-  {
    "id": "saramin-55622288",
    "company": "(주)동아사이언스",
    "title": "[DX사업팀] DX 콘텐츠 마케터 채용 (사원~대리급)",
@@ -24600,8 +24630,8 @@
    "first_seen": "2026-11-26",
    "initial": true,
    "requirements": null,
-   "req_checked": false,
-   "last_seen": "2026-11-26",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -24663,7 +24693,7 @@
    "initial": true,
    "requirements": "· 경력 무관 (신입 지원 가능)\n· 학력무관, 졸업 예정자 지원가능",
    "req_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -24811,9 +24841,9 @@
    "intern": false,
    "first_seen": "2026-11-26",
    "initial": true,
-   "requirements": null,
-   "req_checked": false,
-   "last_seen": "2026-11-26",
+   "requirements": "· HR 실무 경력 5년 이상 / 인사 운영 (채용, 급여, 평가 등) 실제 업무 수행\n· 근로기준법 등 노동 관계 법령에 대한 기본적인 이해와 실무 적용 능력을 갖춘 분\n· 숫자와 데이터에 기반한 사고를 하며, 엑셀 등 오피스 툴 및 AI 활용 능력이 우수한 분\n· 다양한 부서 및 경영진과 원활하게 소통하고 의견을 조율할 수 있는 커뮤니케이션 역량을 갖춘 분",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -25652,7 +25682,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": true,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -26756,8 +26786,8 @@
    "initial": true,
    "requirements": "· 경력 13년 이상\n· 대학교졸업(4년)이상",
    "req_checked": true,
-   "last_seen": "2026-11-26",
-   "closed": true
+   "last_seen": "2026-12-01",
+   "closed": false
   },
   {
    "id": "saramin-55641587",
@@ -26936,7 +26966,7 @@
    "initial": true,
    "requirements": "· 경력 3년 이상\n· 대학교졸업(4년)이상",
    "req_checked": true,
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -27830,7 +27860,7 @@
    "initial": true,
    "requirements": "· 경력 4년 이상 ~ 7년 이하\n· 대학졸업(2,3년)이상\n·  관련 경력 4~7년 이상 (사업운영, 영업기획, 데이터 분석, 프로세스 혁신 등)\n·  Excel 및 Google Sheets를 활용한 데이터 분석·가공·관리 역량이 뛰어난 분\n·  복잡한 데이터를 구조화하고, 숫자를 기반으로 문제를 정의하고 해결할 수 있는 분\n·  반복적인 운영 업무를 직접 개선하거나 자동화한 경험이 있는 분\n·  매출·정산·재고 등 사업 운영 데이터 및 업무 프로세스에 대한 이해도가 있는 분\n·  업무 프로세스를 논리적으로 설계하고 체계적으로 문서화할 수 있는 분\n·  유관부서와 원활하게 협업하며 개선 과제를 주도적으로 실행할 수 있는 분\n·  주도적으로 업무방향을 설정하고 문제해결에 뛰어난 분",
    "req_checked": true,
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -28216,9 +28246,9 @@
    "intern": false,
    "first_seen": "2026-11-26",
    "initial": true,
-   "requirements": null,
-   "req_checked": false,
-   "last_seen": "2026-11-26",
+   "requirements": "· IT전략 및\n· 기술지원\n· 담당업무\n· 그룹사 IT전략 실현 과제를 발굴하고 필요한 기술 검토 제안 및 적용을 지원하고 적용 후 성과를 분석\n· 그룹사 업무 효율화를 위한 검토 및 프로세스 개선 제안 / 지원\n· 그룹사 커뮤니케이션 및 사내 사업부서와의 협업 및 조율\n· 그룹사 내 인프라 및 보안 솔루션(백신, VDE 등등) 운영 및 지원\n· IT기술 지원 요청 및 현장대응\n· 자격요건\n· 관련경력 5년 이상\n· 용인(연구소)/마곡(연구소) 출퇴근 가능하신 분\n· 문제 해결에 대한 자기주도적 업무 수행 역량을 보유하신 분",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -29596,7 +29626,7 @@
    "initial": true,
    "requirements": "· 경력 5년 이상\n· 대학교졸업(4년)이상\n· AX/DX\n· 이해 및 활용 역량: AI·디지털 기술을 활용해 업무를 자동화하고 실질적인 효율 개선을 추진하는 역량 보유자",
    "req_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -29777,7 +29807,7 @@
    "initial": true,
    "requirements": "·     IT 컨설팅, B2B 엔터프라이즈 솔루션 기획, 신사업 개발 등 유관 분야에서 10년 이상의 실무 경력을 보유하신 분\n·     기존 SI/SM 중심의 관행적 IT 사업 구조에 대한 비판적 시각을 바탕으로, 문제 해결 중심의 비즈니스 모델 혁신 경험을 보유하신 분\n·     복잡한 비즈니스 상황을 구조적으로 분석하고, 경영진을 대상으로 설득력 있는 전략 보고서 및 사업 계획서를 작성·보고할 수 있는 역량을 보유하신 분\n·     특정 솔루션에 편향되지 않고 전사적 Value Chain 관점에서 'Make or Buy'를 냉정하게 판단할 수 있는 객관적 분석력을 보유하신 분",
    "req_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -30705,6 +30735,36 @@
    "first_seen": "2026-11-26",
    "initial": true,
    "requirements": "· 전략컨설팅 또는 기업 전략·신사업·사업개발 분야 4년 이상 경력\n· 국내외 대학 4년제 학사 졸업, 영어 능통자\n· 프로젝트 내 독립적인 Workstream을 리드하여 분석부터 결론 및 결과물 도출까지 주도한 경험 보유\n· 주요 이해관계자와의 커뮤니케이션을 통해 핵심 이슈를 도출하고 의사결정을 지원한 경험 보유\n· 산업·시장·고객·경쟁환경 및 기업 내부역량에 대한 정량·정성 분석 역량 보유\n· 복잡한 경영 이슈를 구조화하고, 가설 기반으로 분석하여 전략적 대안을 도출할 수 있는 문제해결 역량 보유\n· PowerPoint 및 Excel을 활용한 경영진 보고자료 및 Business Case 작성 역량 보유\n· 영어 자료 분석 및 비즈니스 커뮤니케이션 역량 보유",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
+   "closed": false
+  },
+  {
+   "id": "saramin-55660667",
+   "company": "(주)리스크제로",
+   "title": "리스크제로에서 인사, 총무 팀장을 채용합니다.",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55660667",
+   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55660667&rec_seq=0",
+   "career": "경력",
+   "career_detail": "경력10년↑",
+   "education": "학력무관",
+   "emp_type": "정규직",
+   "location": "서울 성동구",
+   "deadline": "2027-01-23",
+   "always_open": false,
+   "source": "사람인",
+   "jobs": [
+    "HR Planning"
+   ],
+   "target": null,
+   "target_cat": null,
+   "wish": null,
+   "wish_roles": [],
+   "headhunter": false,
+   "intern": false,
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-01",
    "closed": false
@@ -31638,7 +31698,7 @@
    "initial": true,
    "requirements": "· 경력 1년 이상\n· 학력무관\n·  경영컨설팅 실무 경험을 보유하신 분\n·  전략기획 및 실행관리 경험이 있으신 분\n·  재무·손익 분석 역량을 갖추신 분\n·  문서작성 및 보고 역량이 우수하신 분\n·  유관부서 협업과 조율이 가능하신 분",
    "req_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -32811,36 +32871,6 @@
    "closed": false
   },
   {
-   "id": "saramin-55675191",
-   "company": "(주)위프코리아",
-   "title": "[석촌역] 위프코리아 인사·총무 Generalist 모집-경력 4-7년",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55675191",
-   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55675191&rec_seq=0",
-   "career": "경력",
-   "career_detail": "경력 4~7년",
-   "education": "학력무관",
-   "emp_type": "정규직",
-   "location": "서울 송파구",
-   "deadline": "2026-12-10",
-   "always_open": false,
-   "source": "사람인",
-   "jobs": [
-    "HR Planning"
-   ],
-   "target": null,
-   "target_cat": null,
-   "wish": null,
-   "wish_roles": [],
-   "headhunter": false,
-   "intern": false,
-   "first_seen": "2026-12-01",
-   "initial": false,
-   "requirements": null,
-   "req_checked": true,
-   "last_seen": "2026-12-01",
-   "closed": false
-  },
-  {
    "id": "saramin-55675202",
    "company": "에스크후",
    "title": "[코스닥 IT솔루션 기업] 전략기획실장(부장~이사)",
@@ -33954,7 +33984,7 @@
    "initial": false,
    "requirements": null,
    "req_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -34410,6 +34440,36 @@
    "closed": false
   },
   {
+   "id": "saramin-55682011",
+   "company": "(주)휴로틱스",
+   "title": "[경영기획본부] 재무회계 담당자 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55682011",
+   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55682011&rec_seq=0",
+   "career": "경력",
+   "career_detail": "경력 3~7년",
+   "education": "학력무관",
+   "emp_type": "정규직",
+   "location": "서울 용산구",
+   "deadline": "2026-12-26",
+   "always_open": false,
+   "source": "사람인",
+   "jobs": [
+    "경영전략·경영기획"
+   ],
+   "target": null,
+   "target_cat": null,
+   "wish": null,
+   "wish_roles": [],
+   "headhunter": false,
+   "intern": false,
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "requirements": "·  (Qualifications)\n· 기업 재무/회계 실무 경력 3년 이상 ~ 7년 이하인 분\n· 스타트업 또는 중소기업에서 결산 프로세스를 A부터 Z까지 단독 혹은 주도적으로 수행해 보신 분\n· 더존(Smart A, ICUBE) 등 ERP 활용 역량이 능숙하신 분\n· 엑셀(Excel)을 활용한 데이터 가공 및 문서 작성 능력이 우수하신 분",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
+   "closed": false
+  },
+  {
    "id": "saramin-55682045",
    "company": "닥터파인드",
    "title": "[긴급]제약 바이오 관련 전략기획 사업개발",
@@ -34590,6 +34650,36 @@
    "closed": false
   },
   {
+   "id": "saramin-55682622",
+   "company": "㈜덴티움",
+   "title": "덴티움 해외법인 HR관리(싱가포르/말레이시아)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55682622",
+   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55682622&rec_seq=0",
+   "career": "경력",
+   "career_detail": "경력 1~5년",
+   "education": "대졸↑",
+   "emp_type": "정규직",
+   "location": "경기 성남시 분당구",
+   "deadline": "2026-12-26",
+   "always_open": false,
+   "source": "사람인",
+   "jobs": [
+    "HR Planning"
+   ],
+   "target": null,
+   "target_cat": null,
+   "wish": null,
+   "wish_roles": [],
+   "headhunter": false,
+   "intern": false,
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "requirements": "· ▪ (필수)영어/중국어 어학능력 상급(싱말 유학생 지원 가능)\n· ▪ 중국, 동남아 법인 근무 가능자, 해외여행 결격 사유 없는 자\n· ▪ 경력 1년 이상 (1~5년)",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
+   "closed": false
+  },
+  {
    "id": "saramin-55682678",
    "company": "(주)엑스포럼",
    "title": "CAIO - AI · 업무혁신(AX) 담당자 채용",
@@ -34765,6 +34855,36 @@
    "first_seen": "2026-11-28",
    "initial": false,
    "requirements": "· 유관 업무 7년 이상 ~ 15년 이하\n· 대학교 4년제 졸업 이상\n· 급여 실무 전반을 독립적으로 수행 가능한자\n· 단순 급여 계산을 넘어 평가/보상(Pay-band, 연봉제 등)과 연계된 인사기획 실무 경험 보유",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
+   "closed": false
+  },
+  {
+   "id": "saramin-55686338",
+   "company": "성문전자(주)",
+   "title": "전략기획 실무자 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55686338",
+   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55686338&rec_seq=0",
+   "career": "경력",
+   "career_detail": "경력10년↑",
+   "education": "대졸↑",
+   "emp_type": "정규직",
+   "location": "경기 평택시",
+   "deadline": "2026-12-27",
+   "always_open": false,
+   "source": "사람인",
+   "jobs": [
+    "경영전략·경영기획"
+   ],
+   "target": null,
+   "target_cat": null,
+   "wish": null,
+   "wish_roles": [],
+   "headhunter": false,
+   "intern": false,
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "requirements": "· 해당 업무 경력 10년 이상\n· 대학교졸업(4년)이상",
    "req_checked": true,
    "last_seen": "2026-12-01",
    "closed": false
@@ -36376,6 +36496,36 @@
    "closed": false
   },
   {
+   "id": "saramin-55692989",
+   "company": "(주)디오",
+   "title": "(주)디오 AX 플랫폼 프론트엔드 개발 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55692989",
+   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55692989&rec_seq=0",
+   "career": "신입 가능",
+   "career_detail": "신입·경력",
+   "education": "대졸↑",
+   "emp_type": "정규직",
+   "location": "서울 강서구",
+   "deadline": "2026-12-27",
+   "always_open": false,
+   "source": "사람인",
+   "jobs": [
+    "AX 전략기획"
+   ],
+   "target": null,
+   "target_cat": null,
+   "wish": null,
+   "wish_roles": [],
+   "headhunter": false,
+   "intern": false,
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "requirements": null,
+   "req_checked": true,
+   "last_seen": "2026-12-01",
+   "closed": false
+  },
+  {
    "id": "saramin-55693112",
    "company": "(주)더파운더즈",
    "title": "[ANUA] 전략 RA (Research Assistant) 단기 인턴",
@@ -37188,6 +37338,36 @@
    "requirements": "· 경력 7년 이상 ~ 12년 이하\n· 학력무관\n·  사업 전략 또는 전략팀 근무 경력이 있는 시니어급 분\n·  데이터를 분석하고 경영진 보고 수준의 보고서를 작성할 수 있는 분\n·  팀을 리딩하며 과제 일정과 요청 처리 리드타임을 관리해 본 경험이 있는 분",
    "req_checked": true,
    "last_seen": "2026-11-30",
+   "closed": false
+  },
+  {
+   "id": "saramin-55698125",
+   "company": "(주)아이비즈소프트웨어",
+   "title": "[(주)아이비즈소프트웨어]전략기획팀 영업·제안담당자/시니어급",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55698125",
+   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55698125&rec_seq=0",
+   "career": "경력",
+   "career_detail": "경력5년↑",
+   "education": "대졸↑",
+   "emp_type": "정규직",
+   "location": "서울 강서구",
+   "deadline": "2026-12-28",
+   "always_open": false,
+   "source": "사람인",
+   "jobs": [
+    "경영전략·경영기획"
+   ],
+   "target": null,
+   "target_cat": null,
+   "wish": null,
+   "wish_roles": [],
+   "headhunter": false,
+   "intern": false,
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "requirements": "· 경력 5년 이상\n· 대학교졸업(4년)이상",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
    "closed": false
   },
   {
@@ -38067,6 +38247,36 @@
    "closed": false
   },
   {
+   "id": "saramin-55701095",
+   "company": "한화오션(주)",
+   "title": "Energy Plant Unit 경력사원 채용(DX Strategy&Planning)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701095",
+   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55701095&rec_seq=0",
+   "career": "경력",
+   "career_detail": "경력5년↑",
+   "education": "대졸↑",
+   "emp_type": "정규직",
+   "location": "서울전체",
+   "deadline": "2026-12-31",
+   "always_open": false,
+   "source": "사람인",
+   "jobs": [
+    "DX 컨설팅"
+   ],
+   "target": null,
+   "target_cat": null,
+   "wish": null,
+   "wish_roles": [],
+   "headhunter": false,
+   "intern": false,
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "requirements": "· 학사 이상의 학위 필수",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
+   "closed": false
+  },
+  {
    "id": "saramin-55701277",
    "company": "(주)아이엘",
    "title": "[주식회사 아이엘] 인사혁신실(총무) 정규직 채용",
@@ -38548,36 +38758,6 @@
    "closed": false
   },
   {
-   "id": "saramin-55704640",
-   "company": "(주)바로팜",
-   "title": "Head of People & Culture (인사 리드)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55704640",
-   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55704640&rec_seq=0",
-   "career": "경력",
-   "career_detail": "경력10년↑",
-   "education": "초대졸↑",
-   "emp_type": "정규직",
-   "location": "서울 강남구",
-   "deadline": "2026-12-29",
-   "always_open": false,
-   "source": "사람인",
-   "jobs": [
-    "HR Planning"
-   ],
-   "target": null,
-   "target_cat": null,
-   "wish": null,
-   "wish_roles": [],
-   "headhunter": false,
-   "intern": false,
-   "first_seen": "2026-12-01",
-   "initial": false,
-   "requirements": "· ㆍ인사 분야 경력 10년 이상, 인사 조직의 리더(팀장·본부장·임원)\n· 경력 보유\n· ㆍ조직문화 프로그램을 기획해 조직에 정착시킨 경험\n· ㆍ인사 평가·보상 제도를 직접 설계하고 전사에 적용·운영한 경험\n· ㆍ근로기준법 등 노동 관계법에 대한 실무 이해와 노무 리스크 관리 경험",
-   "req_checked": true,
-   "last_seen": "2026-12-01",
-   "closed": false
-  },
-  {
    "id": "saramin-55704744",
    "company": "넥스체인지(주)",
    "title": "넥스체인지(주) 부문별 채용(기획시장부문, IT부문)",
@@ -38633,6 +38813,36 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "requirements": "· 경력 5년 이상 ~ 10년 이하\n· 대학교졸업(4년)이상",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
+   "closed": false
+  },
+  {
+   "id": "saramin-55705145",
+   "company": "(주)스카우트",
+   "title": "[국내 최고 대기업 계열] 전사 정보 전략",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55705145",
+   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55705145&rec_seq=0",
+   "career": "경력",
+   "career_detail": "경력 5~15년",
+   "education": "대졸↑",
+   "emp_type": "정규직",
+   "location": "서울 강남구",
+   "deadline": null,
+   "always_open": true,
+   "source": "사람인",
+   "jobs": [
+    "경영전략·경영기획"
+   ],
+   "target": null,
+   "target_cat": null,
+   "wish": null,
+   "wish_roles": [],
+   "headhunter": false,
+   "intern": false,
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "requirements": "·  상위권 대학교 학사 이상\n·  유관 경력 5년이상\n·  현업 및 유관부서와 원활한 커뮤니케이션 및 협업이 가능한 분\n·  현황 분석을 통한 문제점 도출 및 개선방안 수립 역량을 보유한 분\n·  IT 인프라·시스템 운영 및 정보보안에 대한 이해를 보유한 분\n·  최신 IT 트렌드에 대한 이해와 실무 적용 역량을 보유한 분",
    "req_checked": true,
    "last_seen": "2026-12-01",
    "closed": false
@@ -39419,6 +39629,37 @@
    "closed": false
   },
   {
+   "id": "saramin-55709688",
+   "company": "HR컨설팅(주)",
+   "title": "삼성그룹) AI.AX 컨설턴트 채용안내",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55709688",
+   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55709688&rec_seq=0",
+   "career": "경력",
+   "career_detail": "경력 5~20년",
+   "education": "대졸↑",
+   "emp_type": "정규직",
+   "location": "서울 송파구",
+   "deadline": "2026-12-15",
+   "always_open": false,
+   "source": "사람인",
+   "jobs": [
+    "AX 전략기획",
+    "DX 컨설팅"
+   ],
+   "target": null,
+   "target_cat": null,
+   "wish": null,
+   "wish_roles": [],
+   "headhunter": true,
+   "intern": false,
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "requirements": "· 에 해당되시는 분만 지원 부탁드립니다\n· [모집분야] AI. AX 컨설턴트 (삼성그룹사 정규직임) -그룹내 인하우스 컨설팅 위주\n· [자격요건]\n· 학력 : 학사(4년제)이상, 석박사 우대\n· 기본 자격\n· 컨설팅 펌에서 AI.\n· 프로젝트 (과제도출 등)  컨설팅 경험 있는 자로  총 경력 5년이상 20년이하인자",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
+   "closed": false
+  },
+  {
    "id": "saramin-55709961",
    "company": "(주)비아이매트릭스",
    "title": "[코스닥기업] AX 프로젝트 담당자",
@@ -39684,6 +39925,36 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "requirements": null,
+   "req_checked": true,
+   "last_seen": "2026-12-01",
+   "closed": false
+  },
+  {
+   "id": "saramin-55714803",
+   "company": "(주)터닝포인트에이치알",
+   "title": "그룹사 대기업 계열사, 금융권 AI,DX 프로젝트  시니어 PM",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55714803",
+   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55714803&rec_seq=0",
+   "career": "경력",
+   "career_detail": "경력10년↑",
+   "education": "대졸↑",
+   "emp_type": "정규직",
+   "location": "서울 강남구",
+   "deadline": null,
+   "always_open": true,
+   "source": "사람인",
+   "jobs": [
+    "DX 컨설팅"
+   ],
+   "target": null,
+   "target_cat": null,
+   "wish": null,
+   "wish_roles": [],
+   "headhunter": false,
+   "intern": false,
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "requirements": "·  IT 프로젝트 PM 경력 5년 이상\n·  은행, 카드, 보험, 증권 등 금융권 프로젝트 수행 경험\n·  프로젝트 제안부터 구축, 안정화까지 전 과정을 리딩한 경험\n·  시중은행, 인터넷전문은행, 금융지주 또는 공공금융기관 프로젝트 경험\n·  50억 원 이상 대형 프로젝트의 일정, 품질, 범위, 원가 및 리스크 관리 경험자 우대\n·  금융권 차세대 시스템, 디지털전환(DX), AI, 데이터 플랫폼 구축 경험 우대\n·  SI 기업 또는 IT 컨설팅 기업에서 금융 대형 프로젝트를 성공적으로 수행한 경험 우대\n· 📋 자격요건\n· 경력 10년 이상\n· 대학교졸업(4년)이상",
    "req_checked": true,
    "last_seen": "2026-12-01",
    "closed": false
@@ -40505,6 +40776,36 @@
    "closed": false
   },
   {
+   "id": "saramin-55719695",
+   "company": "(주)중소기업금융지원연구원",
+   "title": "정책자금컨설턴트 및 중소기업경영컨설팅 전문가 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55719695",
+   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55719695&rec_seq=0",
+   "career": "신입 가능",
+   "career_detail": "경력무관",
+   "education": "초대졸↑",
+   "emp_type": "프리랜서",
+   "location": "서울 마포구",
+   "deadline": "2026-12-31",
+   "always_open": false,
+   "source": "사람인",
+   "jobs": [
+    "DX 컨설팅"
+   ],
+   "target": null,
+   "target_cat": null,
+   "wish": null,
+   "wish_roles": [],
+   "headhunter": false,
+   "intern": false,
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "requirements": "· 경력 무관 (신입 지원 가능)\n· 대학졸업(2,3년)이상\n·  재무제표를 읽고 분석할 수 있는 분\n·  기업금융 기본지식 갖추신 분\n·  경험이 없으셔도 충분히 가능합니다. -- 체계적인 신입사원 교육프로그램 운영중\n·  고객 커뮤니케이션이 원활하신 분\n·  윤리의식 갖고 책임감 있게 일하실 분",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
+   "closed": false
+  },
+  {
    "id": "saramin-55719908",
    "company": "(주)데이터메이커",
    "title": "[유연/재택근무 가능] AI 사업기획(PM) 채용",
@@ -40560,6 +40861,36 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "requirements": "· 국방,방산, 항공,우주,  분야 중 하나 이상에서 사업기획, 솔루션 영업 또는 프로젝트 관리 관련 경력이 3년 이상인 분\n· IT,SW 또는 AI 솔루션 사업에서 고객 제안,영업, 서비스,상품기획, 프로젝트 관리 중 하나 이상의 업무를 주도해본 분\n· 담당 산업의 고객 업무와 사업 환경을 이해하고, 고객 요구를 솔루션의 기능과 제공 범위로 정리할 수 있는 분\n· 고객 요구 분석, 제안서 작성, 서비스,상품기획 또는 프로젝트 산출물 관리 경험이 있고, 자신의 역할과 결과를 구체적으로 설명할 수 있는 분\n· 고객사, 개발팀 및 협력사와 업무 범위,일정,도입 조건을 협의하고, 합의 내용을 문서로 정리할 수 있는 분\n· 이런 경험이 있다면 더 좋아요\n· 국방,방산, 항공,우주,  분야의 기업,기관과 협업하거나, 신규 고객 발굴부터 제안,계약 또는 납품,검수까지 사업을 진행해본 분\n· AI,드론 또는 데이터 기반 솔루션의 PoC,실증,구축 프로젝트를 수행하거나 관리해본 분\n· 체계개발 또는 체계공학(SE) 업무에 참여하여 요구사항, 변경 이력 또는 시험평가 관련 산출물을 관리해본 경험이 있는 분\n· 국방 R&D 또는 정부과제의 제안,협약,성과관리,결과보고 업무를 수행해본 분\n· 체계개발,체계공학(SE) 또는 HW,SW 연계 솔루션 프로젝트에서 요구사항,변경 이력,시험평가 산출물을 관리해본 분",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
+   "closed": false
+  },
+  {
+   "id": "saramin-55720432",
+   "company": "(주)한신비텍",
+   "title": "AI·업무혁신(AX) 기획 및 개발 담당자 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55720432",
+   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55720432&rec_seq=0",
+   "career": "경력",
+   "career_detail": "경력1년↑",
+   "education": "학력무관",
+   "emp_type": "정규직",
+   "location": "인천 연수구",
+   "deadline": "2026-12-31",
+   "always_open": false,
+   "source": "사람인",
+   "jobs": [
+    "AX 전략기획"
+   ],
+   "target": null,
+   "target_cat": null,
+   "wish": null,
+   "wish_roles": [],
+   "headhunter": false,
+   "intern": false,
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-01",
    "closed": false
@@ -40686,6 +41017,36 @@
    "closed": false
   },
   {
+   "id": "saramin-55721778",
+   "company": "한국중소기업비즈니스센터",
+   "title": "[특채] 경영컨설팅 영업팀, 신입/경력 정규직 컨설턴트 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55721778",
+   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55721778&rec_seq=0",
+   "career": "신입 가능",
+   "career_detail": "신입",
+   "education": "고졸↑",
+   "emp_type": "정규직",
+   "location": "대전 서구",
+   "deadline": "2026-12-31",
+   "always_open": false,
+   "source": "사람인",
+   "jobs": [
+    "DX 컨설팅"
+   ],
+   "target": null,
+   "target_cat": null,
+   "wish": null,
+   "wish_roles": [],
+   "headhunter": false,
+   "intern": false,
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "requirements": null,
+   "req_checked": true,
+   "last_seen": "2026-12-01",
+   "closed": false
+  },
+  {
    "id": "saramin-55721902",
    "company": "(주)에이텍씨앤",
    "title": "[에이텍씨앤] 본사 경영혁신 교육 부문 채용(신입/경력)",
@@ -40711,6 +41072,126 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "requirements": "· 신입 / 경력 3년 이하\n· 대학교졸업(4년)이상\n·  기업 또는 교육기관에서 집체(오프라인) 교육 운영 실무 경력 1년 이상\n·  집체 교육 운영 전반을 혼자서 주도적으로 수행한 경험 보유자\n·  집체교육 출석,수료 현황을 직접 관리하고 운영 결과를 엑셀, PPT 등으로 정리한 경험\n·  내부 유관부서 및 외부 강사와의 실무 커뮤니케이션 경험",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
+   "closed": false
+  },
+  {
+   "id": "saramin-55722319",
+   "company": "(주)웨일시큐리티",
+   "title": "관리체계 컨설턴트(정보보안 컨설팅) 신입 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55722319",
+   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55722319&rec_seq=0",
+   "career": "신입 가능",
+   "career_detail": "경력무관",
+   "education": "대졸↑",
+   "emp_type": "정규직",
+   "location": "서울 구로구",
+   "deadline": "2026-12-31",
+   "always_open": false,
+   "source": "사람인",
+   "jobs": [
+    "DX 컨설팅"
+   ],
+   "target": null,
+   "target_cat": null,
+   "wish": null,
+   "wish_roles": [],
+   "headhunter": false,
+   "intern": false,
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "requirements": null,
+   "req_checked": true,
+   "last_seen": "2026-12-01",
+   "closed": false
+  },
+  {
+   "id": "saramin-55722471",
+   "company": "리쿠르트퍼스트코리아(주)",
+   "title": "[글로벌 뷰티 브랜드] HRBP",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55722471",
+   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55722471&rec_seq=0",
+   "career": "경력",
+   "career_detail": "경력5년↑",
+   "education": "대졸↑",
+   "emp_type": "정규직",
+   "location": "서울 강남구",
+   "deadline": "2026-12-16",
+   "always_open": false,
+   "source": "사람인",
+   "jobs": [
+    "HR Planning"
+   ],
+   "target": null,
+   "target_cat": null,
+   "wish": null,
+   "wish_roles": [],
+   "headhunter": false,
+   "intern": false,
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "requirements": "· 한국 근로기준법과 노동관계법, 국내 인사 운영 및 보상",
+   "req_checked": true,
+   "last_seen": "2026-12-01",
+   "closed": false
+  },
+  {
+   "id": "saramin-55722486",
+   "company": "(주)인트론바이오테크놀로지",
+   "title": "전략기획실 [경영·기획 부문]",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55722486",
+   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55722486&rec_seq=0",
+   "career": "신입 가능",
+   "career_detail": "경력무관",
+   "education": "대졸↑",
+   "emp_type": "정규직",
+   "location": "경기 성남시 중원구",
+   "deadline": null,
+   "always_open": true,
+   "source": "사람인",
+   "jobs": [
+    "경영전략·경영기획"
+   ],
+   "target": null,
+   "target_cat": null,
+   "wish": null,
+   "wish_roles": [],
+   "headhunter": false,
+   "intern": false,
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "requirements": null,
+   "req_checked": true,
+   "last_seen": "2026-12-01",
+   "closed": false
+  },
+  {
+   "id": "saramin-55722740",
+   "company": "(주)뷰티셀렉션",
+   "title": "[바이오던스] CCO Staff 전략 인턴 (채용연계형)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55722740",
+   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55722740&rec_seq=0",
+   "career": "신입",
+   "career_detail": "신입",
+   "education": "학력무관",
+   "emp_type": "인턴직",
+   "location": "서울 강남구",
+   "deadline": null,
+   "always_open": true,
+   "source": "사람인",
+   "jobs": [
+    "경영전략·경영기획"
+   ],
+   "target": null,
+   "target_cat": null,
+   "wish": null,
+   "wish_roles": [],
+   "headhunter": false,
+   "intern": true,
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "requirements": "· 고 있어요\n· 4년제 대학 졸업예정자 또는 기졸업자 (주 5일 풀타임 근무 가능하신 분)\n· 막연한 문제를 작은 단위로 쪼개어 가설을 세우고, 데이터와 근거를 바탕으로 논리적인 결론을 도출할 수 있는 분\n· 정량 데이터(매출, 트래픽 등)와 정성 정보(소비자 리뷰, 크리에이터 반응 등)를 종합해 현상의 본질(\"왜 팔리는가\")을 해석할 수 있는 분\n· 글로벌 뷰티·소비재 시장 트렌드에 관심이 많고, 비즈니스 관점에서 매출과 성장으로 이어지는 실행안을 고민하는 분\n· 기본 OA(Excel, PPT 등) 활용이 능숙하며, AI 도구(Claude, ChatGPT 등)를 활용해 빠르게 결과물을 만들어낼 수 있는 분\n· 영문 자료 리서치 및 비즈니스 정보 파악이 원활하신 분\n· 이런 경험이 있다면 더 좋아요\n· SQL, Python(pandas 등), BI 도구(Looker Studio, Tableau 등)를 활용한 데이터 추출 및 분석 경험을 보유하신 분\n· 전략, 컨설팅, 사업개발 관련 인턴십 또는 산학·학회 프로젝트 경험을 보유하신 분\n· 뷰티·소비재 업계 실무 경험(브랜드, MD, 세일즈, 마케팅 등) 또는 글로벌 이커머스(아마존, 틱톡샵, 세포라 등)에 대한 높은 이해도를 갖추신 분\n· AI 도구를 활용한 업무 자동화(에이전트 설계, 바이브코딩 등) 경험을 보유하신 분",
    "req_checked": true,
    "last_seen": "2026-12-01",
    "closed": false
