@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:56+09:00",
+ "updated": "2026-12-03T01:10+09:00",
  "jobs": [
   {
    "id": "alio-306917",
@@ -131,7 +131,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -151,7 +151,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -173,7 +173,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -193,7 +193,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -215,7 +215,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -277,7 +277,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -297,7 +297,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -317,7 +317,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -419,7 +419,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -439,7 +439,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -459,7 +459,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -479,7 +479,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -501,7 +501,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -585,7 +585,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -647,7 +647,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -669,7 +669,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -692,7 +692,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -712,7 +712,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -732,7 +732,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -752,7 +752,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -774,7 +774,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -814,7 +814,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -834,7 +834,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -856,7 +856,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -876,7 +876,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -896,7 +896,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -918,7 +918,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -938,7 +938,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -958,7 +958,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -978,7 +978,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -998,7 +998,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -1018,7 +1018,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -1038,7 +1038,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -1060,7 +1060,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -1080,7 +1080,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -1220,7 +1220,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -1240,7 +1240,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -1260,7 +1260,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -1280,7 +1280,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -1300,7 +1300,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -1320,7 +1320,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -1340,7 +1340,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -1360,7 +1360,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -1382,7 +1382,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -1402,7 +1402,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -1482,7 +1482,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -1502,7 +1502,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -1522,7 +1522,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -1542,7 +1542,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -1562,7 +1562,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -1585,7 +1585,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -1605,7 +1605,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -1894,7 +1894,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -1936,7 +1936,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -1957,7 +1957,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -1978,7 +1978,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -1999,7 +1999,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -2179,7 +2179,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -2245,7 +2245,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -2268,7 +2268,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -2398,7 +2398,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -2572,13 +2572,13 @@
    ],
    "career": "경력",
    "posted": "2026-11-06",
-   "deadline": null,
+   "deadline": "2026-12-11",
    "region": "경기도 구리시 갈매중앙로 190",
    "source": "아트모아",
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -2599,7 +2599,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -2683,7 +2683,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -2771,7 +2771,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -2838,7 +2838,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -2924,7 +2924,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -2966,7 +2966,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -3008,7 +3008,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -3031,7 +3031,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -3054,7 +3054,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -3138,7 +3138,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -3245,7 +3245,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -3289,7 +3289,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -3333,7 +3333,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -3484,8 +3484,8 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
-   "closed": false
+   "last_seen": "2026-12-03",
+   "closed": true
   },
   {
    "id": "artmore-95548",
@@ -3549,8 +3549,8 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
-   "closed": false
+   "last_seen": "2026-12-03",
+   "closed": true
   },
   {
    "id": "artmore-95561",
@@ -3570,8 +3570,8 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
-   "closed": false
+   "last_seen": "2026-12-03",
+   "closed": true
   },
   {
    "id": "artmore-95560",
@@ -3591,8 +3591,8 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
-   "closed": false
+   "last_seen": "2026-12-03",
+   "closed": true
   },
   {
    "id": "artmore-95562",
@@ -3612,8 +3612,8 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
-   "closed": false
+   "last_seen": "2026-12-03",
+   "closed": true
   },
   {
    "id": "artmore-95544",
@@ -3654,8 +3654,8 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
-   "closed": false
+   "last_seen": "2026-12-03",
+   "closed": true
   },
   {
    "id": "artmore-95539",
@@ -3723,7 +3723,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -3765,7 +3765,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -3786,7 +3786,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -3807,7 +3807,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -3830,7 +3830,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -3874,7 +3874,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -3895,7 +3895,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -3916,7 +3916,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4006,7 +4006,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4050,7 +4050,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4115,7 +4115,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4136,7 +4136,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4157,7 +4157,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4180,7 +4180,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4203,7 +4203,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4224,7 +4224,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4268,7 +4268,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4291,7 +4291,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4333,7 +4333,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4354,7 +4354,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -4375,7 +4375,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4398,7 +4398,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4421,7 +4421,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4442,7 +4442,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4466,7 +4466,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4487,7 +4487,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4508,7 +4508,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4529,7 +4529,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4573,7 +4573,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4594,7 +4594,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4615,7 +4615,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4661,7 +4661,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4682,7 +4682,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4705,7 +4705,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4726,7 +4726,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4747,7 +4747,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4768,7 +4768,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4789,7 +4789,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4833,7 +4833,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4856,7 +4856,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4898,7 +4898,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4919,7 +4919,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4942,7 +4942,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4963,7 +4963,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -4986,7 +4986,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -5010,7 +5010,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -5052,7 +5052,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -5073,7 +5073,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -5094,7 +5094,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -5118,7 +5118,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -5139,7 +5139,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -5160,7 +5160,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -5181,7 +5181,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -5204,7 +5204,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -5246,7 +5246,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -5267,7 +5267,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -5288,7 +5288,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -6044,7 +6044,7 @@
    "first_seen": "2026-11-18",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -6086,7 +6086,7 @@
    "first_seen": "2026-11-18",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -6106,7 +6106,7 @@
    "first_seen": "2026-11-18",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -6126,7 +6126,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -6146,7 +6146,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -6166,7 +6166,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -6186,7 +6186,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -6206,7 +6206,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -6226,7 +6226,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -6246,7 +6246,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -6266,7 +6266,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -6286,7 +6286,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -6306,7 +6306,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -6326,7 +6326,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -6366,7 +6366,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -6386,7 +6386,7 @@
    "first_seen": "2026-11-18",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -6406,7 +6406,7 @@
    "first_seen": "2026-11-18",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -6468,7 +6468,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -6489,7 +6489,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -6579,7 +6579,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -6600,7 +6600,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -6642,7 +6642,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -6663,7 +6663,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -6770,7 +6770,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -7005,7 +7005,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -7049,7 +7049,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -7072,7 +7072,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -7118,7 +7118,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -7147,7 +7147,7 @@
    "company": "주식회사 지안에스앤디",
    "company_id": null,
    "group": "기타 문화예술 기관",
-   "title": "전시디자인 설계직원 채용",
+   "title": "인테리어디자인, 전시디자인 설계직원 채용",
    "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=95704",
    "type": "정규직",
    "type_detail": "정규직",
@@ -7160,7 +7160,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -7181,7 +7181,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -7202,7 +7202,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -7332,7 +7332,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -7354,7 +7354,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -7376,7 +7376,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -7396,7 +7396,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -7418,7 +7418,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -7438,7 +7438,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -7458,7 +7458,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -7478,7 +7478,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -7500,7 +7500,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -7520,7 +7520,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -7543,7 +7543,7 @@
    "first_seen": "2026-11-19",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -7566,7 +7566,7 @@
    "first_seen": "2026-11-19",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -7586,7 +7586,7 @@
    "first_seen": "2026-11-19",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -7608,7 +7608,7 @@
    "first_seen": "2026-11-19",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -7648,7 +7648,7 @@
    "first_seen": "2026-11-19",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -7711,7 +7711,7 @@
    "first_seen": "2026-11-19",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -7734,7 +7734,7 @@
    "first_seen": "2026-11-19",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -7755,7 +7755,7 @@
    "first_seen": "2026-11-19",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -7820,7 +7820,7 @@
    "first_seen": "2026-11-19",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -7844,7 +7844,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-01",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-95756",
@@ -7888,7 +7888,7 @@
    "first_seen": "2026-11-20",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -7930,7 +7930,7 @@
    "first_seen": "2026-11-20",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -7975,7 +7975,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-95777",
@@ -8016,7 +8016,7 @@
    "first_seen": "2026-11-20",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -8062,7 +8062,7 @@
    "first_seen": "2026-11-20",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -8083,7 +8083,7 @@
    "first_seen": "2026-11-20",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -8104,7 +8104,7 @@
    "first_seen": "2026-11-20",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -8150,8 +8150,8 @@
    "first_seen": "2026-11-20",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
-   "closed": false
+   "last_seen": "2026-12-03",
+   "closed": true
   },
   {
    "id": "artmore-95425",
@@ -8191,7 +8191,7 @@
    "first_seen": "2026-11-20",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -8213,7 +8213,7 @@
    "first_seen": "2026-11-20",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -8233,7 +8233,7 @@
    "first_seen": "2026-11-20",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -8255,7 +8255,7 @@
    "first_seen": "2026-11-20",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -8319,7 +8319,7 @@
    "first_seen": "2026-11-21",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -8593,7 +8593,7 @@
    "first_seen": "2026-11-21",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -8636,7 +8636,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-95788",
@@ -8656,7 +8656,7 @@
    "first_seen": "2026-11-21",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -8677,7 +8677,7 @@
    "first_seen": "2026-11-21",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -8718,7 +8718,7 @@
    "first_seen": "2026-11-21",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -8949,7 +8949,7 @@
    "first_seen": "2026-11-23",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -8970,7 +8970,7 @@
    "first_seen": "2026-11-24",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -8992,7 +8992,7 @@
    "first_seen": "2026-11-24",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -9032,7 +9032,7 @@
    "first_seen": "2026-11-24",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -9156,7 +9156,7 @@
    "first_seen": "2026-11-24",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -9196,7 +9196,7 @@
    "first_seen": "2026-11-24",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -9237,7 +9237,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-01",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-95807",
@@ -9257,7 +9257,7 @@
    "first_seen": "2026-11-24",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -9278,7 +9278,7 @@
    "first_seen": "2026-11-24",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -9299,7 +9299,7 @@
    "first_seen": "2026-11-24",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -9320,7 +9320,7 @@
    "first_seen": "2026-11-24",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -9341,7 +9341,7 @@
    "first_seen": "2026-11-24",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -9362,7 +9362,7 @@
    "first_seen": "2026-11-24",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -9383,7 +9383,7 @@
    "first_seen": "2026-11-24",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -9404,7 +9404,7 @@
    "first_seen": "2026-11-24",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -9425,7 +9425,7 @@
    "first_seen": "2026-11-24",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -9492,7 +9492,7 @@
    "first_seen": "2026-11-24",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -9514,7 +9514,7 @@
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -9534,7 +9534,7 @@
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -9554,8 +9554,8 @@
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
-   "closed": false
+   "last_seen": "2026-12-03",
+   "closed": true
   },
   {
    "id": "7d1bca0974f9",
@@ -9597,7 +9597,7 @@
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -9618,7 +9618,7 @@
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -9639,7 +9639,7 @@
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -9660,7 +9660,7 @@
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -9684,7 +9684,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-11-25",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-95812",
@@ -9704,7 +9704,7 @@
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -9726,7 +9726,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-95824",
@@ -9746,7 +9746,7 @@
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -9767,7 +9767,7 @@
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -9791,7 +9791,7 @@
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -9812,7 +9812,7 @@
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -9833,7 +9833,7 @@
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -9856,7 +9856,7 @@
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -9879,7 +9879,7 @@
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -9939,7 +9939,7 @@
    "first_seen": "2026-11-26",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10001,7 +10001,7 @@
    "first_seen": "2026-11-26",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10022,7 +10022,7 @@
    "first_seen": "2026-11-26",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10043,7 +10043,7 @@
    "first_seen": "2026-11-26",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10064,7 +10064,7 @@
    "first_seen": "2026-11-26",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10085,7 +10085,7 @@
    "first_seen": "2026-11-26",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10108,7 +10108,7 @@
    "first_seen": "2026-11-26",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10152,7 +10152,7 @@
    "first_seen": "2026-11-26",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10176,7 +10176,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-11-27",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-95833",
@@ -10196,7 +10196,7 @@
    "first_seen": "2026-11-26",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10217,7 +10217,7 @@
    "first_seen": "2026-11-26",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10239,7 +10239,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-95845",
@@ -10259,7 +10259,7 @@
    "first_seen": "2026-11-26",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10280,7 +10280,7 @@
    "first_seen": "2026-11-26",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10301,7 +10301,7 @@
    "first_seen": "2026-11-26",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10324,7 +10324,7 @@
    "first_seen": "2026-11-27",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10347,7 +10347,7 @@
    "first_seen": "2026-11-27",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10409,7 +10409,7 @@
    "first_seen": "2026-11-27",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10429,7 +10429,7 @@
    "first_seen": "2026-11-27",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10471,7 +10471,7 @@
    "first_seen": "2026-11-27",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10494,7 +10494,7 @@
    "first_seen": "2026-11-27",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10515,7 +10515,7 @@
    "first_seen": "2026-11-27",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10536,7 +10536,7 @@
    "first_seen": "2026-11-27",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10557,7 +10557,7 @@
    "first_seen": "2026-11-27",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10578,7 +10578,7 @@
    "first_seen": "2026-11-27",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10667,7 +10667,7 @@
    "first_seen": "2026-11-27",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10727,7 +10727,7 @@
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10748,7 +10748,7 @@
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10772,7 +10772,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-95873",
@@ -10795,7 +10795,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-95872",
@@ -10815,7 +10815,7 @@
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10836,7 +10836,7 @@
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10859,7 +10859,7 @@
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10883,7 +10883,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-01",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-95878",
@@ -10903,7 +10903,7 @@
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10926,7 +10926,7 @@
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10949,7 +10949,7 @@
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10972,7 +10972,7 @@
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -10993,7 +10993,7 @@
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11014,7 +11014,7 @@
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11067,14 +11067,14 @@
    "type": "대외활동",
    "tags": [],
    "career": null,
-   "posted": null,
+   "posted": "2026-12-02",
    "deadline": "2026-12-06",
    "closed_mark": false,
    "source": "기관 홈페이지",
    "first_seen": "2026-11-29",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11097,7 +11097,7 @@
    "first_seen": "2026-11-29",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11118,7 +11118,7 @@
    "first_seen": "2026-11-29",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11180,7 +11180,7 @@
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11220,7 +11220,7 @@
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11264,7 +11264,7 @@
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11287,7 +11287,7 @@
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11330,7 +11330,7 @@
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11351,7 +11351,7 @@
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11372,7 +11372,7 @@
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11392,7 +11392,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11412,7 +11412,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11452,7 +11452,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -11474,7 +11474,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11514,7 +11514,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11534,7 +11534,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11557,7 +11557,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11580,7 +11580,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11601,7 +11601,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11622,7 +11622,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11643,7 +11643,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11664,7 +11664,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11687,7 +11687,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11708,7 +11708,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11729,7 +11729,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11750,7 +11750,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11771,7 +11771,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11792,7 +11792,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11813,7 +11813,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11834,7 +11834,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11855,7 +11855,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11876,7 +11876,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11897,7 +11897,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": false
   },
   {
@@ -11918,7 +11918,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "closed": true
   },
   {
@@ -11959,7 +11959,495 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
+   "closed": false
+  },
+  {
+   "id": "alio-307729",
+   "company": "한국저작권위원회",
+   "company_id": "한국저작권위원회",
+   "group": "문체부 산하 공공기관",
+   "title": "한국저작권위원회 2026년 제4차 직원 채용",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=307729",
+   "type": "계약직",
+   "type_detail": "비정규직",
+   "tags": [
+    "경영지원"
+   ],
+   "posted": "2026-12-03",
+   "deadline": "2026-12-18",
+   "region": "서울,경남",
+   "career": "신입",
+   "source": "공공기관 채용정보",
+   "first_seen": "2026-12-03",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-03",
+   "closed": false
+  },
+  {
+   "id": "alio-307686",
+   "company": "한국문학번역원",
+   "company_id": "한국문학번역원",
+   "group": "문체부 산하 공공기관",
+   "title": "2027년도 제1차 한국문학번역원 NCS기반 공개채용 공고",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=307686",
+   "type": "인턴",
+   "type_detail": "정규직,무기계약직,비정규직,청년인턴(체험형)",
+   "tags": [
+    "경영지원"
+   ],
+   "posted": "2026-12-01",
+   "deadline": "2026-12-15",
+   "region": "서울",
+   "career": "신입",
+   "source": "공공기관 채용정보",
+   "first_seen": "2026-12-03",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-03",
+   "closed": false
+  },
+  {
+   "id": "4148ec23531d",
+   "company": "서울문화재단",
+   "company_id": "서울문화재단",
+   "group": "공공문화재단",
+   "title": "2027년 서울영커리언스 인턴십 참여기업 모집",
+   "url": "https://news.seoul.go.kr/gov/archives/582190?internal_source=main_banner",
+   "type": "인턴",
+   "tags": [],
+   "career": null,
+   "posted": null,
+   "deadline": "2026-12-18",
+   "closed_mark": false,
+   "source": "기관 홈페이지",
+   "first_seen": "2026-12-03",
+   "initial": false,
+   "detail_checked": 2,
+   "last_seen": "2026-12-03",
+   "closed": false
+  },
+  {
+   "id": "1fe36fa85534",
+   "company": "인천문화재단",
+   "company_id": "인천문화재단",
+   "group": "공공문화재단",
+   "title": "일반공고 제목 2026 인천아트플랫폼 작가교환 프로그램(호주, 2027년) 참여 예술가 모집 공고 2026-11-26 231 인천아트플랫폼",
+   "url": "https://www.ifac.or.kr/bbs/list.do?key=m2501152808232",
+   "type": null,
+   "tags": [],
+   "career": null,
+   "posted": "2026-11-26",
+   "deadline": null,
+   "closed_mark": false,
+   "source": "기관 홈페이지",
+   "first_seen": "2026-12-03",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-03",
+   "closed": false
+  },
+  {
+   "id": "4fb5a30b9586",
+   "company": "경기문화재단",
+   "company_id": "경기문화재단",
+   "group": "공공문화재단",
+   "title": "진행 2027년 실학박물관 편의시설 초단시간 근로자 채용",
+   "url": "https://www.ggcf.kr/boards/bulletinBoards/articles/21759",
+   "type": "계약직",
+   "tags": [],
+   "career": null,
+   "posted": "2026-12-02",
+   "deadline": null,
+   "closed_mark": false,
+   "source": "기관 홈페이지",
+   "first_seen": "2026-12-03",
+   "initial": false,
+   "detail_checked": 2,
+   "last_seen": "2026-12-03",
+   "closed": false
+  },
+  {
+   "id": "628e15c50f48",
+   "company": "경기문화재단",
+   "company_id": "경기문화재단",
+   "group": "공공문화재단",
+   "title": "진행 2027년 남한산성역사문화관 편의시설 초단시간 근로자 채용",
+   "url": "https://www.ggcf.kr/boards/bulletinBoards/articles/21756",
+   "type": "계약직",
+   "tags": [],
+   "career": null,
+   "posted": "2026-12-01",
+   "deadline": null,
+   "closed_mark": false,
+   "source": "기관 홈페이지",
+   "first_seen": "2026-12-03",
+   "initial": false,
+   "detail_checked": 2,
+   "last_seen": "2026-12-03",
+   "closed": false
+  },
+  {
+   "id": "1688b0095119",
+   "company": "KBS 한국방송공사",
+   "company_id": "KBS-한국방송공사",
+   "group": "기업",
+   "title": "[디지털전략국] 연봉계약직(육아휴직대체인력 / 행정지원및디지털플랫폼운영) 채용 공고",
+   "url": "https://recruit.kbs.co.kr/board/recruit.do",
+   "type": "계약직",
+   "tags": [
+    "경영지원",
+    "전략기획"
+   ],
+   "career": null,
+   "posted": "2026-12-04",
+   "deadline": "2026-12-13",
+   "closed_mark": false,
+   "source": "기관 홈페이지",
+   "first_seen": "2026-12-03",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-03",
+   "closed": false
+  },
+  {
+   "id": "647e1cf3df5f",
+   "company": "KBS 한국방송공사",
+   "company_id": "KBS-한국방송공사",
+   "group": "기업",
+   "title": "[방송100년/세계청년대회방송단] 연봉계약직(퇴직자재고용 / 행정지원) 채용 공고",
+   "url": "https://recruit.kbs.co.kr/board/recruit.do",
+   "type": "계약직",
+   "tags": [
+    "경영지원"
+   ],
+   "career": null,
+   "posted": null,
+   "deadline": "2026-12-13",
+   "closed_mark": false,
+   "source": "기관 홈페이지",
+   "first_seen": "2026-12-03",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-03",
+   "closed": false
+  },
+  {
+   "id": "artmore-95934",
+   "company": "재단법인노원문화재단",
+   "company_id": null,
+   "group": "기타 문화예술 기관",
+   "title": "노원문화재단 2026년 제10차 공개채용 공고",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=95934",
+   "type": "정규직",
+   "type_detail": "정규직, 계약직",
+   "tags": [],
+   "career": "신입",
+   "posted": "2026-12-02",
+   "deadline": "2026-12-15",
+   "region": "서울 노원구 중계로 181 (중계동)",
+   "source": "아트모아",
+   "first_seen": "2026-12-03",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-03",
+   "closed": false
+  },
+  {
+   "id": "artmore-95933",
+   "company": "더 트리니티",
+   "company_id": null,
+   "group": "기타 문화예술 기관",
+   "title": "[THE TRINITY] 갤러리/아트컨시어지 큐레이터 채용 (신입/경력)",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=95933",
+   "type": "정규직",
+   "type_detail": "정규직, 계약직, 인턴",
+   "tags": [],
+   "career": "신입",
+   "posted": "2026-12-02",
+   "deadline": null,
+   "region": "서울 용산구 이태원로27길 22 (이태원동)",
+   "source": "아트모아",
+   "first_seen": "2026-12-03",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-03",
+   "closed": false
+  },
+  {
+   "id": "artmore-95932",
+   "company": "재단법인 한화문화재단",
+   "company_id": null,
+   "group": "기타 문화예술 기관",
+   "title": "한화문화재단, 퐁피두센터 한화 아트상품 AMD",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=95932",
+   "type": "계약직",
+   "type_detail": "계약직",
+   "tags": [],
+   "career": "경력",
+   "posted": "2026-12-02",
+   "deadline": "2026-12-13",
+   "region": "서울 영등포구 63로 50 (여의도동)",
+   "source": "아트모아",
+   "first_seen": "2026-12-03",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-03",
+   "closed": false
+  },
+  {
+   "id": "artmore-95931",
+   "company": "재단법인 한화문화재단",
+   "company_id": null,
+   "group": "기타 문화예술 기관",
+   "title": "한화문화재단, 퐁피두센터 한화 전시 코디네이터",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=95931",
+   "type": "계약직",
+   "type_detail": "계약직",
+   "tags": [],
+   "career": "경력",
+   "posted": "2026-12-02",
+   "deadline": "2026-12-13",
+   "region": "서울 영등포구 63로 50 (여의도동)",
+   "source": "아트모아",
+   "first_seen": "2026-12-03",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-03",
+   "closed": false
+  },
+  {
+   "id": "artmore-95928",
+   "company": "태진문화재단",
+   "company_id": null,
+   "group": "기타 문화예술 기관",
+   "title": "[플랫폼엘 아트센터] 학예팀 큐레이터 채용 공고 (학예사 자격증 필수)",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=95928",
+   "type": "계약직",
+   "type_detail": "계약직",
+   "tags": [],
+   "career": "경력",
+   "posted": "2026-12-02",
+   "deadline": null,
+   "region": "서울 강남구 언주로133길 11 (논현동)",
+   "source": "아트모아",
+   "first_seen": "2026-12-03",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-03",
+   "closed": false
+  },
+  {
+   "id": "artmore-95927",
+   "company": "스페셜올림픽코리아",
+   "company_id": null,
+   "group": "기타 문화예술 기관",
+   "title": "2026년도 스페셜올림픽코리아 / 서울스페셜올림픽코리아 스포츠팀 정규직, 문화예술팀 계약직 공개채용",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=95927",
+   "type": "계약직",
+   "type_detail": "정규직, 계약직",
+   "tags": [],
+   "career": "신입",
+   "posted": "2026-12-02",
+   "deadline": "2026-12-13",
+   "region": "서울 강남구 강남대로132길 53 (논현동)",
+   "source": "아트모아",
+   "first_seen": "2026-12-03",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-03",
+   "closed": false
+  },
+  {
+   "id": "artmore-95926",
+   "company": "주식회사 컬처브릿지",
+   "company_id": null,
+   "group": "기타 문화예술 기관",
+   "title": "2026년 제3차 주식회사 컬처브릿지 서울 남산국악당 및 돈화문국악당 일용직근로자 채용",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=95926",
+   "type": "계약직",
+   "type_detail": "계약직",
+   "tags": [],
+   "career": "신입",
+   "posted": "2026-12-02",
+   "deadline": "2026-12-17",
+   "region": "서울 중구 퇴계로34길 28 (필동2가)",
+   "source": "아트모아",
+   "first_seen": "2026-12-03",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-03",
+   "closed": false
+  },
+  {
+   "id": "artmore-95925",
+   "company": "주식회사 컬처브릿지",
+   "company_id": null,
+   "group": "기타 문화예술 기관",
+   "title": "2026년 제7차 주식회사 컬처브릿지 서울 남산국악당 및 돈화문국악당 직원 채용",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=95925",
+   "type": "정규직",
+   "type_detail": "정규직",
+   "tags": [],
+   "career": "신입",
+   "posted": "2026-12-02",
+   "deadline": "2026-12-17",
+   "region": "서울 종로구 율곡로 102 (와룡동)",
+   "source": "아트모아",
+   "first_seen": "2026-12-03",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-03",
+   "closed": false
+  },
+  {
+   "id": "artmore-95938",
+   "company": "아프리카예술박물관",
+   "company_id": null,
+   "group": "기타 문화예술 기관",
+   "title": "사랑하는 예술과 역사를 함께 지키는 박물관 학예사...",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=95938",
+   "type": "계약직",
+   "type_detail": "계약직",
+   "tags": [],
+   "career": "신입",
+   "posted": "2026-12-02",
+   "deadline": "2026-12-31",
+   "region": "경기도 포천시 소흘읍 광릉수목원로 967",
+   "source": "아트모아",
+   "first_seen": "2026-12-03",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-03",
+   "closed": false
+  },
+  {
+   "id": "artmore-95917",
+   "company": "충남도서관",
+   "company_id": null,
+   "group": "기타 문화예술 기관",
+   "title": "2027년 충남도서관 기간제근로자 채용(사무:도서...",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=95917",
+   "type": "계약직",
+   "type_detail": "계약직",
+   "tags": [
+    "경영지원"
+   ],
+   "career": "신입",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-11",
+   "region": "충청남도 홍성군 홍북읍 도청대로 577",
+   "source": "아트모아",
+   "first_seen": "2026-12-03",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-03",
+   "closed": false
+  },
+  {
+   "id": "artmore-95918",
+   "company": "경남대학교 산학협력단",
+   "company_id": null,
+   "group": "기타 문화예술 기관",
+   "title": "경남문화유산돌봄센터(동부권역) 직원(계약직) 채용...",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=95918",
+   "type": "계약직",
+   "type_detail": "계약직",
+   "tags": [],
+   "career": "신입",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-11",
+   "region": "경상남도 창원시 마산합포구 문화남11길 41",
+   "source": "아트모아",
+   "first_seen": "2026-12-03",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-03",
+   "closed": false
+  },
+  {
+   "id": "artmore-95919",
+   "company": "구미시문화로자율상권조합",
+   "company_id": null,
+   "group": "기타 문화예술 기관",
+   "title": "구미시 문화로 자율상권조합 직원 모집",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=95919",
+   "type": "정규직",
+   "type_detail": "정규직",
+   "tags": [],
+   "career": "경력",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-13",
+   "region": "경상북도 구미시 구미중앙로17길 7",
+   "source": "아트모아",
+   "first_seen": "2026-12-03",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-03",
+   "closed": false
+  },
+  {
+   "id": "artmore-95921",
+   "company": "（사）인천광역시도서관발전진흥원-율목도서관",
+   "company_id": null,
+   "group": "기타 문화예술 기관",
+   "title": "율목도서관 2027년 기간제근로자(야간) 채용 공...",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=95921",
+   "type": "계약직",
+   "type_detail": "계약직",
+   "tags": [],
+   "career": "신입",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-07",
+   "region": "인천광역시 제물포구 답동로24번길 17",
+   "source": "아트모아",
+   "first_seen": "2026-12-03",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-03",
+   "closed": false
+  },
+  {
+   "id": "artmore-95922",
+   "company": "주식회사 엔비전스",
+   "company_id": null,
+   "group": "기타 문화예술 기관",
+   "title": "(주)엔비전스 서울 어둠속의대화展 시각장애인 전문...",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=95922",
+   "type": "계약직",
+   "type_detail": "계약직",
+   "tags": [],
+   "career": "신입",
+   "posted": "2026-12-01",
+   "deadline": null,
+   "region": "서울특별시 용산구 이태원로 294",
+   "source": "아트모아",
+   "first_seen": "2026-12-03",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-03",
+   "closed": false
+  },
+  {
+   "id": "artmore-95923",
+   "company": "(사)대전광역시축구협회",
+   "company_id": null,
+   "group": "기타 문화예술 기관",
+   "title": "(사)대전광역시축구협회 직원 채용 공고(리그 운영...",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=95923",
+   "type": "정규직",
+   "type_detail": "정규직",
+   "tags": [],
+   "career": "경력",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-31",
+   "region": "대전광역시 중구 대종로 373",
+   "source": "아트모아",
+   "first_seen": "2026-12-03",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-03",
    "closed": false
   }
  ]
