@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-03T02:29+09:00",
+ "updated": "2026-12-04T05:34+09:00",
  "companies": {
   "__alio__": {
    "ok": true,
-   "count": 9,
-   "total_api": 622,
+   "count": 7,
+   "total_api": 658,
    "matched": [
     "국악방송",
     "세종학당재단",
@@ -65,7 +65,7 @@
   },
   "영화진흥위원회": {
    "ok": true,
-   "count": 5,
+   "count": 3,
    "method": "api"
   },
   "한국문화예술회관연합회": {
@@ -145,13 +145,13 @@
   },
   "아트모아": {
    "ok": true,
-   "count": 231,
+   "count": 230,
    "method": "artmore"
   },
   "LG아트센터": {
    "ok": true,
-   "count": 2,
-   "method": "browser"
+   "count": 0,
+   "method": "static"
   },
   "세종문화회관": {
    "ok": true,
@@ -160,7 +160,7 @@
   },
   "두산아트센터": {
    "ok": true,
-   "count": 1,
+   "count": 0,
    "method": "static"
   },
   "GS아트센터": {
@@ -229,7 +229,7 @@
   },
   "서울문화재단": {
    "ok": true,
-   "count": 3,
+   "count": 4,
    "method": "browser"
   },
   "서울문화재단-서포터즈-공지": {
@@ -244,7 +244,7 @@
   },
   "경기문화재단": {
    "ok": true,
-   "count": 0,
+   "count": 12,
    "method": "static"
   },
   "부천문화재단": {
@@ -254,7 +254,7 @@
   },
   "부평구문화재단": {
    "ok": true,
-   "count": 2,
+   "count": 3,
    "method": "browser"
   },
   "서울연구원": {
@@ -308,8 +308,9 @@
    "method": "static"
   },
   "OD-컴퍼니": {
-   "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.odmusical.com/community/carreers\", waiting until \"load\"\n"
+   "ok": true,
+   "count": 0,
+   "method": "static"
   },
   "KBS교향악단-사무국": {
    "ok": true,
