@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:28+09:00",
+ "updated": "2026-12-05T12:39+09:00",
  "jobs": [
   {
    "id": "alio-306917",
@@ -13231,6 +13231,26 @@
    "deadline": "2026-12-13",
    "region": "전남광주통합특별시 목포시 정의로 26-8",
    "source": "아트모아",
+   "first_seen": "2026-12-05",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-05",
+   "closed": false
+  },
+  {
+   "id": "2b80f397e13a",
+   "company": "인천문화재단",
+   "company_id": "인천문화재단",
+   "group": "공공문화재단",
+   "title": "일반공고 제목 2026 인천아트플랫폼 작가교환 프로그램(호주, 2027년) 참여 예술가 모집 공고 2026-11-26 267 인천아트플랫폼",
+   "url": "https://www.ifac.or.kr/bbs/list.do?key=m2501152808232",
+   "type": null,
+   "tags": [],
+   "career": null,
+   "posted": "2026-11-26",
+   "deadline": null,
+   "closed_mark": false,
+   "source": "기관 홈페이지",
    "first_seen": "2026-12-05",
    "initial": false,
    "detail_checked": false,
