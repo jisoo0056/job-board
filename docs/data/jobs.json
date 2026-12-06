@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:42+09:00",
+ "updated": "2026-12-06T12:17+09:00",
  "jobs": [
   {
    "id": "alio-306917",
@@ -918,7 +918,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed": true
   },
   {
@@ -938,7 +938,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed": true
   },
   {
@@ -958,7 +958,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed": true
   },
   {
@@ -978,7 +978,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed": true
   },
   {
@@ -998,7 +998,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed": true
   },
   {
@@ -1018,7 +1018,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed": true
   },
   {
@@ -6286,7 +6286,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed": true
   },
   {
@@ -9474,7 +9474,7 @@
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed": false
   },
   {
@@ -11965,7 +11965,7 @@
    "first_seen": "2026-12-03",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-06",
    "closed": false
   },
   {
@@ -12005,7 +12005,7 @@
    "first_seen": "2026-12-03",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed": false
   },
   {
@@ -12025,7 +12025,7 @@
    "first_seen": "2026-12-03",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed": false
   },
   {
@@ -12447,7 +12447,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed": false
   },
   {
@@ -12467,7 +12467,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed": false
   },
   {
@@ -13272,6 +13272,26 @@
    "deadline": null,
    "region": "서울 용산구 한남대로46길 24 (한남동)",
    "source": "아트모아",
+   "first_seen": "2026-12-06",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-06",
+   "closed": false
+  },
+  {
+   "id": "124e721ef457",
+   "company": "인천문화재단",
+   "company_id": "인천문화재단",
+   "group": "공공문화재단",
+   "title": "일반공고 제목 2026 인천아트플랫폼 작가교환 프로그램(호주, 2027년) 참여 예술가 모집 공고 2026-11-26 281 인천아트플랫폼",
+   "url": "https://www.ifac.or.kr/bbs/list.do?key=m2501152808232",
+   "type": null,
+   "tags": [],
+   "career": null,
+   "posted": "2026-11-26",
+   "deadline": null,
+   "closed_mark": false,
+   "source": "기관 홈페이지",
    "first_seen": "2026-12-06",
    "initial": false,
    "detail_checked": false,
