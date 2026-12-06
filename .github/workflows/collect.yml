@@ -34,24 +34,15 @@ jobs:
           python -m playwright install --with-deps chromium
 
       - name: 수집
+        # 알림 메일은 끔 (다시 켜려면 SMTP_HOST·SMTP_PORT·SMTP_USER·SMTP_PASS·MAIL_TO 비밀값을 env에 다시 넣기)
         env:
           DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
-          SMTP_HOST: ${{ secrets.SMTP_HOST }}
-          SMTP_PORT: ${{ secrets.SMTP_PORT }}
-          SMTP_USER: ${{ secrets.SMTP_USER }}
-          SMTP_PASS: ${{ secrets.SMTP_PASS }}
-          MAIL_TO: ${{ secrets.MAIL_TO }}
           SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
         run: python scraper/collect.py
 
       - name: 수집 (탭2 기업 직무)
         continue-on-error: true   # 탭2가 실패해도 탭1 결과는 저장
         env:
-          SMTP_HOST: ${{ secrets.SMTP_HOST }}
-          SMTP_PORT: ${{ secrets.SMTP_PORT }}
-          SMTP_USER: ${{ secrets.SMTP_USER }}
-          SMTP_PASS: ${{ secrets.SMTP_PASS }}
-          MAIL_TO: ${{ secrets.MAIL_TO }}
           SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/biz.html
         run: python scraper/collect_biz.py
 
