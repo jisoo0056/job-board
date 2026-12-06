@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:39+09:00",
+ "updated": "2026-12-06T10:42+09:00",
  "companies": {
   "__alio__": {
    "ok": true,
@@ -145,7 +145,7 @@
   },
   "아트모아": {
    "ok": true,
-   "count": 230,
+   "count": 228,
    "method": "artmore"
   },
   "LG아트센터": {
@@ -263,8 +263,9 @@
    "method": "static"
   },
   "인천연구원": {
-   "ok": false,
-   "error": "Error: Page.goto: net::ERR_CONNECTION_REFUSED at https://www.ii.re.kr/\nCall log:\nnavigating to \"https://www.ii.re.kr/\", waiting until \"load\"\n"
+   "ok": true,
+   "count": 5,
+   "method": "static"
   },
   "경기연구원": {
    "ok": true,
@@ -362,27 +363,27 @@
   },
   "씽유-대외활동-영화제": {
    "ok": true,
-   "count": 42,
+   "count": 41,
    "method": "browser"
   },
   "씽유-대외활동-연극제": {
    "ok": true,
-   "count": 9,
+   "count": 8,
    "method": "browser"
   },
   "씽유-대외활동-공연예술-축제": {
    "ok": true,
-   "count": 11,
+   "count": 10,
    "method": "browser"
   },
   "씽유-대외활동-무용-축제": {
    "ok": true,
-   "count": 18,
+   "count": 17,
    "method": "browser"
   },
   "씽유-대외활동-문화-예술-서포터즈": {
    "ok": true,
-   "count": 4,
+   "count": 5,
    "method": "browser"
   },
   "씽유-대외활동-문화-예술-기자단": {
@@ -392,12 +393,12 @@
   },
   "씽유-대외활동-문화-예술-예술": {
    "ok": true,
-   "count": 6,
+   "count": 7,
    "method": "browser"
   },
   "씽유-대외활동-문화-예술-문화": {
    "ok": true,
-   "count": 4,
+   "count": 5,
    "method": "browser"
   },
   "씽유-대외활동-문화-예술-공연": {
