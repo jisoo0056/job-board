@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-06T12:17+09:00",
+ "updated": "2026-12-07T10:53+09:00",
  "companies": {
   "__alio__": {
    "ok": true,
    "count": 8,
-   "total_api": 579,
+   "total_api": 587,
    "matched": [
     "국악방송",
     "세종학당재단",
@@ -145,7 +145,7 @@
   },
   "아트모아": {
    "ok": true,
-   "count": 228,
+   "count": 224,
    "method": "artmore"
   },
   "LG아트센터": {
@@ -239,12 +239,12 @@
   },
   "인천문화재단": {
    "ok": true,
-   "count": 1,
+   "count": 0,
    "method": "static"
   },
   "경기문화재단": {
    "ok": true,
-   "count": 12,
+   "count": 0,
    "method": "static"
   },
   "부천문화재단": {
@@ -289,7 +289,7 @@
   },
   "수원문화재단": {
    "ok": true,
-   "count": 1,
+   "count": 2,
    "method": "static"
   },
   "우란문화재단": {
@@ -308,9 +308,8 @@
    "method": "static"
   },
   "OD-컴퍼니": {
-   "ok": true,
-   "count": 0,
-   "method": "static"
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.odmusical.com/community/carreers\", waiting until \"load\"\n"
   },
   "KBS교향악단-사무국": {
    "ok": true,
@@ -414,7 +413,7 @@
   },
   "KBS-한국방송공사": {
    "ok": true,
-   "count": 8,
+   "count": 9,
    "method": "browser"
   },
   "MBC-문화방송": {
