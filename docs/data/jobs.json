@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:53+09:00",
+ "updated": "2026-12-07T12:32+09:00",
  "jobs": [
   {
    "id": "alio-306917",
@@ -12407,7 +12407,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "closed": false
   },
   {
@@ -13352,6 +13352,47 @@
    "deadline": "2026-12-14",
    "closed_mark": false,
    "source": "기관 홈페이지",
+   "first_seen": "2026-12-07",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-07",
+   "closed": false
+  },
+  {
+   "id": "d49386379918",
+   "company": "경기아트센터 (인크루트)",
+   "company_id": "경기아트센터-인크루트",
+   "group": "공연장",
+   "title": "2026년 제3차 경기아트센터 본부 신규직원 채용 공고 2026.08.07 마감",
+   "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2607270000826",
+   "type": "정규직",
+   "tags": [],
+   "career": null,
+   "posted": "2026-08-07",
+   "deadline": null,
+   "closed_mark": true,
+   "source": "기관 홈페이지",
+   "first_seen": "2026-12-07",
+   "initial": false,
+   "detail_checked": 2,
+   "last_seen": "2026-12-07",
+   "closed": true
+  },
+  {
+   "id": "artmore-95984",
+   "company": "연수문화원",
+   "company_id": null,
+   "group": "기타 문화예술 기관",
+   "title": "2026년 제2회 연수문화원 직원 채용 공고 (초단기 근로자)",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=95984",
+   "type": "계약직",
+   "type_detail": "계약직",
+   "tags": [],
+   "career": "신입",
+   "posted": "2026-12-07",
+   "deadline": "2026-12-18",
+   "region": "인천 연수구 비류대로 299 (청학동)",
+   "source": "아트모아",
    "first_seen": "2026-12-07",
    "initial": false,
    "detail_checked": false,
