@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:49+09:00",
+ "updated": "2026-12-09T15:48+09:00",
  "jobs": [
   {
    "id": "alio-306917",
@@ -896,7 +896,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "closed": true
   },
   {
@@ -916,7 +916,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "closed": true
   },
   {
@@ -936,7 +936,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "closed": true
   },
   {
@@ -956,7 +956,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "closed": true
   },
   {
@@ -976,7 +976,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "closed": true
   },
   {
@@ -996,7 +996,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "closed": true
   },
   {
@@ -6264,7 +6264,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "closed": true
   },
   {
@@ -9452,7 +9452,7 @@
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "closed": false
   },
   {
@@ -11983,7 +11983,7 @@
    "first_seen": "2026-12-03",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "closed": false
   },
   {
@@ -12003,7 +12003,7 @@
    "first_seen": "2026-12-03",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "closed": false
   },
   {
@@ -12425,7 +12425,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "closed": false
   },
   {
@@ -12445,7 +12445,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "closed": false
   },
   {
@@ -14156,6 +14156,89 @@
    "posted": "2026-12-09",
    "deadline": null,
    "region": "서울 중랑구 양원역로 17-13 (망우동)",
+   "source": "아트모아",
+   "first_seen": "2026-12-09",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-09",
+   "closed": false
+  },
+  {
+   "id": "alio-307970",
+   "company": "한국문화진흥주식회사",
+   "company_id": null,
+   "group": "문체부 산하 공공기관",
+   "title": "한국문화진흥(주) 뉴서울컨트리클럽 정규직(코스관리, 주방찬모) 채용공고",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=307970",
+   "type": "정규직",
+   "type_detail": "정규직",
+   "tags": [],
+   "posted": "2026-12-09",
+   "deadline": "2026-12-26",
+   "region": "경기",
+   "career": "신입",
+   "source": "공공기관 채용정보",
+   "first_seen": "2026-12-09",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-09",
+   "closed": false
+  },
+  {
+   "id": "509ac8bbbac0",
+   "company": "경기아트센터 (인크루트)",
+   "company_id": "경기아트센터-인크루트",
+   "group": "공연장",
+   "title": "2026년 제6차 경기아트센터 기간제근로자(휴직대체인력) 공개채용 경기 수원시 · 신입/경력 D-12",
+   "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612090001889",
+   "type": "계약직",
+   "tags": [],
+   "career": "신입",
+   "posted": null,
+   "deadline": null,
+   "closed_mark": false,
+   "source": "기관 홈페이지",
+   "first_seen": "2026-12-09",
+   "initial": false,
+   "detail_checked": 2,
+   "last_seen": "2026-12-09",
+   "closed": false
+  },
+  {
+   "id": "artmore-96021",
+   "company": "BB&M 갤러리",
+   "company_id": null,
+   "group": "기타 문화예술 기관",
+   "title": "BB&M 갤러리 경력직 채용 (Senior Associate)",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96021",
+   "type": "정규직",
+   "type_detail": "정규직",
+   "tags": [],
+   "career": "경력",
+   "posted": "2026-12-09",
+   "deadline": null,
+   "region": "서울 성북구 성북로23길 10 (성북동)",
+   "source": "아트모아",
+   "first_seen": "2026-12-09",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-09",
+   "closed": false
+  },
+  {
+   "id": "artmore-96020",
+   "company": "(주)피케이엠갤러리",
+   "company_id": null,
+   "group": "기타 문화예술 기관",
+   "title": "[PKM갤러리] 리셉셔니스트(인포데스크) 채용 공고",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96020",
+   "type": "계약직",
+   "type_detail": "계약직",
+   "tags": [],
+   "career": "신입",
+   "posted": "2026-12-09",
+   "deadline": null,
+   "region": "서울 종로구 삼청로7길 40 (삼청동)",
    "source": "아트모아",
    "first_seen": "2026-12-09",
    "initial": false,

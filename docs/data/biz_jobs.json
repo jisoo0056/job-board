@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-09T14:05+09:00",
+ "updated": "2026-12-09T16:04+09:00",
  "sources": {
   "사람인": {
    "ok": true,
-   "count": 608
+   "count": 611
   },
   "네이버 채용": {
    "ok": true,
-   "count": 27
+   "count": 30
   },
   "토스 채용": {
    "ok": true,
-   "count": 475
+   "count": 474
   }
  },
  "targets": [
@@ -32524,7 +32524,7 @@
    "initial": true,
    "requirements": "· 경력 5년 이상\n· 대학졸업(2,3년)이상, 졸업 예정자 지원가능",
    "req_checked": true,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "closed": false
   },
   {
@@ -34976,7 +34976,7 @@
    "education": "초대졸↑",
    "emp_type": "정규직",
    "location": "서울 노원구",
-   "deadline": null,
+   "deadline": "2026-12-26",
    "always_open": false,
    "source": "사람인",
    "jobs": [
@@ -54298,7 +54298,7 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55780968",
    "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55780968&rec_seq=0",
    "career": "경력",
-   "career_detail": "경력 3~8년",
+   "career_detail": "경력 3~6년",
    "education": "고졸↑",
    "emp_type": "정규직",
    "location": "서울 강남구",
@@ -55224,6 +55224,36 @@
    "closed": false
   },
   {
+   "id": "saramin-55786609",
+   "company": "(주)엠플러스",
+   "title": "DX 데이터 분석 경력사원 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55786609",
+   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55786609&rec_seq=0",
+   "career": "경력",
+   "career_detail": "경력10년↑",
+   "education": "대졸↑",
+   "emp_type": "정규직",
+   "location": "충북 청주시 흥덕구",
+   "deadline": "2027-02-06",
+   "always_open": false,
+   "source": "사람인",
+   "jobs": [
+    "DX 컨설팅"
+   ],
+   "target": null,
+   "target_cat": null,
+   "wish": null,
+   "wish_roles": [],
+   "headhunter": false,
+   "intern": false,
+   "first_seen": "2026-12-09",
+   "initial": false,
+   "requirements": "· 주요업무 및 자격요건\n· DX 데이터 분석\n· 10년 이상\n· ■ 주요 업무\n· ㆍ제조 현장 및 설비 운영 과정의 개선과제 발굴\n· ㆍ데이터 기반 DX 과제\n· 기획 및 추진 전략 수립\n· ㆍ자율제조, 설비\n· 데이터 분석 및 공정 최적화 과제 정의\n· DX 과제별 적용 범위, 기대효과 및 우선순위 산정\n· ㆍ유관 부서와의 협업 및 요구사항 정리\n· ㆍDX 과제 추진 현황 관리 및 성과 지표 관리",
+   "req_checked": true,
+   "last_seen": "2026-12-09",
+   "closed": false
+  },
+  {
    "id": "saramin-55786708",
    "company": "(주)지에프퍼멘텍",
    "title": "경영지원부 인사·총무 담당 경력직 채용 (대리~과장급)",
@@ -55647,7 +55677,7 @@
   {
    "id": "saramin-55795582",
    "company": "(주)마이더스에이치알",
-   "title": "광고/마케팅기업 인사담당",
+   "title": "광고/마케팅기업 인사팀장",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55795582",
    "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55795582&rec_seq=0",
    "career": "경력",
@@ -55761,6 +55791,36 @@
    "first_seen": "2026-12-09",
    "initial": false,
    "requirements": "· 한국에 본사를 두고 해외 주재원이 있는 해외법인 자회사 관리 경험자\n· 글로벌 HR 실무 경험이 있으신 분\n· 인사 운영 전반을 수행해보신 분\n· 영어 커뮤니케이션이 가능하신 분\n· 해외 주재원 관리 및 해외현지채용 경험이 있으신 분",
+   "req_checked": true,
+   "last_seen": "2026-12-09",
+   "closed": false
+  },
+  {
+   "id": "saramin-55797460",
+   "company": "케이에스티(주)",
+   "title": "경영기획부 팀장 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797460",
+   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55797460&rec_seq=0",
+   "career": "경력",
+   "career_detail": "경력6년↑",
+   "education": "학력무관",
+   "emp_type": "계약직",
+   "location": "경기 평택시",
+   "deadline": "2026-12-31",
+   "always_open": false,
+   "source": "사람인",
+   "jobs": [
+    "경영전략·경영기획"
+   ],
+   "target": null,
+   "target_cat": null,
+   "wish": null,
+   "wish_roles": [],
+   "headhunter": false,
+   "intern": false,
+   "first_seen": "2026-12-09",
+   "initial": false,
+   "requirements": "· 경력 6년 이상\n· 학력무관\n· 고용형태\n· 12개월\n· 면접 후 결정\n· 경기 평택시 진위면 동천1길 60\n· 근무일수/시간\n· 🎁 복지 및",
    "req_checked": true,
    "last_seen": "2026-12-09",
    "closed": false

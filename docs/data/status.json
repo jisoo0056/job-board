@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09T13:49+09:00",
+ "updated": "2026-12-09T15:48+09:00",
  "companies": {
   "__alio__": {
    "ok": true,
-   "count": 7,
-   "total_api": 584,
+   "count": 8,
+   "total_api": 588,
    "matched": [
     "국악방송",
     "영화진흥위원회",
@@ -144,7 +144,7 @@
   },
   "아트모아": {
    "ok": true,
-   "count": 224,
+   "count": 225,
    "method": "artmore"
   },
   "LG아트센터": {
@@ -174,7 +174,7 @@
   },
   "경기아트센터-인크루트": {
    "ok": true,
-   "count": 28,
+   "count": 2,
    "method": "browser"
   },
   "구로아트밸리": {
@@ -243,7 +243,7 @@
   },
   "경기문화재단": {
    "ok": true,
-   "count": 0,
+   "count": 12,
    "method": "static"
   },
   "부천문화재단": {
@@ -292,9 +292,8 @@
    "method": "static"
   },
   "우란문화재단": {
-   "ok": true,
-   "count": 1,
-   "method": "static"
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.jobkorea.co.kr/company/42220970/recruit\", waiting until \"load\"\n"
   },
   "삼성문화재단-리움": {
    "ok": true,
