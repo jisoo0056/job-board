@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T16:44+09:00",
+ "updated": "2026-12-09T13:49+09:00",
  "companies": {
   "__alio__": {
    "ok": true,
    "count": 7,
-   "total_api": 589,
+   "total_api": 584,
    "matched": [
     "국악방송",
     "영화진흥위원회",
@@ -139,12 +139,12 @@
   },
   "국악방송": {
    "ok": true,
-   "count": 2,
+   "count": 1,
    "method": "api"
   },
   "아트모아": {
    "ok": true,
-   "count": 225,
+   "count": 224,
    "method": "artmore"
   },
   "LG아트센터": {
@@ -169,7 +169,7 @@
   },
   "경기아트센터": {
    "ok": true,
-   "count": 4,
+   "count": 5,
    "method": "static"
   },
   "경기아트센터-인크루트": {
@@ -228,7 +228,7 @@
   },
   "서울문화재단": {
    "ok": true,
-   "count": 4,
+   "count": 3,
    "method": "browser"
   },
   "서울문화재단-서포터즈-공지": {
@@ -258,7 +258,7 @@
   },
   "서울연구원": {
    "ok": true,
-   "count": 1,
+   "count": 2,
    "method": "browser"
   },
   "인천연구원": {
@@ -407,8 +407,8 @@
   },
   "예술의전당-소식-서포터즈-하우스-어텐던트": {
    "ok": true,
-   "count": 1,
-   "method": "browser"
+   "count": 0,
+   "method": "static"
   },
   "KBS-한국방송공사": {
    "ok": true,
