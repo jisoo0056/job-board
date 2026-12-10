@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:51+09:00",
+ "updated": "2026-12-10T19:27+09:00",
  "jobs": [
   {
    "id": "alio-306917",
@@ -14795,6 +14795,27 @@
    "posted": "2026-12-09",
    "deadline": "2026-12-23",
    "region": "서울특별시 성동구 아차산로11길 18",
+   "source": "아트모아",
+   "first_seen": "2026-12-10",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-10",
+   "closed": false
+  },
+  {
+   "id": "artmore-96048",
+   "company": "(주)씨에이치수박",
+   "company_id": null,
+   "group": "기타 문화예술 기관",
+   "title": "[뮤지컬 빨래] 33차 프로덕션 무대감독 채용 공고",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96048",
+   "type": "계약직",
+   "type_detail": "계약직",
+   "tags": [],
+   "career": "경력",
+   "posted": "2026-12-10",
+   "deadline": null,
+   "region": "서울 종로구 율곡로 191-1 (연건동)",
    "source": "아트모아",
    "first_seen": "2026-12-10",
    "initial": false,
