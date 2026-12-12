@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:33+09:00",
+ "updated": "2026-12-12T20:53+09:00",
  "jobs": [
   {
    "id": "alio-306917",
@@ -15500,6 +15500,26 @@
    "first_seen": "2026-12-12",
    "initial": false,
    "detail_checked": false,
+   "last_seen": "2026-12-12",
+   "closed": false
+  },
+  {
+   "id": "b80202c5f275",
+   "company": "서울문화재단",
+   "company_id": "서울문화재단",
+   "group": "공공문화재단",
+   "title": "2027년 겨울 서울시 청년 시정 서포터즈 모집 공고",
+   "url": "https://news.seoul.go.kr/gov/archives/582141?internal_source=main_banner",
+   "type": "대외활동",
+   "tags": [],
+   "career": null,
+   "posted": null,
+   "deadline": "2026-12-15",
+   "closed_mark": false,
+   "source": "기관 홈페이지",
+   "first_seen": "2026-12-12",
+   "initial": false,
+   "detail_checked": 2,
    "last_seen": "2026-12-12",
    "closed": false
   }

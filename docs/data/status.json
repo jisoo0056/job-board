@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:33+09:00",
+ "updated": "2026-12-12T20:53+09:00",
  "companies": {
   "__alio__": {
    "ok": true,
@@ -227,7 +227,7 @@
   },
   "서울문화재단": {
    "ok": true,
-   "count": 3,
+   "count": 4,
    "method": "browser"
   },
   "서울문화재단-서포터즈-공지": {
@@ -251,9 +251,8 @@
    "method": "static"
   },
   "부평구문화재단": {
-   "ok": true,
-   "count": 4,
-   "method": "browser"
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.bpcf.or.kr/\", waiting until \"load\"\n"
   },
   "서울연구원": {
    "ok": true,
@@ -305,8 +304,9 @@
    "method": "static"
   },
   "OD-컴퍼니": {
-   "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.odmusical.com/community/carreers\", waiting until \"load\"\n"
+   "ok": true,
+   "count": 0,
+   "method": "static"
   },
   "KBS교향악단-사무국": {
    "ok": true,
@@ -349,9 +349,8 @@
    "method": "static"
   },
   "인천시-공공일자리-문화-분야": {
-   "ok": true,
-   "count": 0,
-   "method": "static"
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.incheon.go.kr/job/JOB010201\", waiting until \"load\"\n"
   },
   "씨네21-영화인-JOB-영화제-스태프": {
    "ok": true,
