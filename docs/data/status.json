@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:36+09:00",
+ "updated": "2026-12-13T18:41+09:00",
  "companies": {
   "__alio__": {
    "ok": true,
@@ -266,7 +266,7 @@
   },
   "경기연구원": {
    "ok": true,
-   "count": 0,
+   "count": 3,
    "method": "static"
   },
   "용산문화재단": {

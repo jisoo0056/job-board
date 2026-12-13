@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:36+09:00",
+ "updated": "2026-12-13T18:41+09:00",
  "jobs": [
   {
    "id": "alio-306917",
@@ -451,14 +451,14 @@
    "tags": [],
    "career": null,
    "posted": "2026-12-11",
-   "deadline": "2026-12-11",
-   "closed_mark": false,
+   "deadline": "2026-12-21",
+   "closed_mark": true,
    "source": "기관 홈페이지",
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-10",
-   "closed": true
+   "last_seen": "2026-12-13",
+   "closed": false
   },
   {
    "id": "960ec8904062",
@@ -11363,14 +11363,14 @@
    ],
    "career": null,
    "posted": "2026-12-11",
-   "deadline": "2026-12-11",
-   "closed_mark": false,
+   "deadline": "2026-12-21",
+   "closed_mark": true,
    "source": "기관 홈페이지",
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-10",
-   "closed": true
+   "last_seen": "2026-12-13",
+   "closed": false
   },
   {
    "id": "a0fe279d9bbe",
@@ -15002,7 +15002,7 @@
    "career": "신입",
    "posted": "2026-12-13",
    "deadline": "2026-12-13",
-   "closed_mark": false,
+   "closed_mark": true,
    "source": "기관 홈페이지",
    "first_seen": "2026-12-11",
    "initial": false,
@@ -15024,7 +15024,7 @@
    "career": "신입",
    "posted": "2026-12-13",
    "deadline": "2026-12-13",
-   "closed_mark": false,
+   "closed_mark": true,
    "source": "기관 홈페이지",
    "first_seen": "2026-12-11",
    "initial": false,
@@ -15521,6 +15521,26 @@
    "initial": false,
    "detail_checked": 2,
    "last_seen": "2026-12-12",
+   "closed": false
+  },
+  {
+   "id": "d8ae8e01c7f0",
+   "company": "경기연구원",
+   "company_id": "경기연구원",
+   "group": "공공문화재단",
+   "title": "경기연구원 경기의정연구센터 계약직 연구인력 모집(초빙선임 가급)",
+   "url": "https://www.gri.re.kr/web/contents/recruits01.do?schM=view&id=116455",
+   "type": "계약직",
+   "tags": [],
+   "career": null,
+   "posted": "2026-12-11",
+   "deadline": "2026-12-21",
+   "closed_mark": true,
+   "source": "기관 홈페이지",
+   "first_seen": "2026-12-13",
+   "initial": false,
+   "detail_checked": 2,
+   "last_seen": "2026-12-13",
    "closed": false
   }
  ]
