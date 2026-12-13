@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:53+09:00",
+ "updated": "2026-12-13T17:36+09:00",
  "companies": {
   "__alio__": {
    "ok": true,
@@ -143,7 +143,7 @@
   },
   "아트모아": {
    "ok": true,
-   "count": 233,
+   "count": 226,
    "method": "artmore"
   },
   "LG아트센터": {
@@ -227,7 +227,7 @@
   },
   "서울문화재단": {
    "ok": true,
-   "count": 4,
+   "count": 3,
    "method": "browser"
   },
   "서울문화재단-서포터즈-공지": {
@@ -252,7 +252,7 @@
   },
   "부평구문화재단": {
    "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.bpcf.or.kr/\", waiting until \"load\"\n"
+   "error": "Error: Page.goto: net::ERR_CERT_DATE_INVALID at https://www.bpcf.or.kr/\nCall log:\nnavigating to \"https://www.bpcf.or.kr/\", waiting until \"load\"\n"
   },
   "서울연구원": {
    "ok": true,
@@ -265,8 +265,9 @@
    "method": "static"
   },
   "경기연구원": {
-   "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.gri.re.kr/\", waiting until \"load\"\n"
+   "ok": true,
+   "count": 0,
+   "method": "static"
   },
   "용산문화재단": {
    "ok": true,
@@ -349,8 +350,9 @@
    "method": "static"
   },
   "인천시-공공일자리-문화-분야": {
-   "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.incheon.go.kr/job/JOB010201\", waiting until \"load\"\n"
+   "ok": true,
+   "count": 0,
+   "method": "static"
   },
   "씨네21-영화인-JOB-영화제-스태프": {
    "ok": true,
