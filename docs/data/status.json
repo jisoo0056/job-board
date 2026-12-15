@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:00+09:00",
+ "updated": "2026-12-15T23:59+09:00",
  "companies": {
   "__alio__": {
    "ok": false,
@@ -157,7 +157,7 @@
   },
   "GS아트센터": {
    "ok": true,
-   "count": 2,
+   "count": 1,
    "method": "static"
   },
   "경기아트센터": {
@@ -300,8 +300,9 @@
    "method": "static"
   },
   "OD-컴퍼니": {
-   "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.odmusical.com/community/carreers\", waiting until \"load\"\n"
+   "ok": true,
+   "count": 0,
+   "method": "static"
   },
   "KBS교향악단-사무국": {
    "ok": true,
@@ -330,7 +331,7 @@
   },
   "DIMF-대구국제뮤지컬페스티벌": {
    "ok": true,
-   "count": 0,
+   "count": 1,
    "method": "static"
   },
   "부산국제영화제": {
@@ -400,12 +401,12 @@
   },
   "예술의전당-소식-서포터즈-하우스-어텐던트": {
    "ok": true,
-   "count": 0,
-   "method": "static"
+   "count": 1,
+   "method": "browser"
   },
   "KBS-한국방송공사": {
    "ok": true,
-   "count": 7,
+   "count": 4,
    "method": "static"
   },
   "MBC-문화방송": {
