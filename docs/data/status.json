@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:13+09:00",
+ "updated": "2026-12-16T18:52+09:00",
  "companies": {
   "__alio__": {
    "ok": false,
@@ -137,7 +137,7 @@
   },
   "아트모아": {
    "ok": true,
-   "count": 228,
+   "count": 229,
    "method": "artmore"
   },
   "LG아트센터": {
@@ -285,9 +285,8 @@
    "method": "static"
   },
   "우란문화재단": {
-   "ok": true,
-   "count": 1,
-   "method": "static"
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.jobkorea.co.kr/company/42220970/recruit\", waiting until \"load\"\n"
   },
   "삼성문화재단-리움": {
    "ok": true,

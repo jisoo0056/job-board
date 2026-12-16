@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:13+09:00",
+ "updated": "2026-12-16T18:52+09:00",
  "jobs": [
   {
    "id": "alio-306917",
@@ -16303,6 +16303,27 @@
    "posted": "2026-12-11",
    "deadline": "2026-12-29",
    "region": "전북특별자치도 전주시 완산구 산월1길 29 (중화산동2가)",
+   "source": "아트모아",
+   "first_seen": "2026-12-16",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-16",
+   "closed": false
+  },
+  {
+   "id": "artmore-96124",
+   "company": "리만머핀",
+   "company_id": null,
+   "group": "기타 문화예술 기관",
+   "title": "리만머핀 서울 | Registrar & Exhibition Associate (레지스트라 및 전시 담당자) 채용",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96124",
+   "type": "정규직",
+   "type_detail": "정규직",
+   "tags": [],
+   "career": "경력",
+   "posted": "2026-12-16",
+   "deadline": "2026-12-24",
+   "region": "서울 용산구 이태원로 213 (한남동)",
    "source": "아트모아",
    "first_seen": "2026-12-16",
    "initial": false,
