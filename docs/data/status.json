@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:52+09:00",
+ "updated": "2026-12-17T10:26+09:00",
  "companies": {
   "__alio__": {
    "ok": false,
@@ -137,7 +137,7 @@
   },
   "아트모아": {
    "ok": true,
-   "count": 229,
+   "count": 227,
    "method": "artmore"
   },
   "LG아트센터": {
@@ -236,7 +236,7 @@
   },
   "경기문화재단": {
    "ok": true,
-   "count": 13,
+   "count": 0,
    "method": "static"
   },
   "부천문화재단": {
@@ -285,8 +285,9 @@
    "method": "static"
   },
   "우란문화재단": {
-   "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.jobkorea.co.kr/company/42220970/recruit\", waiting until \"load\"\n"
+   "ok": true,
+   "count": 1,
+   "method": "static"
   },
   "삼성문화재단-리움": {
    "ok": true,
@@ -364,8 +365,8 @@
   },
   "씽유-대외활동-공연예술-축제": {
    "ok": true,
-   "count": 10,
-   "method": "browser"
+   "count": 0,
+   "method": "static"
   },
   "씽유-대외활동-무용-축제": {
    "ok": true,
@@ -384,13 +385,13 @@
   },
   "씽유-대외활동-문화-예술-예술": {
    "ok": true,
-   "count": 7,
-   "method": "browser"
+   "count": 0,
+   "method": "static"
   },
   "씽유-대외활동-문화-예술-문화": {
    "ok": true,
-   "count": 5,
-   "method": "browser"
+   "count": 0,
+   "method": "static"
   },
   "씽유-대외활동-문화-예술-공연": {
    "ok": true,
@@ -404,7 +405,7 @@
   },
   "KBS-한국방송공사": {
    "ok": true,
-   "count": 4,
+   "count": 5,
    "method": "static"
   },
   "MBC-문화방송": {
