@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:26+09:00",
+ "updated": "2026-12-17T11:30+09:00",
  "companies": {
   "__alio__": {
    "ok": false,
@@ -137,7 +137,7 @@
   },
   "아트모아": {
    "ok": true,
-   "count": 227,
+   "count": 228,
    "method": "artmore"
   },
   "LG아트센터": {
@@ -355,8 +355,8 @@
   },
   "씽유-대외활동-영화제": {
    "ok": true,
-   "count": 41,
-   "method": "browser"
+   "count": 0,
+   "method": "static"
   },
   "씽유-대외활동-연극제": {
    "ok": true,
@@ -365,13 +365,13 @@
   },
   "씽유-대외활동-공연예술-축제": {
    "ok": true,
-   "count": 0,
-   "method": "static"
+   "count": 10,
+   "method": "browser"
   },
   "씽유-대외활동-무용-축제": {
    "ok": true,
-   "count": 17,
-   "method": "browser"
+   "count": 0,
+   "method": "static"
   },
   "씽유-대외활동-문화-예술-서포터즈": {
    "ok": true,
@@ -390,13 +390,13 @@
   },
   "씽유-대외활동-문화-예술-문화": {
    "ok": true,
-   "count": 0,
-   "method": "static"
+   "count": 5,
+   "method": "browser"
   },
   "씽유-대외활동-문화-예술-공연": {
    "ok": true,
-   "count": 17,
-   "method": "browser"
+   "count": 0,
+   "method": "static"
   },
   "예술의전당-소식-서포터즈-하우스-어텐던트": {
    "ok": true,
