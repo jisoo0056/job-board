@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:30+09:00",
+ "updated": "2026-12-18T08:39+09:00",
  "companies": {
   "__alio__": {
    "ok": false,
@@ -137,7 +137,7 @@
   },
   "아트모아": {
    "ok": true,
-   "count": 228,
+   "count": 229,
    "method": "artmore"
   },
   "LG아트센터": {
@@ -236,7 +236,7 @@
   },
   "경기문화재단": {
    "ok": true,
-   "count": 0,
+   "count": 13,
    "method": "static"
   },
   "부천문화재단": {
@@ -246,7 +246,7 @@
   },
   "부평구문화재단": {
    "ok": true,
-   "count": 4,
+   "count": 3,
    "method": "browser"
   },
   "서울연구원": {
@@ -300,8 +300,9 @@
    "method": "static"
   },
   "OD-컴퍼니": {
-   "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.odmusical.com/community/carreers\", waiting until \"load\"\n"
+   "ok": true,
+   "count": 0,
+   "method": "static"
   },
   "KBS교향악단-사무국": {
    "ok": true,
@@ -355,8 +356,8 @@
   },
   "씽유-대외활동-영화제": {
    "ok": true,
-   "count": 0,
-   "method": "static"
+   "count": 41,
+   "method": "browser"
   },
   "씽유-대외활동-연극제": {
    "ok": true,
@@ -370,23 +371,23 @@
   },
   "씽유-대외활동-무용-축제": {
    "ok": true,
-   "count": 0,
-   "method": "static"
+   "count": 17,
+   "method": "browser"
   },
   "씽유-대외활동-문화-예술-서포터즈": {
    "ok": true,
-   "count": 7,
+   "count": 6,
    "method": "browser"
   },
   "씽유-대외활동-문화-예술-기자단": {
    "ok": true,
-   "count": 3,
+   "count": 4,
    "method": "browser"
   },
   "씽유-대외활동-문화-예술-예술": {
    "ok": true,
-   "count": 0,
-   "method": "static"
+   "count": 7,
+   "method": "browser"
   },
   "씽유-대외활동-문화-예술-문화": {
    "ok": true,
@@ -395,8 +396,8 @@
   },
   "씽유-대외활동-문화-예술-공연": {
    "ok": true,
-   "count": 0,
-   "method": "static"
+   "count": 17,
+   "method": "browser"
   },
   "예술의전당-소식-서포터즈-하우스-어텐던트": {
    "ok": true,
