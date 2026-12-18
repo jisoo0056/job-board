@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:39+09:00",
+ "updated": "2026-12-18T10:30+09:00",
  "companies": {
   "__alio__": {
    "ok": false,
@@ -197,7 +197,7 @@
   },
   "블루스퀘어": {
    "ok": true,
-   "count": 1,
+   "count": 0,
    "method": "static"
   },
   "샤롯데씨어터": {
@@ -351,8 +351,8 @@
   },
   "씨네21-영화인-JOB-영화제-스태프": {
    "ok": true,
-   "count": 1,
-   "method": "static"
+   "count": 2,
+   "method": "browser"
   },
   "씽유-대외활동-영화제": {
    "ok": true,
@@ -366,13 +366,13 @@
   },
   "씽유-대외활동-공연예술-축제": {
    "ok": true,
-   "count": 10,
-   "method": "browser"
+   "count": 0,
+   "method": "static"
   },
   "씽유-대외활동-무용-축제": {
    "ok": true,
-   "count": 17,
-   "method": "browser"
+   "count": 0,
+   "method": "static"
   },
   "씽유-대외활동-문화-예술-서포터즈": {
    "ok": true,
@@ -396,12 +396,12 @@
   },
   "씽유-대외활동-문화-예술-공연": {
    "ok": true,
-   "count": 17,
-   "method": "browser"
+   "count": 0,
+   "method": "static"
   },
   "예술의전당-소식-서포터즈-하우스-어텐던트": {
    "ok": true,
-   "count": 1,
+   "count": 3,
    "method": "browser"
   },
   "KBS-한국방송공사": {
