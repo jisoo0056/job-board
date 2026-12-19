@@ -1,9 +1,10 @@
 {
- "updated": "2026-12-19T09:14+09:00",
+ "updated": "2026-12-19T10:38+09:00",
  "sources": {
   "사람인": {
-   "ok": true,
-   "count": 625
+   "ok": false,
+   "count": 625,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/recruit?searchword=%EC%9B%90%ED%8B%B0%EB%93%9C"
   },
   "네이버 채용": {
    "ok": true,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:43+09:00",
+ "updated": "2026-12-19T10:21+09:00",
  "jobs": [
   {
    "id": "alio-306917",
@@ -11327,7 +11327,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "closed": true
   },
   {
@@ -12422,7 +12422,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "closed": false
   },
   {
@@ -12740,7 +12740,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "closed": true
   },
   {
@@ -14837,7 +14837,7 @@
    "first_seen": "2026-12-11",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "closed": true
   },
   {
@@ -16602,7 +16602,7 @@
    "first_seen": "2026-12-18",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "closed": false
   },
   {
@@ -17628,6 +17628,48 @@
    "detail_checked": false,
    "last_seen": "2026-12-19",
    "closed": false
+  },
+  {
+   "id": "thinkyou-62266",
+   "company": "씽유 대외활동: 영화제",
+   "company_id": "씽유-대외활동-영화제",
+   "group": "축제·대외활동",
+   "title": "잊혀진 독립영웅을 찾아서, AI단편영화제작 대학생기획단 모집",
+   "url": "https://thinkyou.co.kr/extAct/62266/",
+   "type": "대외활동",
+   "tags": [
+    "전략기획"
+   ],
+   "career": null,
+   "posted": null,
+   "deadline": null,
+   "closed_mark": false,
+   "source": "기관 홈페이지",
+   "first_seen": "2026-12-19",
+   "initial": false,
+   "detail_checked": 2,
+   "last_seen": "2026-12-19",
+   "closed": true
+  },
+  {
+   "id": "thinkyou-58221",
+   "company": "씽유 대외활동: 영화제",
+   "company_id": "씽유-대외활동-영화제",
+   "group": "축제·대외활동",
+   "title": "제5회 성북청춘불패영화제 자원활동가 '청춘페프' 모집",
+   "url": "https://thinkyou.co.kr/extAct/58221/",
+   "type": "대외활동",
+   "tags": [],
+   "career": null,
+   "posted": null,
+   "deadline": null,
+   "closed_mark": false,
+   "source": "기관 홈페이지",
+   "first_seen": "2026-12-19",
+   "initial": false,
+   "detail_checked": 2,
+   "last_seen": "2026-12-19",
+   "closed": true
   }
  ]
 }
