@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-18T10:30+09:00",
+ "updated": "2026-12-19T08:43+09:00",
  "companies": {
   "__alio__": {
    "ok": false,
-   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1051000/recruitment/list?serviceKey=e228aa54c5040fa7f04e1960d972246bb22309007121a0e732284cbbce312e15&resultType=json&numOfRows=100&ongoingYn=Y&pageNo=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.da"
   },
   "예술경영지원센터": {
    "ok": false,
@@ -137,7 +137,7 @@
   },
   "아트모아": {
    "ok": true,
-   "count": 229,
+   "count": 237,
    "method": "artmore"
   },
   "LG아트센터": {
@@ -245,9 +245,8 @@
    "method": "static"
   },
   "부평구문화재단": {
-   "ok": true,
-   "count": 3,
-   "method": "browser"
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.bpcf.or.kr/\", waiting until \"load\"\n"
   },
   "서울연구원": {
    "ok": true,
@@ -300,9 +299,8 @@
    "method": "static"
   },
   "OD-컴퍼니": {
-   "ok": true,
-   "count": 0,
-   "method": "static"
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.odmusical.com/community/carreers\", waiting until \"load\"\n"
   },
   "KBS교향악단-사무국": {
    "ok": true,
@@ -345,14 +343,13 @@
    "method": "static"
   },
   "인천시-공공일자리-문화-분야": {
-   "ok": true,
-   "count": 0,
-   "method": "static"
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.incheon.go.kr/job/JOB010201\", waiting until \"load\"\n"
   },
   "씨네21-영화인-JOB-영화제-스태프": {
    "ok": true,
    "count": 2,
-   "method": "browser"
+   "method": "static"
   },
   "씽유-대외활동-영화제": {
    "ok": true,
@@ -366,13 +363,13 @@
   },
   "씽유-대외활동-공연예술-축제": {
    "ok": true,
-   "count": 0,
-   "method": "static"
+   "count": 10,
+   "method": "browser"
   },
   "씽유-대외활동-무용-축제": {
    "ok": true,
-   "count": 0,
-   "method": "static"
+   "count": 17,
+   "method": "browser"
   },
   "씽유-대외활동-문화-예술-서포터즈": {
    "ok": true,
@@ -381,8 +378,8 @@
   },
   "씽유-대외활동-문화-예술-기자단": {
    "ok": true,
-   "count": 4,
-   "method": "browser"
+   "count": 0,
+   "method": "static"
   },
   "씽유-대외활동-문화-예술-예술": {
    "ok": true,
@@ -396,8 +393,8 @@
   },
   "씽유-대외활동-문화-예술-공연": {
    "ok": true,
-   "count": 0,
-   "method": "static"
+   "count": 17,
+   "method": "browser"
   },
   "예술의전당-소식-서포터즈-하우스-어텐던트": {
    "ok": true,
