@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-20T08:29+09:00",
+ "updated": "2026-12-20T10:18+09:00",
  "sources": {
   "사람인": {
    "ok": true,
-   "count": 609
+   "count": 621
   },
   "네이버 채용": {
    "ok": true,
@@ -10084,7 +10084,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": true,
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "closed": false
   },
   {
@@ -16111,7 +16111,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": true,
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "closed": false
   },
   {
@@ -16734,7 +16734,7 @@
    "initial": true,
    "requirements": "·  정부지원사업·국가 R&D 과제관리 또는 관련 사업기획 경력 5년 이상\n·  지원사업 신청 또는 사업계획서 작성을 주도하고, 과제 운영과 사업비 정산까지 담당한 경험이 있는 분\n·  복수 과제의 예산·마감·보고 일정을 관리하고, 집행 기준이 불명확한 경우 근거를 확인해 대응할 수 있는 분",
    "req_checked": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "closed": false
   },
   {
@@ -26477,7 +26477,7 @@
    "initial": true,
    "requirements": "· 경력 무관 (신입 지원 가능)\n· 학력무관, 졸업 예정자 지원가능",
    "req_checked": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "closed": false
   },
   {
@@ -26777,7 +26777,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "closed": false
   },
   {
@@ -34635,7 +34635,7 @@
    "initial": true,
    "requirements": "· 경력 2년 이상\n· 대학교졸업(4년)이상",
    "req_checked": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "closed": false
   },
   {
@@ -38558,6 +38558,36 @@
    "closed": false
   },
   {
+   "id": "saramin-55692131",
+   "company": "메가존(주)",
+   "title": "[메가존] [MZD] 제조AX센터 아키텍트 및 컨설턴트 영입",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55692131",
+   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55692131&rec_seq=0",
+   "career": "신입 가능",
+   "career_detail": "신입·경력",
+   "education": "학력무관",
+   "emp_type": "정규직",
+   "location": "경기 과천시",
+   "deadline": null,
+   "always_open": true,
+   "source": "사람인",
+   "jobs": [
+    "DX 컨설팅"
+   ],
+   "target": null,
+   "target_cat": null,
+   "wish": null,
+   "wish_roles": [],
+   "headhunter": false,
+   "intern": false,
+   "first_seen": "2026-12-20",
+   "initial": false,
+   "requirements": null,
+   "req_checked": true,
+   "last_seen": "2026-12-20",
+   "closed": false
+  },
+  {
    "id": "saramin-55692247",
    "company": "(주)동우지씨에스",
    "title": "[동우GCS] 경력 인사총무 담자 채용",
@@ -39334,7 +39364,7 @@
    "initial": false,
    "requirements": "· 경력 3년 이상 ~ 7년 이하\n· 대학교졸업(4년)이상\n·  정부지원사업(R&D 또는 사업화) 사업계획서 작성과 사업비 정산 실무 경력\n·  경영기획, 사업기획, 재무, 투자유치 중 하나 이상의 실무 경력 (3~7년)\n·  스스로 문제를 정의하고 끝까지 실행하는 오너십\n·  엑셀·PPT·구글시트 활용 능력",
    "req_checked": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "closed": false
   },
   {
@@ -44144,6 +44174,8 @@
    "always_open": false,
    "source": "사람인",
    "jobs": [
+    "경영혁신",
+    "PI",
     "경영전략·경영기획"
    ],
    "target": null,
@@ -48642,7 +48674,7 @@
    "initial": false,
    "requirements": null,
    "req_checked": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "closed": false
   },
   {
@@ -54981,7 +55013,7 @@
    "initial": false,
    "requirements": null,
    "req_checked": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "closed": false
   },
   {
@@ -62506,7 +62538,7 @@
    "initial": false,
    "requirements": null,
    "req_checked": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "closed": false
   },
   {
@@ -65797,7 +65829,7 @@
    "initial": false,
    "requirements": "· . 컨설팅 경력 7~ 10년 이상의 컨설팅펌 소속 또는 프리랜서\n· . 대상직급 : Senior Manager / Director\n· . 업종경험 : 전자제조, 유통서비스, EPC, 자동차부품\n· . SAP ERP 모듈 지식 및 관련 PI pjt 경험\n·  재무회계(FI)\n·  관리회계(CO, PS)\n·  자재(MM)\n·  생산(PP)",
    "req_checked": true,
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-20",
    "closed": false
   },
   {
