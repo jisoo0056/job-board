@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:10+09:00",
+ "updated": "2026-12-22T12:21+09:00",
  "companies": {
   "__alio__": {
    "ok": false,
@@ -236,7 +236,7 @@
   },
   "경기문화재단": {
    "ok": true,
-   "count": 0,
+   "count": 13,
    "method": "static"
   },
   "부천문화재단": {
@@ -300,8 +300,9 @@
    "method": "static"
   },
   "OD-컴퍼니": {
-   "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.odmusical.com/community/carreers\", waiting until \"load\"\n"
+   "ok": true,
+   "count": 0,
+   "method": "static"
   },
   "KBS교향악단-사무국": {
    "ok": true,
