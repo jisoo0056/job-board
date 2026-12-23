@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:31+09:00",
+ "updated": "2026-12-23T11:27+09:00",
  "jobs": [
   {
    "id": "alio-306917",
@@ -18531,6 +18531,46 @@
    "first_seen": "2026-12-23",
    "initial": false,
    "detail_checked": false,
+   "last_seen": "2026-12-23",
+   "closed": false
+  },
+  {
+   "id": "21eeaeef5e70",
+   "company": "아트센터 인천",
+   "company_id": "아트센터-인천",
+   "group": "공연장",
+   "title": "무대보조인력(크루) 채용 공고",
+   "url": "https://www.aci.or.kr/PageLink.do?menuNo=040000&subMenuNo=040100&thirdMenuNo=&link=forward%3A%2Fcop%2Fbbs%2FselectBoardList.do%3FbbsId%3Dnotice_main&conText=%2Fmain&tempParam1=&spring-security-redirect=%2Fmain%2FmainPage.do",
+   "type": null,
+   "tags": [],
+   "career": null,
+   "posted": "2026-12-23",
+   "deadline": null,
+   "closed_mark": false,
+   "source": "기관 홈페이지",
+   "first_seen": "2026-12-23",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-23",
+   "closed": false
+  },
+  {
+   "id": "5548b0793f76",
+   "company": "부평구문화재단",
+   "company_id": "부평구문화재단",
+   "group": "공공문화재단",
+   "title": "(재)인천광역시부평구문화재단 문화사업본부 2027년 제1회 기간제근로자 채용 공고",
+   "url": "https://www.bpcf.or.kr/bpcf/bbs/BMSR00001/view.do?boardId=14282&menuNo=200059&gubunCd=",
+   "type": "계약직",
+   "tags": [],
+   "career": null,
+   "posted": "2026-12-23",
+   "deadline": null,
+   "closed_mark": false,
+   "source": "기관 홈페이지",
+   "first_seen": "2026-12-23",
+   "initial": false,
+   "detail_checked": 2,
    "last_seen": "2026-12-23",
    "closed": false
   }
