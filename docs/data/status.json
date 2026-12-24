@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:24+09:00",
+ "updated": "2026-12-24T11:42+09:00",
  "companies": {
   "__alio__": {
    "ok": false,
@@ -236,7 +236,7 @@
   },
   "경기문화재단": {
    "ok": true,
-   "count": 13,
+   "count": 0,
    "method": "static"
   },
   "부천문화재단": {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:24+09:00",
+ "updated": "2026-12-24T11:42+09:00",
  "jobs": [
   {
    "id": "alio-306917",
@@ -18948,6 +18948,27 @@
    "posted": "2026-12-18",
    "deadline": "2026-12-31",
    "region": "서울특별시 마포구 매봉산로 45",
+   "source": "아트모아",
+   "first_seen": "2026-12-24",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-24",
+   "closed": false
+  },
+  {
+   "id": "artmore-96251",
+   "company": "(재)연수문화재단",
+   "company_id": null,
+   "group": "기타 문화예술 기관",
+   "title": "(재)연수문화재단 2026년 제7차 직원(기간제근로자) 공개채용 공고",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96251",
+   "type": "계약직",
+   "type_detail": "계약직",
+   "tags": [],
+   "career": "신입",
+   "posted": "2026-12-24",
+   "deadline": "2027-01-13",
+   "region": "인천 연수구 비류대로 299 (청학동)",
    "source": "아트모아",
    "first_seen": "2026-12-24",
    "initial": false,
