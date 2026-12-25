@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:42+09:00",
+ "updated": "2026-12-25T09:16+09:00",
  "companies": {
   "__alio__": {
    "ok": false,
@@ -137,7 +137,7 @@
   },
   "아트모아": {
    "ok": true,
-   "count": 239,
+   "count": 242,
    "method": "artmore"
   },
   "LG아트센터": {
@@ -201,8 +201,9 @@
    "method": "static"
   },
   "샤롯데씨어터": {
-   "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.charlottetheater.co.kr/customer/notice/list.asp\", waiting until \"load\"\n"
+   "ok": true,
+   "count": 0,
+   "method": "static"
   },
   "롯데콘서트홀": {
    "ok": true,
@@ -281,7 +282,7 @@
   },
   "수원문화재단": {
    "ok": true,
-   "count": 0,
+   "count": 1,
    "method": "static"
   },
   "우란문화재단": {
@@ -375,7 +376,7 @@
   },
   "씽유-대외활동-문화-예술-서포터즈": {
    "ok": true,
-   "count": 7,
+   "count": 6,
    "method": "browser"
   },
   "씽유-대외활동-문화-예술-기자단": {
