@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:02+09:00",
+ "updated": "2026-12-26T11:22+09:00",
  "companies": {
   "__alio__": {
    "ok": false,
@@ -237,7 +237,7 @@
   },
   "경기문화재단": {
    "ok": true,
-   "count": 13,
+   "count": 0,
    "method": "static"
   },
   "부천문화재단": {
@@ -261,9 +261,8 @@
    "method": "static"
   },
   "경기연구원": {
-   "ok": true,
-   "count": 3,
-   "method": "static"
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.gri.re.kr/\", waiting until \"load\"\n"
   },
   "용산문화재단": {
    "ok": true,
@@ -301,9 +300,8 @@
    "method": "static"
   },
   "OD-컴퍼니": {
-   "ok": true,
-   "count": 0,
-   "method": "static"
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.odmusical.com/community/carreers\", waiting until \"load\"\n"
   },
   "KBS교향악단-사무국": {
    "ok": true,
