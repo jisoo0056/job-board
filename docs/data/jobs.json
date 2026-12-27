@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T08:41+09:00",
+ "updated": "2026-12-27T10:35+09:00",
  "jobs": [
   {
    "id": "alio-306917",
@@ -377,7 +377,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "closed": true
   },
   {
@@ -397,7 +397,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "closed": true
   },
   {
@@ -417,7 +417,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "closed": true
   },
   {
@@ -15818,7 +15818,7 @@
    "first_seen": "2026-12-15",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "closed": true
   },
   {
@@ -17777,7 +17777,7 @@
    "first_seen": "2026-12-21",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "closed": false
   },
   {

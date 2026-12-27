@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T08:56+09:00",
+ "updated": "2026-12-27T10:49+09:00",
  "sources": {
   "사람인": {
    "ok": true,
-   "count": 613
+   "count": 615
   },
   "네이버 채용": {
    "ok": true,
@@ -83404,6 +83404,37 @@
    "closed": false
   },
   {
+   "id": "saramin-55934486",
+   "company": "주식회사맨파워써치",
+   "title": "AX 컨설턴트 [중견그룹 IT계열사] - 외국인 제외",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55934486",
+   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55934486&rec_seq=0",
+   "career": "경력",
+   "career_detail": "경력 8~15년",
+   "education": "대졸↑",
+   "emp_type": "정규직",
+   "location": "서울 마포구",
+   "deadline": "2027-01-25",
+   "always_open": false,
+   "source": "사람인",
+   "jobs": [
+    "AX 전략기획",
+    "DX 컨설팅"
+   ],
+   "target": null,
+   "target_cat": null,
+   "wish": null,
+   "wish_roles": [],
+   "headhunter": true,
+   "intern": false,
+   "first_seen": "2026-12-27",
+   "initial": false,
+   "requirements": "·     AX/IT 컨설팅, 대형 SI, 기업 프로세스 혁신(PI) 또는 IT 전략 기획 관련 실무 경력 3년 이상이신 분\n·     제조, 공급망(SCM), 물류, 생산(MES), 재무/원가 회계 등 엔터프라이즈 업무 프로세스 중 최소 1개 영역에 대한 기본 이해도 및 프로젝트 참여 경험이 있으신 분\n·     모호하고 새로운 문제 상황에서도 논리적으로 현상을 쪼개고 구조화하여 해결책을 찾아가는 Problem Solving 스킬을 갖추신 분\n·     일방적인 지시나 수용이 아닌, 팀원 및 현업과의 적극적인 토론과 피드백을 통해 협력하는 커뮤니케이션 스타일을 가지신 분",
+   "req_checked": true,
+   "last_seen": "2026-12-27",
+   "closed": false
+  },
+  {
    "id": "saramin-55934529",
    "company": "주식회사맨파워써치",
    "title": "IT 사업기획 담당자 [중견그룹 IT계열사]",
@@ -83550,6 +83581,37 @@
    "first_seen": "2026-12-27",
    "initial": false,
    "requirements": "· 학사 이상 (전산학, 산업공학, 데이터사이언스, 경영정보 등 IT관련학과 전공자 우대)\n· IT기획, IT전략, IT사업관리 등 관련업무 경력 5년 이상 (필수요건)\n· IT사업계획 및 예산 수립, 관리 경험자\n· IT프로젝트 기획 및 관리 경험자\n· IT 인프라, 시스템 개발, 운영 등 IT 전반에 대한 이해도 보유자\n· 경영진 보고자료 및 기획 문서 작성 역량 보유자\n· 유관부서 및 외부 협력사와의 원활한 커뮤니케이션 역량 보유자\n· 대요건)\n· 금융업 IT전략/기획 업무 경력자\n· 비지니스 영어 커뮤니케이션 능력자 (보고/회의 가능 수준)\n· 경영진 및 이사회 대상 IT관련 보고자료 작성 경험자\n· 참고사항",
+   "req_checked": true,
+   "last_seen": "2026-12-27",
+   "closed": false
+  },
+  {
+   "id": "saramin-55935722",
+   "company": "(주)스카우트플랜",
+   "title": "인사시스템 기획·구축 (HRIS/e-HR/HRMS 분야)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55935722",
+   "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55935722&rec_seq=0",
+   "career": "경력",
+   "career_detail": "경력 8~18년",
+   "education": "학력무관",
+   "emp_type": "정규직",
+   "location": "서울 강남구",
+   "deadline": "2027-01-15",
+   "always_open": false,
+   "source": "사람인",
+   "jobs": [
+    "HR Transformation",
+    "HR Planning"
+   ],
+   "target": null,
+   "target_cat": null,
+   "wish": null,
+   "wish_roles": [],
+   "headhunter": false,
+   "intern": false,
+   "first_seen": "2026-12-27",
+   "initial": false,
+   "requirements": "· 경력 8년 이상 ~ 18년 이하\n· 학력무관",
    "req_checked": true,
    "last_seen": "2026-12-27",
    "closed": false
