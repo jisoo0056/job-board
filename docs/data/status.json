@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T11:22+09:00",
+ "updated": "2026-12-27T08:41+09:00",
  "companies": {
   "__alio__": {
    "ok": false,
-   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1051000/recruitment/list?serviceKey=e228aa54c5040fa7f04e1960d972246bb22309007121a0e732284cbbce312e15&resultType=json&numOfRows=100&ongoingYn=Y&pageNo=5 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHIL"
   },
   "예술경영지원센터": {
    "ok": false,
@@ -137,7 +137,7 @@
   },
   "아트모아": {
    "ok": true,
-   "count": 242,
+   "count": 239,
    "method": "artmore"
   },
   "LG아트센터": {
@@ -256,13 +256,13 @@
    "method": "browser"
   },
   "인천연구원": {
-   "ok": true,
-   "count": 5,
-   "method": "static"
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.ii.re.kr/\", waiting until \"load\"\n"
   },
   "경기연구원": {
-   "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.gri.re.kr/\", waiting until \"load\"\n"
+   "ok": true,
+   "count": 3,
+   "method": "static"
   },
   "용산문화재단": {
    "ok": true,
