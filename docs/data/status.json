@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:35+09:00",
+ "updated": "2026-12-28T08:57+09:00",
  "companies": {
   "__alio__": {
    "ok": false,
@@ -137,7 +137,7 @@
   },
   "아트모아": {
    "ok": true,
-   "count": 239,
+   "count": 237,
    "method": "artmore"
   },
   "LG아트센터": {
@@ -237,7 +237,7 @@
   },
   "경기문화재단": {
    "ok": true,
-   "count": 0,
+   "count": 13,
    "method": "static"
   },
   "부천문화재단": {
@@ -252,7 +252,7 @@
   },
   "서울연구원": {
    "ok": true,
-   "count": 2,
+   "count": 1,
    "method": "browser"
   },
   "인천연구원": {
