@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:57+09:00",
+ "updated": "2026-12-28T11:11+09:00",
  "jobs": [
   {
    "id": "alio-306917",
@@ -16243,7 +16243,7 @@
    "first_seen": "2026-12-16",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-28",
    "closed": false
   },
   {
@@ -19389,6 +19389,49 @@
    "region": "경기 시흥시 매화산단로 61 (도창동)",
    "source": "아트모아",
    "first_seen": "2026-12-27",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-28",
+   "closed": false
+  },
+  {
+   "id": "697a89b6adb5",
+   "company": "KBS 한국방송공사",
+   "company_id": "KBS-한국방송공사",
+   "group": "기업",
+   "title": "[대전총국] 연봉직(육아휴직대체인력/수신료업무지원) 채용 공고",
+   "url": "https://recruit.kbs.co.kr/board/recruitDetail.do?boardNo=2894",
+   "type": "계약직",
+   "tags": [],
+   "career": "신입",
+   "posted": "2026-12-28",
+   "deadline": "2027-01-13",
+   "closed_mark": false,
+   "source": "기관 홈페이지",
+   "first_seen": "2026-12-28",
+   "initial": false,
+   "detail_checked": 2,
+   "last_seen": "2026-12-28",
+   "closed": false
+  },
+  {
+   "id": "artmore-96273",
+   "company": "국립현대미술관",
+   "company_id": "국립현대미술관",
+   "group": "문체부 산하 공공기관",
+   "title": "(재)국립현대미술관문화재단 사무국장 채용공고",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96273",
+   "type": "정규직",
+   "type_detail": "정규직",
+   "tags": [
+    "경영지원"
+   ],
+   "career": "경력",
+   "posted": "2026-12-28",
+   "deadline": "2027-01-10",
+   "region": "서울 종로구 삼청로 30 (소격동)",
+   "source": "아트모아",
+   "first_seen": "2026-12-28",
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-28",

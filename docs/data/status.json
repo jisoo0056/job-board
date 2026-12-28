@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:57+09:00",
+ "updated": "2026-12-28T11:11+09:00",
  "companies": {
   "__alio__": {
    "ok": false,
@@ -237,7 +237,7 @@
   },
   "경기문화재단": {
    "ok": true,
-   "count": 13,
+   "count": 0,
    "method": "static"
   },
   "부천문화재단": {
@@ -406,7 +406,7 @@
   },
   "KBS-한국방송공사": {
    "ok": true,
-   "count": 8,
+   "count": 6,
    "method": "static"
   },
   "MBC-문화방송": {
