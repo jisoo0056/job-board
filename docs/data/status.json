@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:11+09:00",
+ "updated": "2026-12-29T11:58+09:00",
  "companies": {
   "__alio__": {
    "ok": false,
@@ -137,7 +137,7 @@
   },
   "아트모아": {
    "ok": true,
-   "count": 237,
+   "count": 233,
    "method": "artmore"
   },
   "LG아트센터": {
@@ -172,7 +172,7 @@
   },
   "구로아트밸리": {
    "ok": true,
-   "count": 2,
+   "count": 3,
    "method": "static"
   },
   "쿼드-대학로": {
@@ -237,7 +237,7 @@
   },
   "경기문화재단": {
    "ok": true,
-   "count": 0,
+   "count": 13,
    "method": "static"
   },
   "부천문화재단": {
@@ -282,7 +282,7 @@
   },
   "수원문화재단": {
    "ok": true,
-   "count": 1,
+   "count": 2,
    "method": "static"
   },
   "우란문화재단": {
@@ -301,8 +301,9 @@
    "method": "static"
   },
   "OD-컴퍼니": {
-   "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.odmusical.com/community/carreers\", waiting until \"load\"\n"
+   "ok": true,
+   "count": 0,
+   "method": "static"
   },
   "KBS교향악단-사무국": {
    "ok": true,
@@ -406,7 +407,7 @@
   },
   "KBS-한국방송공사": {
    "ok": true,
-   "count": 6,
+   "count": 7,
    "method": "static"
   },
   "MBC-문화방송": {
