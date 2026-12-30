@@ -1,9 +1,10 @@
 {
- "updated": "2026-12-29T13:26+09:00",
+ "updated": "2026-12-30T10:42+09:00",
  "sources": {
   "사람인": {
-   "ok": true,
-   "count": 895
+   "ok": false,
+   "count": 0,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/recruit?searchword=%EC%9B%90%ED%8B%B0%EB%93%9C"
   },
   "네이버 채용": {
    "ok": true,
@@ -11,7 +12,7 @@
   },
   "토스 채용": {
    "ok": true,
-   "count": 358
+   "count": 357
   }
  },
  "targets": [
@@ -138,7 +139,7 @@
    "initial": false,
    "requirements": "· 일본어 및 한국어로 원활한 비즈니스 커뮤니케이션이 가능한 분\n· 일본 유저의 콘텐츠 취향과 트렌드에 대한 이해가 깊은 분\n· 정량/정성 데이터를 분석하고 인사이트를 도출하는 데 강점이 있는 분\n· 연차 4년 이상이신 분",
    "req_checked": true,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": false
   },
   {
@@ -168,7 +169,7 @@
    "initial": false,
    "requirements": "· IT 인프라·클라우드 구축 및 운영 프로젝트의 PM/PMO 또는 전략기획 관련 경력을\n· 7년 이상\n· 보유하신 분\n· 데이터센터·서버·네트워크 등 IT 인프라에 대한 이해를 갖추고, 실행 조직과 직접 협업하여 프로젝트를 완수한 경험을 보유하신 분\n· 프로젝트의 일정·리스크를 관리하고, 복잡한 문제를 구조화하여 의사결정에 필요한 대안과 권고안을 도출한 경험을 보유하신 분\n· 경영진 보고 자료 작성 및 다양한 이해관계자와의 원활한 커뮤니케이션 역량을 갖추신 분\n· Excel 등 데이터 분석 도구와 생성형 AI를 활용한 데이터 가공·분석 역량을 갖추신 분",
    "req_checked": true,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": false
   },
   {
@@ -6626,7 +6627,7 @@
    "requirements": "· 경력 2년 이상\n· 대학졸업(2,3년)이상\n·  관련  업무 경력 2년 이상\n·  경영기획, 관리회계, 재무.회계관련 실무 경험 보유자\n·  Excel, ERP, BI Tool 등 데이터 분석 툴 활용 능력\n·  경영실적 및 손익자료에 대한 기본적인 이해와 분석 능력 보유자",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55430723",
@@ -7080,7 +7081,7 @@
    "requirements": "· 경력 3년 이상 ~ 8년 이하\n· 대학교졸업(4년)이상",
    "req_checked": true,
    "last_seen": "2026-12-13",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55439763",
@@ -7260,7 +7261,7 @@
    "requirements": "· 공연·문화콘텐츠 기획 또는 마케팅에 관심이 있는 분\n· SNS, 유튜브, 블로그 등 온라인 채널 운영에 익숙한 분\n· 공연·행사·콘텐츠 현장 운영에 책임감 있게 참여할 수 있는 분\n· 출연진, 아티스트, 외부 파트너와 원활하게 커뮤니케이션할 수 있는 분\n· 기획부터 홍보, 현장 운영까지 흐름을 이해하고 실행할 수 있는 분",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55441407",
@@ -7290,7 +7291,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-16",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55441414",
@@ -7380,7 +7381,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55441915",
@@ -7441,7 +7442,7 @@
    "requirements": "· ㆍ학력 : 대졸 이상 (4년)\n· ㆍ경력 : 과장/차장급 (경력 7년 이상)\n· 경영기획\n· 재무회계 담당\n· 담당업무\n· 주요업무\n· 담당업무\n· ㆍ예산 수립 및 관리를 통한 해외법인 운영, 실적 관리\n· ㆍ프로젝트 단위 월간 실행 및 원가 분석\n· ㆍ국내/외 별도 및 연결 기준 결산 검토\n· ㆍ사업 주요 지표 관리 및 분석\n· ㆍ기타 기획 업무",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55442505",
@@ -7471,7 +7472,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55446025",
@@ -11953,7 +11954,7 @@
    "requirements": "· 고 있어요\n· 경력 무관 (신입 지원 가능)\n· 컴퓨터공학, 소프트웨어, 인공지능, 데이터사이언스 관련 전공 (2·3년제 포함, 졸업예정자 지원 가능)\n· Python으로 직접 프로젝트를 개발해 본 분\n· 자료구조와 알고리즘 기초가 탄탄한 분\n· AI 도구를 활용해 개발하고, 그 결과를 스스로 검증할 수 있는 분\n· 무엇을 만드는지보다 왜 만드는지를 먼저 설명할 수 있는 분\n· 제조 현장에 직접 가서 문제를 이해하고 해결하는 분\n· 신발 산업을 몰라도, 새로운 분야를 빠르게 이해하고 제품에 적용할 수 있는 분\n· 자기 의견을 분명히 말하면서도 다른 의견에 열려 있는 분\n· 사용자 입장에서 결과물의 가치를 판단할 수 있는 분\n· ✨ 이런 경험이 있다면 더 좋아요",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55504319",
@@ -19433,7 +19434,7 @@
    "requirements": "·  경영기획, 전략기획, 사업기획, IR, 경영관리 등 관련 업무 경력\n· 5년 이상\n· 대학교졸업(4년)이상\n·  전사 경영계획 및 KPI 관리 업무 경험\n·  이사회, 주주총회 등 주요 경영회의체 운영 경험\n·  경영진 보고자료 및 기획자료 작성 역량\n·  MS Office(Excel, PowerPoint 등) 활용 능력",
    "req_checked": true,
    "last_seen": "2026-12-26",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55579886",
@@ -40392,7 +40393,7 @@
    "requirements": "· 경력 무관 (신입 지원 가능)\n· 대학교졸업(4년)이상, 졸업 예정자 지원가능",
    "req_checked": true,
    "last_seen": "2026-11-30",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55699499",
@@ -41689,7 +41690,7 @@
    "requirements": "· ㆍ인사 분야 경력 10년 이상, 인사 조직의 리더(팀장·본부장·임원)\n· 경력 보유\n· ㆍ조직문화 프로그램을 기획해 조직에 정착시킨 경험\n· ㆍ인사 평가·보상 제도를 직접 설계하고 전사에 적용·운영한 경험\n· ㆍ근로기준법 등 노동 관계법에 대한 실무 이해와 노무 리스크 관리 경험",
    "req_checked": true,
    "last_seen": "2026-12-16",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55704744",
@@ -67124,7 +67125,7 @@
    "requirements": "· 경력 7년 이상 ~ 15년 이하\n· 대학교졸업(4년)이상",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55827432",
@@ -67156,7 +67157,7 @@
    "requirements": "· 경력 10년 이상 ~ 17년 이하\n· 대학교졸업(4년)이상",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55827561",
@@ -67217,7 +67218,7 @@
    "requirements": "· IT/SW 기획, 기술 컨설팅, 디지털 전환 또는 IT 프로젝트 리딩 경력 7년 이상\n· 최신 AI 기술 및 기업 환경에서의 AI 활용에 대한 이해\n· 업무 프로세스 분석 및 AI 도입 과제·실행 계획 수립 역량\n· AI/IT 시스템 도입 타당성 검토 및 프로젝트 추진 경험\n· 기술·비즈니스 조직 간 협업 조율 및 프로젝트 리딩 역량",
    "req_checked": true,
    "last_seen": "2026-12-16",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55827914",
@@ -67277,7 +67278,7 @@
    "requirements": "· 경력 8년 이상\n· 대학교졸업(4년)이상\n· 영어 커뮤니케이션 가능자",
    "req_checked": true,
    "last_seen": "2026-12-14",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55828075",
@@ -67457,7 +67458,7 @@
    "requirements": "· 경력 8년 이상\n· 대학교졸업(4년)이상\n· 2.자격요건\n· .학력 : 학사 이상 (산업공학, MIS 등 관련 전공자 우대)\n· .경력 : 총경력 10년 이상\n· 컨설팅펌, 빅테크, 대기업/제조업에서 DX·AX 전략 수립 및 실행 경험 보유자\n· .주요경력\n· 생성형 AI 기반 사내 시스템 구축 또는 B2B 솔루션 사업화 경험\n· 기업 내 DX 또는 AI 도입 프로젝트를 기획부터 현업 확산까지 리딩한 경험\n· 제조·화학산업 비즈니스 프로세스에 대한 높은 이해도\n· 3.직급 : 차부장급 (경력에 따라 협의), 정규직\n· 4.근무지 : 서울 본사 강남",
    "req_checked": true,
    "last_seen": "2026-12-16",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55828426",
@@ -67699,7 +67700,7 @@
    "requirements": "· 경력 4년 이상 ~ 11년 이하\n· 대학교졸업(4년)이상\n·  관련 프로젝트 경력 3년 이상 경험자로 총 5년 이상자\n·  국내 Top-tier기업 마케팅/영업/기획/PI/혁신 조직 출신자",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55830152",
@@ -67789,7 +67790,7 @@
    "requirements": "· 'ㆍ학력 : 4년제 대학 학사 이상 (졸업예정자 포함), 전공 무관\n· ㆍ경력 : 신입 (관련 분야 인턴 경력자 지원 가능)\n· ㆍ영문 이메일·사업문서 작성 및 회의 참석이 가능한 비즈니스 영어 역량 보유자\n· ㆍMS Office(PowerPoint, Excel, Word) 활용 능숙자\n· ㆍ해외 출장에 결격사유가 없는 분\n· [채용직급]",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55830464",
@@ -68090,7 +68091,7 @@
    "requirements": "· 경력 8년 이상 ~ 18년 이하\n· 대학교졸업(4년)이상\n· 전략 컨설팅, 전략/경영기획, PE, IB 등 유관 경력 5년 이상\n· 비정형 문제를 스스로 구조화하고, 가설 기반 분석을 통해 결론과 실행안까지 도출해 본 분\n· 시장 사이징, 사업/재무 모델링 등 정량 분석 역량과 경영진 보고용 문서 작성 역량\n· 다양한 본부/직급의 이해관계자와 소통하며 합의를 만들고 실행을 이끌어 본 분\n· 영어 비즈니스 커뮤니케이션 가능자",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55832120",
@@ -68120,7 +68121,7 @@
    "requirements": "· 경력 2년 이상 ~ 7년 이하\n· 대학교졸업(4년)이상\n· 전략 컨설팅, 전략/경영기획, PE, IB 등 유관 경력 2년 이상\n· 비정형 문제에 대한 분석 구조를 설계하고, 데이터를 수집, 가공하여 결론까지 도출해 본 분\n· 시장 사이징, 사업/재무 모델링 등 정량 분석 역량과 경영진 보고용 문서 작성 역량\n· 영어 비즈니스 커뮤니케이션 가능자",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55832279",
@@ -68273,7 +68274,7 @@
    "requirements": "·  4년제 학사이상\n·  ISP, IT, 프로세스 혁신에 대한 전반적인 지식\n·  다양한 Industry 경험 선호 (수주산업(EPC), 소형 건설기계, 전자 소재, 로봇 등)\n·  유관 경력 10년 이상\n·  ISP, PI 프로젝트 경력\n·  ERP 구축 PM/PMO 경험(SAP을 위한 PI경험 우대)\n· 이직횟수 적을수록 유리",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55832816",
@@ -68363,7 +68364,7 @@
    "requirements": "·  4년제대졸이상\n·  전략기획, 사업기획, 마케팅, IR 등 관련 분야 8~15년 내외 경력\n·  사업계획서·기술사업계획서 등 주요 기획 문서를 직접 작성한 경험\n·  복잡한 기술·사업 내용을 구조화하고 논리적으로 문서화할 수 있는 역량\n·  소규모 조직에서 Hands-on으로 직접 기획·실행이 가능한 분\n·  경영진 및 외부 이해관계자와의 커뮤니케이션 역량",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55833125",
@@ -68393,7 +68394,7 @@
    "requirements": "· 학력 : 대졸 이상\n· IT/소프트웨어 및 컨설팅 분야 경력 7년 이상 (과장~임원급)\n· 회계법인 Big 4 컨설팅펌, 상위 IT 컨설팅사, 또는 대기업 IT계열사(SI) 출신자\n· 대기업 및 그룹사 대상 IT/업무 프로세스 컨설팅 주도 및 프로젝트 리딩 경험자\n· AI 기술 구조(아키텍처) 및 최신 트렌드에 대한 이해와 관련 프로젝트 수행 경험자\n· AX(AI 전환) 및 DX(디지털 전환) 프로젝트 리딩 경험자",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55833454",
@@ -68423,7 +68424,7 @@
    "requirements": "· 경력: 5년~10년\n· 학력: 4년제 대졸\n· 식품·축산·농업 등 관련 산업에 대한 이해 또는 관심 보유자\n· 전략기획, 경영기획, 신사업개발, M&A 등 관련 업무 경력 보유자\n· 산업 및 시장 분석을 통한 사업기회 발굴 및 전략적 사고 역량 보유자\n· 재무제표 분석 및 사업성 검토에 대한 기본 이해와 실무 역량 보유자",
    "req_checked": true,
    "last_seen": "2026-12-14",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55833561",
@@ -68573,7 +68574,7 @@
    "requirements": "·  초대졸 이상\n·  유관 경력 1년 이상이신 분\n·  HR 관련 업무 경험이 있으신 분 우대\n·  MS Office 등 문서 활용 능력이 가능하신 분",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55834383",
@@ -68633,7 +68634,7 @@
    "requirements": "· Strong work ethic with commitment to teamwork and learning\n· High ability to solve business problem with logical thinking, efficient communication skills, and business sense\n· Genuine enthusiasm and curiosity for tech\n· Fluency in Mandarin Chinese is required\n· 5. 우대조건\n· Preference for candidates with prior experience at top-tier strategy consulting firms\n· (e.g., McKinsey, Bain, BCG), including internship experience.",
    "req_checked": true,
    "last_seen": "2026-12-28",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55834493",
@@ -68663,7 +68664,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-17",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55834534",
@@ -68693,7 +68694,7 @@
    "requirements": "· 10+ years of HR experience (luxury retail or FMCG industry",
    "req_checked": true,
    "last_seen": "2026-12-17",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55834541",
@@ -69087,7 +69088,7 @@
    "requirements": "· 경력 10년 이상\n· 대학교졸업(4년)이상\n· 1. CFO\n· 및 COO역할\n· 업무수행 가능하신 분\n· 2. 사업계획 및 전략수립 실행 관리\n· 3. 회계\n· 투자평가 업무총괄\n· 4. 사내제도 및 프로세스 수립 운영관리\n· 5. 대표이사 수명업무 및 임원회의 주관",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55835968",
@@ -69117,7 +69118,7 @@
    "requirements": "· 경력 13년 이상\n· 대학교졸업(4년)이상\n· 영어 회화 가능자",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55836170",
@@ -69361,7 +69362,7 @@
    "requirements": "· 학사 이상\n· 경영기획/관리, FP&A 등 관련 분야 경력 최소 12년 이상\n· 손익관리, 예산, KPI 사업계획 관련 실무경험\n· Excel, PowerPoint를 활용한 분석 및 보고서 작성 능력\n· 원활한 커뮤니케이션 및 유관부서 협업 능력",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55836920",
@@ -69391,7 +69392,7 @@
    "requirements": "· 경력 15년 이상\n· 대학교졸업(4년)이상\n· 경력 연수: 글로벌 다국적 기업 또는 이에 준하는 매트릭스 구조의 대기업 환경에서 HR/IR 실무 경력 최소 15년 이상 ~ (부장 상위 레벨 ~ 이사/상무급 역량)\n· 노무 전담 전문성: 전통 제조업뿐만 아니라 물류·유통, 글로벌 리테일(매장직 노조) 등 대규모 인원(수천 명 규모)을 직접 컨트롤하고 강성 노조 환경을 전면에서 조율해 본 트랙 레코드 필수\n· HRBP 마인드셋 (필수 필터): 비즈니스의 성장을 지원할 수 있는 인하우스 HR 관점의 정무적 노무 조율 역량 보유자\n· 영어 구동력: APAC 리전 리더십을 대상으로 직접 보고, 논리적 설득, 영문 내러티브 서면 기안(Writing)이 유창한 수준 (※ 면접을 포함한 채용 프로세스 전 과정 영어 진행)\n· Hands-on 실행력: 관리자 타성을 배제하고, 기초 데이터 추출부터 최종 협상 서류 초안 작성까지 본인의 손으로 직접 실행하고 완결하는 철저한 실무형 오너십 보유자 (기존 팀장/관리자 출신이더라도 1인 실무 체제 수용 시 지원 가능)",
    "req_checked": true,
    "last_seen": "2026-12-17",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55836942",
@@ -69451,7 +69452,7 @@
    "requirements": "· 경력 10년 이상\n· 대학교졸업(4년)이상\n· 관련 유관 직무(경영기획, FP&A, 전략/사업기획 등) 경력 10년 이상 보유자\n· 재무제표(P/L, B/S, Cash Flow)에 대한 깊은 이해 및 손익 구조 분석 역량 필수\n· 경영진 대상 논리적이고 구조화된 보고서 작성 및 발표 역량 보유자\n· Excel 및 데이터/ERP/BI 툴 활용 능숙하신 분\n· 비즈니스 영어 커뮤니케이션 가능자",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55837244",
@@ -69782,7 +69783,7 @@
    "requirements": "· 입니다.\n· ✅ 경력무관/학력무관\n· 💙이런 환경에서 일하시게 됩니다.\n· ✅ 근무 시간: 주 5일, 오전 9시부터 오후 6시까지 (점심시간 1시간 포함)\n· ✅ 근무 장소: 서울시 마포구 토정로 16, 4층 외(회사 및 고객사 사업장)\n· 💙 이런 프로세스로 채용을 진행합니다.\n· ✅ 지원 방법: 상단의 [지원하기] 클릭, 온라인 지원서 작성\n· ✅ 모집 인원: 00명",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55841270",
@@ -70023,7 +70024,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55842263",
@@ -71433,7 +71434,7 @@
    "requirements": "· 학사 이상의 학위 보유자\n· 경영, 경제, 회계 및 유관 학과 전공자 우대\n· 경영기획, 경영관리, 경영전략 등 해당 분야 업무 유경험자\n· 건설, 인테리어, 부동산개발 경력자 우대\n· 회계, 재무분야 자격증 보유자 우대\n· 원활한 커뮤니케이션 역량 보유자\n· 해외 여행에 결격 사유가 없는 자\n· 근무지: 서울시 서초구\n· 지원 서류: 이력서, 경력기술서 및 자기소개서",
    "req_checked": true,
    "last_seen": "2026-12-17",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55848474",
@@ -84240,7 +84241,7 @@
    "requirements": "· 1.더존 프로그램 실무 활용자\n· 2.급여, 4대보험 관련 실무경험\n· 3.150인 이상 사업장 실무경험\n· 활용 및 사무문서 작성\n· 능숙자 (엑셀, PPT 등)\n· 경력기술서 제출 필수",
    "req_checked": true,
    "last_seen": "2026-12-26",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55924383",
@@ -89283,7 +89284,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": false
   },
   {
@@ -89315,7 +89316,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": false
   },
   {
@@ -89407,7 +89408,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": false
   },
   {
@@ -89437,7 +89438,7 @@
    "initial": false,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": false
   },
   {
@@ -89467,7 +89468,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": false
   },
   {
@@ -89527,7 +89528,7 @@
    "initial": false,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": false
   },
   {
@@ -89557,7 +89558,7 @@
    "initial": false,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": false
   },
   {
@@ -89587,7 +89588,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": false
   },
   {
@@ -89617,7 +89618,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": false
   },
   {
@@ -89648,7 +89649,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": false
   },
   {
@@ -89710,7 +89711,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": false
   },
   {
@@ -89770,7 +89771,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": false
   },
   {
@@ -89800,7 +89801,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": false
   },
   {
@@ -89862,7 +89863,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": false
   },
   {
@@ -89892,7 +89893,7 @@
    "initial": false,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": false
   },
   {
@@ -89922,7 +89923,7 @@
    "initial": false,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": false
   },
   {
@@ -89982,7 +89983,7 @@
    "initial": false,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": false
   }
  ]
