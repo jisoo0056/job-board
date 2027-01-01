@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:47+09:00",
+ "updated": "2027-01-01T10:25+09:00",
  "jobs": [
   {
    "id": "alio-306917",
@@ -131,7 +131,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -151,7 +151,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -173,7 +173,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -275,7 +275,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -605,7 +605,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -627,7 +627,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -647,7 +647,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -667,7 +667,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -749,7 +749,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -771,7 +771,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -791,7 +791,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -811,7 +811,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -833,7 +833,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -853,7 +853,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -873,7 +873,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -893,7 +893,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -913,7 +913,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -933,7 +933,7 @@
    "first_seen": "2026-11-12",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -1789,7 +1789,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -1831,7 +1831,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -1852,7 +1852,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -2074,7 +2074,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -2140,7 +2140,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -2163,7 +2163,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -2293,7 +2293,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -2494,7 +2494,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -2578,7 +2578,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -2666,7 +2666,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -2733,7 +2733,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -2861,7 +2861,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -2903,7 +2903,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -2926,7 +2926,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -2949,7 +2949,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -3033,7 +3033,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -3140,7 +3140,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -3184,7 +3184,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -3228,7 +3228,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -3379,7 +3379,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -3444,7 +3444,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -3465,7 +3465,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -3486,7 +3486,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -3507,7 +3507,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -3549,7 +3549,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -3618,7 +3618,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -3660,7 +3660,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -3681,7 +3681,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -3702,7 +3702,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -3725,7 +3725,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -3769,7 +3769,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -3790,7 +3790,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -3811,7 +3811,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -3901,7 +3901,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -3945,7 +3945,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -4010,7 +4010,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -4031,7 +4031,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -4052,7 +4052,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -4075,7 +4075,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -4098,7 +4098,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -4119,7 +4119,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -4163,7 +4163,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -4186,7 +4186,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -4228,7 +4228,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -4270,7 +4270,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -4293,7 +4293,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -4337,7 +4337,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -4361,7 +4361,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -4382,7 +4382,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -4403,7 +4403,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -4424,7 +4424,7 @@
    "first_seen": "2026-11-12",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -4708,7 +4708,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-18",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-95294",
@@ -4969,7 +4969,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-12-14",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-95220",
@@ -5939,7 +5939,7 @@
    "first_seen": "2026-11-18",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -5981,7 +5981,7 @@
    "first_seen": "2026-11-18",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -6001,7 +6001,7 @@
    "first_seen": "2026-11-18",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -6021,7 +6021,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -6041,7 +6041,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -6061,7 +6061,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -6081,7 +6081,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -6101,7 +6101,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -6121,7 +6121,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -6141,7 +6141,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -6181,7 +6181,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -6201,7 +6201,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -6221,7 +6221,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -6281,7 +6281,7 @@
    "first_seen": "2026-11-18",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -6301,7 +6301,7 @@
    "first_seen": "2026-11-18",
    "initial": true,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -6384,7 +6384,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -6474,7 +6474,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -6537,7 +6537,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -6558,7 +6558,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -6944,7 +6944,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -6967,7 +6967,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -7013,7 +7013,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -7055,7 +7055,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -7076,7 +7076,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -7227,7 +7227,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -7249,7 +7249,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -7271,7 +7271,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -7291,7 +7291,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -7313,7 +7313,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -7333,7 +7333,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -7353,7 +7353,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -7373,7 +7373,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -7395,7 +7395,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -7415,7 +7415,7 @@
    "first_seen": "2026-11-18",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -7481,7 +7481,7 @@
    "first_seen": "2026-11-19",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -7630,7 +7630,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-30",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-95763",
@@ -7715,7 +7715,7 @@
    "first_seen": "2026-11-19",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -7825,7 +7825,7 @@
    "first_seen": "2026-11-20",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -8045,7 +8045,7 @@
    "first_seen": "2026-11-20",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -8086,7 +8086,7 @@
    "first_seen": "2026-11-20",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -8108,7 +8108,7 @@
    "first_seen": "2026-11-20",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -8128,7 +8128,7 @@
    "first_seen": "2026-11-20",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -8150,7 +8150,7 @@
    "first_seen": "2026-11-20",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -8572,7 +8572,7 @@
    "first_seen": "2026-11-21",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -8887,7 +8887,7 @@
    "first_seen": "2026-11-24",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -9174,7 +9174,7 @@
    "first_seen": "2026-11-24",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -9195,7 +9195,7 @@
    "first_seen": "2026-11-24",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -9216,7 +9216,7 @@
    "first_seen": "2026-11-24",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -9367,7 +9367,7 @@
    "first_seen": "2026-11-24",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -9409,7 +9409,7 @@
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -9666,7 +9666,7 @@
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -9708,7 +9708,7 @@
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -9939,7 +9939,7 @@
    "first_seen": "2026-11-26",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -10369,7 +10369,7 @@
    "first_seen": "2026-11-27",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -10411,7 +10411,7 @@
    "first_seen": "2026-11-27",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -10454,7 +10454,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-30",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-95784",
@@ -10542,7 +10542,7 @@
    "first_seen": "2026-11-27",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -10623,7 +10623,7 @@
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -10778,7 +10778,7 @@
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -10802,7 +10802,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-30",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-95880",
@@ -10824,7 +10824,7 @@
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -10847,7 +10847,7 @@
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -10972,7 +10972,7 @@
    "first_seen": "2026-11-29",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -10993,7 +10993,7 @@
    "first_seen": "2026-11-29",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -11268,7 +11268,7 @@
    "initial": false,
    "detail_checked": 2,
    "last_seen": "2026-12-07",
-   "closed": false
+   "closed": true
   },
   {
    "id": "a624bbfad245",
@@ -11288,7 +11288,7 @@
    "initial": false,
    "detail_checked": 2,
    "last_seen": "2026-12-07",
-   "closed": false
+   "closed": true
   },
   {
    "id": "aba59b254dfe",
@@ -11349,7 +11349,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -11432,8 +11432,8 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
-   "closed": false
+   "last_seen": "2027-01-01",
+   "closed": true
   },
   {
    "id": "artmore-95914",
@@ -11455,8 +11455,8 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
-   "closed": false
+   "last_seen": "2027-01-01",
+   "closed": true
   },
   {
    "id": "artmore-95913",
@@ -11476,8 +11476,8 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
-   "closed": false
+   "last_seen": "2027-01-01",
+   "closed": true
   },
   {
    "id": "artmore-95912",
@@ -11519,7 +11519,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-16",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-95909",
@@ -11583,7 +11583,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -11604,7 +11604,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -11625,7 +11625,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -11688,7 +11688,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -11710,7 +11710,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-30",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-95905",
@@ -11730,7 +11730,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -11793,7 +11793,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -11834,8 +11834,8 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
-   "closed": false
+   "last_seen": "2027-01-01",
+   "closed": true
   },
   {
    "id": "alio-307729",
@@ -11940,7 +11940,7 @@
    "first_seen": "2026-12-03",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -11960,7 +11960,7 @@
    "first_seen": "2026-12-03",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -12047,7 +12047,7 @@
    "first_seen": "2026-12-03",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -12110,7 +12110,7 @@
    "first_seen": "2026-12-03",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -12195,7 +12195,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-30",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-95917",
@@ -12301,8 +12301,8 @@
    "first_seen": "2026-12-03",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
-   "closed": false
+   "last_seen": "2027-01-01",
+   "closed": true
   },
   {
    "id": "artmore-95923",
@@ -12323,7 +12323,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-30",
-   "closed": false
+   "closed": true
   },
   {
    "id": "5e20d916b004",
@@ -12382,7 +12382,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -12402,7 +12402,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -12423,7 +12423,7 @@
    "initial": false,
    "detail_checked": 2,
    "last_seen": "2026-12-23",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-95949",
@@ -12443,7 +12443,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -12721,7 +12721,7 @@
    "initial": false,
    "detail_checked": 2,
    "last_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   {
    "id": "thinkyou-68462",
@@ -13087,7 +13087,7 @@
    "first_seen": "2026-12-05",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -13108,7 +13108,7 @@
    "first_seen": "2026-12-05",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -13210,7 +13210,7 @@
    "first_seen": "2026-12-06",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -13250,7 +13250,7 @@
    "first_seen": "2026-12-07",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -13271,7 +13271,7 @@
    "initial": false,
    "detail_checked": 2,
    "last_seen": "2026-12-21",
-   "closed": false
+   "closed": true
   },
   {
    "id": "cc99e39bebcd",
@@ -13310,7 +13310,7 @@
    "first_seen": "2026-12-07",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -13544,7 +13544,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -13567,7 +13567,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -13888,7 +13888,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -13929,7 +13929,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -13950,7 +13950,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -14012,8 +14012,8 @@
    "first_seen": "2026-12-09",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
-   "closed": false
+   "last_seen": "2027-01-01",
+   "closed": true
   },
   {
    "id": "8a781d3b592d",
@@ -14096,7 +14096,7 @@
    "first_seen": "2026-12-09",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -14117,7 +14117,7 @@
    "first_seen": "2026-12-09",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -14158,7 +14158,7 @@
    "first_seen": "2026-12-09",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -14179,7 +14179,7 @@
    "first_seen": "2026-12-09",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -14200,7 +14200,7 @@
    "first_seen": "2026-12-09",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -14294,20 +14294,20 @@
    "company": "경기문화재단",
    "company_id": "경기문화재단",
    "group": "공공문화재단",
-   "title": "진행 2026년 경기문화재단 제5회 직원채용(일반직 및 운영직) 채용과정 공개",
+   "title": "2026년 경기문화재단 제5회 직원채용(일반직 및 운영직) 채용과정 공개",
    "url": "https://www.ggcf.kr/boards/bulletinBoards/articles/21767",
    "type": "정규직",
    "tags": [],
    "career": null,
    "posted": "2026-12-10",
    "deadline": null,
-   "closed_mark": false,
+   "closed_mark": true,
    "source": "기관 홈페이지",
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
-   "closed": false
+   "last_seen": "2027-01-01",
+   "closed": true
   },
   {
    "id": "570e883352d5",
@@ -14326,7 +14326,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -14368,7 +14368,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -14389,7 +14389,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -14475,7 +14475,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -14519,7 +14519,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -14670,7 +14670,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -14693,7 +14693,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -14777,7 +14777,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -15181,7 +15181,7 @@
    "first_seen": "2026-12-11",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -15202,7 +15202,7 @@
    "first_seen": "2026-12-11",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -15243,8 +15243,8 @@
    "first_seen": "2026-12-11",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
-   "closed": false
+   "last_seen": "2027-01-01",
+   "closed": true
   },
   {
    "id": "artmore-96068",
@@ -15329,7 +15329,7 @@
    "first_seen": "2026-12-12",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -15350,7 +15350,7 @@
    "first_seen": "2026-12-12",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -15373,7 +15373,7 @@
    "first_seen": "2026-12-12",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -15394,7 +15394,7 @@
    "first_seen": "2026-12-12",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -15415,7 +15415,7 @@
    "first_seen": "2026-12-12",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -15438,7 +15438,7 @@
    "first_seen": "2026-12-12",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -15460,7 +15460,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-30",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-96071",
@@ -15520,7 +15520,7 @@
    "first_seen": "2026-12-13",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -15563,7 +15563,7 @@
    "first_seen": "2026-12-14",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -15880,7 +15880,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-30",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-96095",
@@ -15894,13 +15894,13 @@
    "tags": [],
    "career": "신입",
    "posted": "2026-12-15",
-   "deadline": "2026-12-20",
+   "deadline": "2027-12-20",
    "region": "서울 강남구 영동대로 513 (삼성동)",
    "source": "아트모아",
    "first_seen": "2026-12-15",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -15968,7 +15968,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-30",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-96091",
@@ -16030,7 +16030,7 @@
    "first_seen": "2026-12-15",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -16051,7 +16051,7 @@
    "first_seen": "2026-12-15",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -16072,7 +16072,7 @@
    "first_seen": "2026-12-15",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -16136,7 +16136,7 @@
    "first_seen": "2026-12-16",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -16244,7 +16244,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-96105",
@@ -16625,7 +16625,7 @@
    "first_seen": "2026-12-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -16648,7 +16648,7 @@
    "first_seen": "2026-12-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -16669,8 +16669,8 @@
    "first_seen": "2026-12-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-30",
-   "closed": false
+   "last_seen": "2027-01-01",
+   "closed": true
   },
   {
    "id": "artmore-96145",
@@ -16690,7 +16690,7 @@
    "first_seen": "2026-12-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -16753,7 +16753,7 @@
    "first_seen": "2026-12-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -16768,14 +16768,14 @@
    "tags": [],
    "career": "경력",
    "posted": "2026-12-17",
-   "deadline": "2026-12-29",
+   "deadline": "2027-02-16",
    "region": "충청남도 보령시 성주면 성주산로 673-24",
    "source": "아트모아",
    "first_seen": "2026-12-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-28",
-   "closed": true
+   "last_seen": "2027-01-01",
+   "closed": false
   },
   {
    "id": "artmore-96153",
@@ -16795,7 +16795,7 @@
    "first_seen": "2026-12-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -16900,7 +16900,7 @@
    "first_seen": "2026-12-18",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -16920,7 +16920,7 @@
    "first_seen": "2026-12-18",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -16986,7 +16986,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-28",
-   "closed": false
+   "closed": true
   },
   {
    "id": "afa142d2e58a",
@@ -17008,7 +17008,7 @@
    "first_seen": "2026-12-19",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -17384,7 +17384,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-30",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-96168",
@@ -17429,7 +17429,7 @@
    "first_seen": "2026-12-19",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -17498,7 +17498,7 @@
    "first_seen": "2026-12-19",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -17519,7 +17519,7 @@
    "first_seen": "2026-12-19",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -17540,7 +17540,7 @@
    "first_seen": "2026-12-19",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -17563,7 +17563,7 @@
    "first_seen": "2026-12-19",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -17605,7 +17605,7 @@
    "first_seen": "2026-12-19",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -17626,7 +17626,7 @@
    "first_seen": "2026-12-19",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -17778,7 +17778,7 @@
    "initial": false,
    "detail_checked": 2,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-96186",
@@ -17798,7 +17798,7 @@
    "first_seen": "2026-12-21",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -17818,7 +17818,7 @@
    "first_seen": "2026-12-22",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -17969,7 +17969,7 @@
    "first_seen": "2026-12-22",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -17990,7 +17990,7 @@
    "first_seen": "2026-12-22",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -18011,7 +18011,7 @@
    "first_seen": "2026-12-22",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -18033,7 +18033,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-30",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-96189",
@@ -18054,7 +18054,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-30",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-96188",
@@ -18075,7 +18075,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-30",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-96187",
@@ -18118,7 +18118,7 @@
    "first_seen": "2026-12-22",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -18139,7 +18139,7 @@
    "first_seen": "2026-12-22",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -18159,7 +18159,7 @@
    "first_seen": "2026-12-23",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -18174,13 +18174,13 @@
    "career": "신입",
    "posted": "2026-12-31",
    "deadline": "2026-12-31",
-   "closed_mark": false,
+   "closed_mark": true,
    "source": "기관 홈페이지",
    "first_seen": "2026-12-23",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
-   "closed": false
+   "last_seen": "2027-01-01",
+   "closed": true
   },
   {
    "id": "artmore-96220",
@@ -18269,7 +18269,7 @@
    "first_seen": "2026-12-23",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -18361,7 +18361,7 @@
    "first_seen": "2026-12-23",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -18447,7 +18447,7 @@
    "first_seen": "2026-12-23",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -18468,7 +18468,7 @@
    "first_seen": "2026-12-23",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -18489,7 +18489,7 @@
    "first_seen": "2026-12-23",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -18551,7 +18551,7 @@
    "first_seen": "2026-12-23",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -18593,7 +18593,7 @@
    "first_seen": "2026-12-24",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": true
   },
   {
@@ -18614,7 +18614,7 @@
    "initial": false,
    "detail_checked": 2,
    "last_seen": "2026-12-30",
-   "closed": false
+   "closed": true
   },
   {
    "id": "c7da41d7916b",
@@ -18633,7 +18633,7 @@
    "first_seen": "2026-12-24",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -18719,7 +18719,7 @@
    "first_seen": "2026-12-24",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -18782,7 +18782,7 @@
    "first_seen": "2026-12-24",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -18803,7 +18803,7 @@
    "first_seen": "2026-12-24",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -18824,7 +18824,7 @@
    "first_seen": "2026-12-24",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -18845,7 +18845,7 @@
    "first_seen": "2026-12-24",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -18868,7 +18868,7 @@
    "first_seen": "2026-12-24",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -18889,7 +18889,7 @@
    "first_seen": "2026-12-24",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -18910,7 +18910,7 @@
    "first_seen": "2026-12-24",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -18931,7 +18931,7 @@
    "first_seen": "2026-12-24",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -18953,7 +18953,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-30",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-96251",
@@ -18973,8 +18973,8 @@
    "first_seen": "2026-12-24",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
-   "closed": false
+   "last_seen": "2027-01-01",
+   "closed": true
   },
   {
    "id": "9b17be42a9d8",
@@ -18993,8 +18993,8 @@
    "first_seen": "2026-12-25",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
-   "closed": false
+   "last_seen": "2027-01-01",
+   "closed": true
   },
   {
    "id": "artmore-96261",
@@ -19014,7 +19014,7 @@
    "first_seen": "2026-12-25",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -19037,7 +19037,7 @@
    "first_seen": "2026-12-25",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -19060,7 +19060,7 @@
    "first_seen": "2026-12-25",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -19104,7 +19104,7 @@
    "first_seen": "2026-12-25",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -19127,7 +19127,7 @@
    "first_seen": "2026-12-25",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -19194,7 +19194,7 @@
    "first_seen": "2026-12-25",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -19217,7 +19217,7 @@
    "first_seen": "2026-12-25",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -19238,7 +19238,7 @@
    "first_seen": "2026-12-25",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -19261,7 +19261,7 @@
    "first_seen": "2026-12-25",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -19284,7 +19284,7 @@
    "first_seen": "2026-12-26",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -19351,7 +19351,7 @@
    "first_seen": "2026-12-27",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -19393,7 +19393,7 @@
    "first_seen": "2026-12-27",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -19413,7 +19413,7 @@
    "first_seen": "2026-12-28",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -19436,7 +19436,7 @@
    "first_seen": "2026-12-28",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -19516,7 +19516,7 @@
    "first_seen": "2026-12-29",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -19536,7 +19536,7 @@
    "first_seen": "2026-12-29",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -19556,7 +19556,7 @@
    "first_seen": "2026-12-29",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -19576,7 +19576,7 @@
    "first_seen": "2026-12-29",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -19599,7 +19599,7 @@
    "first_seen": "2026-12-29",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -19620,7 +19620,7 @@
    "first_seen": "2026-12-29",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -19750,7 +19750,7 @@
    "first_seen": "2026-12-29",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -19773,7 +19773,7 @@
    "first_seen": "2026-12-29",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -19794,7 +19794,7 @@
    "first_seen": "2026-12-29",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -19858,7 +19858,7 @@
    "first_seen": "2026-12-30",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -19871,14 +19871,14 @@
    "type": null,
    "tags": [],
    "career": "신입",
-   "posted": null,
+   "posted": "2027-01-02",
    "deadline": "2027-01-11",
    "closed_mark": false,
    "source": "기관 홈페이지",
    "first_seen": "2026-12-30",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -19900,7 +19900,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-30",
-   "closed": false
+   "closed": true
   },
   {
    "id": "artmore-96297",
@@ -19920,7 +19920,7 @@
    "first_seen": "2026-12-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -19941,7 +19941,7 @@
    "first_seen": "2026-12-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -19964,7 +19964,7 @@
    "first_seen": "2026-12-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -19987,7 +19987,7 @@
    "first_seen": "2026-12-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -20010,7 +20010,7 @@
    "first_seen": "2026-12-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -20031,7 +20031,7 @@
    "first_seen": "2026-12-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -20054,7 +20054,7 @@
    "first_seen": "2026-12-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -20075,7 +20075,7 @@
    "first_seen": "2026-12-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -20096,7 +20096,7 @@
    "first_seen": "2026-12-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -20116,7 +20116,7 @@
    "first_seen": "2026-12-31",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -20136,7 +20136,7 @@
    "first_seen": "2026-12-31",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -20156,7 +20156,7 @@
    "first_seen": "2026-12-31",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -20176,7 +20176,7 @@
    "first_seen": "2026-12-31",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -20198,7 +20198,7 @@
    "first_seen": "2026-12-31",
    "initial": false,
    "detail_checked": 2,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -20219,7 +20219,7 @@
    "first_seen": "2026-12-31",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -20242,7 +20242,7 @@
    "first_seen": "2026-12-31",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -20263,7 +20263,7 @@
    "first_seen": "2026-12-31",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -20286,7 +20286,7 @@
    "first_seen": "2026-12-31",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -20307,7 +20307,7 @@
    "first_seen": "2026-12-31",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -20328,7 +20328,7 @@
    "first_seen": "2026-12-31",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -20349,7 +20349,7 @@
    "first_seen": "2026-12-31",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -20372,7 +20372,7 @@
    "first_seen": "2026-12-31",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -20393,7 +20393,7 @@
    "first_seen": "2026-12-31",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -20414,7 +20414,7 @@
    "first_seen": "2026-12-31",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -20435,8 +20435,8 @@
    "first_seen": "2026-12-31",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
-   "closed": false
+   "last_seen": "2027-01-01",
+   "closed": true
   },
   {
    "id": "artmore-96303",
@@ -20458,7 +20458,7 @@
    "first_seen": "2026-12-31",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -20479,7 +20479,97 @@
    "first_seen": "2026-12-31",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
+   "closed": false
+  },
+  {
+   "id": "artmore-96327",
+   "company": "국립발레단",
+   "company_id": "국립발레단",
+   "group": "문체부 산하 공공기관",
+   "title": "[국립발레단] 직원(계약직 및 육아휴직 대체자) 채용 공고",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96327",
+   "type": "계약직",
+   "type_detail": "계약직",
+   "tags": [],
+   "career": "신입",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-12",
+   "region": "서울 서초구 남부순환로 2406 (서초동)",
+   "source": "아트모아",
+   "first_seen": "2027-01-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2027-01-01",
+   "closed": false
+  },
+  {
+   "id": "artmore-96325",
+   "company": "TIMF앙상블",
+   "company_id": null,
+   "group": "기타 문화예술 기관",
+   "title": "2027 TIMF앙상블 - 공연 기획 경력직 팀원(PM) 채용",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96325",
+   "type": "정규직",
+   "type_detail": "정규직, 계약직",
+   "tags": [
+    "전략기획"
+   ],
+   "career": "경력",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-21",
+   "region": "서울 서초구 서초중앙로 18 (서초동, 서초쌍용플래티넘)",
+   "source": "아트모아",
+   "first_seen": "2027-01-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2027-01-01",
+   "closed": false
+  },
+  {
+   "id": "artmore-96324",
+   "company": "갤러리티",
+   "company_id": null,
+   "group": "기타 문화예술 기관",
+   "title": "[갤러리티] 전시기획 팀장 채용 공고",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96324",
+   "type": "정규직",
+   "type_detail": "정규직",
+   "tags": [
+    "전략기획"
+   ],
+   "career": "경력",
+   "posted": "2026-12-31",
+   "deadline": null,
+   "region": "경기 부천시 원미구 조마루로385번길 92 (원미동)",
+   "source": "아트모아",
+   "first_seen": "2027-01-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2027-01-01",
+   "closed": false
+  },
+  {
+   "id": "artmore-96331",
+   "company": "사）세계서예전북비엔날레조직",
+   "company_id": null,
+   "group": "기타 문화예술 기관",
+   "title": "세계서예전북비엔날레조직위원회 사무처 직원(기간제근...",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96331",
+   "type": "계약직",
+   "type_detail": "계약직",
+   "tags": [
+    "경영지원"
+   ],
+   "career": "신입",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-08",
+   "region": "전북특별자치도 전주시 덕진구 백제대로 752",
+   "source": "아트모아",
+   "first_seen": "2027-01-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2027-01-01",
    "closed": false
   }
  ]

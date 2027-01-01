@@ -1,9 +1,10 @@
 {
- "updated": "2026-12-31T12:01+09:00",
+ "updated": "2027-01-01T10:48+09:00",
  "sources": {
   "사람인": {
-   "ok": true,
-   "count": 607
+   "ok": false,
+   "count": 0,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/recruit?searchword=%EC%9B%90%ED%8B%B0%EB%93%9C"
   },
   "네이버 채용": {
    "ok": true,
@@ -11,7 +12,7 @@
   },
   "토스 채용": {
    "ok": true,
-   "count": 355
+   "count": 351
   }
  },
  "targets": [
@@ -138,7 +139,7 @@
    "initial": false,
    "requirements": "· 일본어 및 한국어로 원활한 비즈니스 커뮤니케이션이 가능한 분\n· 일본 유저의 콘텐츠 취향과 트렌드에 대한 이해가 깊은 분\n· 정량/정성 데이터를 분석하고 인사이트를 도출하는 데 강점이 있는 분\n· 연차 4년 이상이신 분",
    "req_checked": true,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -168,7 +169,7 @@
    "initial": false,
    "requirements": "· IT 인프라·클라우드 구축 및 운영 프로젝트의 PM/PMO 또는 전략기획 관련 경력을\n· 7년 이상\n· 보유하신 분\n· 데이터센터·서버·네트워크 등 IT 인프라에 대한 이해를 갖추고, 실행 조직과 직접 협업하여 프로젝트를 완수한 경험을 보유하신 분\n· 프로젝트의 일정·리스크를 관리하고, 복잡한 문제를 구조화하여 의사결정에 필요한 대안과 권고안을 도출한 경험을 보유하신 분\n· 경영진 보고 자료 작성 및 다양한 이해관계자와의 원활한 커뮤니케이션 역량을 갖추신 분\n· Excel 등 데이터 분석 도구와 생성형 AI를 활용한 데이터 가공·분석 역량을 갖추신 분",
    "req_checked": true,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -199,7 +200,7 @@
    "requirements": "· 지원 분야 경력 5년 이상 보유자\r\n· 전문 학사 학위 이상 소지자\r\n· TOEIC Speaking IH 이상 또는 OPIc IH 이상의 영어 성적 보유자",
    "req_checked": true,
    "last_seen": "2026-12-22",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55061302",
@@ -2063,7 +2064,7 @@
    "requirements": "· 전략기획,경영기획,재무기획 등 직무 유관 경력을 보유하신 분\r\n· 대학교 학사 이상의 학위를 보유하신 분 \r\n· 지원 포지션의 5년 이상의 유관 직무 경력을 보유하신 분\r\n· 해외여행에 결격사유가 없는 분 (남성의 경우, 군필 또는 면제)",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55233965",
@@ -4409,7 +4410,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55364097",
@@ -6209,7 +6210,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-28",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55425619",
@@ -6566,7 +6567,7 @@
    "requirements": "· 이런 인재를 찾아요 !\n· ▪ 경력\n· 5년 이상~ (경영관리 및 손익관리 경력)\n· ▪ 학력 : 대학졸업(4년) 이상\n· 무회계 및 관리회계에 대한 기본 지식 보유\n·  관리회계 관점의 손익 분석 및 수익성 분석 능력\n·  MS Office(Excel, PowerPoint 등) 활용 능력",
    "req_checked": true,
    "last_seen": "2026-12-28",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55429143",
@@ -6960,7 +6961,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55438887",
@@ -10026,7 +10027,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-28",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55482836",
@@ -13512,7 +13513,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55531395",
@@ -13602,7 +13603,7 @@
    "requirements": "· 경력 10년 이상\n· 대학교졸업(4년)이상\n· [자격요건]\n·  전사 경영전략 수립, 중장기 계획 수립, 과제 운영 경험 보유자\n· (필요시 경험 결과물 제출이 있을 수 있습니다)\n·  전략기획, 경영기획, 사업기획 등 관련 분야 10년 이상 경력",
    "req_checked": true,
    "last_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55532240",
@@ -13966,7 +13967,7 @@
    "requirements": "· 담당업무\n· 자격요건 및",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55534267",
@@ -14509,7 +14510,7 @@
    "requirements": "· 경력 5년 이상 ~ 10년 이하\n· 대학교졸업(4년)이상",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55541595",
@@ -17424,7 +17425,7 @@
    "requirements": "· 경력 2년 이상 ~ 10년 이하\n· 대학교졸업(4년)이상\n·  정부 R&D 과제 기획 및 컨설팅 에이전시 경력 2년 이상이거나, 이에 준하는 정부과제 기획서 작성/기술사업화/TLO 실무 경력을 보유하신 분\n·  수억~십억 원 규모의 정부과제 연구개발계획서/사업계획서 작성을 직접 주도하여 최종 선정까지 이끌어낸 확실한 Track Record가 있으신 분\n·  바이오·헬스케어, 딥테크(AI, 반도체, 이차전지 등) 중 최소 1개 이상의 전문 기술 문서를 빠르게 분석하고 핵심 논리를 도출할 수 있는 기술 이해도를 갖추신 분\n·  전통적인 '몸빵형' 컨설팅의 한계를 인지하고, \"어떻게 하면 이 과정을 자동화하고 시스템으로 풀 수 있을까?\"를 치열하게 고민하며 개발/기획 팀과 솔루션을 만들어갈 수 있는 IT/시스템 마인드셋을 가진 분\n·  기업 최고경영진, 대학 산단, 대형병원 임상 교수 등 복잡한 이해관계자들 사이에서 논리적인 설득과 조율을 이끌어낼 수 있는 탁월한 커뮤니케이션 역량이 있으신 분",
    "req_checked": true,
    "last_seen": "2026-11-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55564020",
@@ -19133,7 +19134,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55578149",
@@ -21056,7 +21057,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55586380",
@@ -21661,7 +21662,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55592999",
@@ -23044,7 +23045,7 @@
    "requirements": "· 학력무관\n·  정부지원사업 또는 연구과제 관리 경험\n·  프로젝트 관리 및 커뮤니케이션 능력\n·  보고서 및 IR 자료 제작 경험 등",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55599921",
@@ -24851,7 +24852,7 @@
    "requirements": "· 경력 10년 이상\n· 대학교졸업(4년)이상",
    "req_checked": true,
    "last_seen": "2026-12-13",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55611338",
@@ -24942,7 +24943,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55611684",
@@ -25032,7 +25033,7 @@
    "requirements": "· HRM 분야에 관심이 있고, 인사 전문가로 성장하고자 하는 분\r\n· 근로계약·근태·급여 등 기본적인 인사 업무에 대한 이해 또는 학습 의지가 있으신 분\r\n· 엑셀 또는 구글 스프레드시트를 활용하여 데이터를 정리하고 관리할 수 있으신 분\r\n· 세부 사항을 꼼꼼하게 확인하고, 정확성과 책임감을 바탕으로 업무를 수행할 수 있으신 분\r\n· 새로운 업무를 적극적으로 배우고, 피드백을 바탕으로 성장하고자 하는 분\r\n· 원활한 커뮤니케이션 역량을 갖추고, 인사 정보의 보안과 신뢰를 중요하게 생각하시는 분",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55615408",
@@ -30193,7 +30194,7 @@
    "requirements": "· 경력 4년 이상 ~ 7년 이하\n· 대학졸업(2,3년)이상\n·  관련 경력 4~7년 이상 (사업운영, 영업기획, 데이터 분석, 프로세스 혁신 등)\n·  Excel 및 Google Sheets를 활용한 데이터 분석·가공·관리 역량이 뛰어난 분\n·  복잡한 데이터를 구조화하고, 숫자를 기반으로 문제를 정의하고 해결할 수 있는 분\n·  반복적인 운영 업무를 직접 개선하거나 자동화한 경험이 있는 분\n·  매출·정산·재고 등 사업 운영 데이터 및 업무 프로세스에 대한 이해도가 있는 분\n·  업무 프로세스를 논리적으로 설계하고 체계적으로 문서화할 수 있는 분\n·  유관부서와 원활하게 협업하며 개선 과제를 주도적으로 실행할 수 있는 분\n·  주도적으로 업무방향을 설정하고 문제해결에 뛰어난 분",
    "req_checked": true,
    "last_seen": "2026-12-07",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55648319",
@@ -30907,7 +30908,7 @@
    "requirements": null,
    "req_checked": false,
    "last_seen": "2026-11-27",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55649311",
@@ -31538,7 +31539,7 @@
    "requirements": "· 경영 및 경제, 공학, 사회계열 전공 졸업자, 졸업예정자\r\n· Full-time 근무 가능자",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55654423",
@@ -34064,7 +34065,7 @@
    "requirements": "· ㆍ컨설팅 펌, SI/솔루션 기업, 또는 디지털/AI 조직에서 2년 이상의 유관 경력을 보유하신 분\n· ㆍ기획 및 문제 해결 역량\n· 비즈니스 요구사항을 구조화하여 구체적인 IT/AI 시스템 요건으로 정의할 수 있는 분\n· ㆍAI 기술에 대한 실무적 이해\n· LLM, RAG, AI Agent, ML 등 최신 AI 기술의 작동 원리와 한계를 이해하고 비즈니스에\n· 현실적으로 적용할 수 있는 분\n· ㆍ커뮤니케이션 역량\n· 고객사의 C-Level 의사결정권자부터 현업 실무자, 내부 개발팀까지 다양한 이해관계자와\n· 논리적으로 소통하고 설득할 수 있는 분",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55667150",
@@ -34246,7 +34247,7 @@
    "requirements": "· 국내/외 4년제 대학 기 졸업자\r\n· 전공 무관\r\n· 군필 또는 면제자, 해외출장 또는 해외근무에 결격사유가 없는 자\r\n· 영어 실무 능력 보유\r\n· 전략 컨설팅 경력 3년 이상 혹은 제조 대기업 경영기획/관리 경력 5년 이상\r\n· 원활한 영어 Communication및 문서 작성 역량 보유자",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55668427",
@@ -36682,7 +36683,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55680721",
@@ -36864,7 +36865,7 @@
    "requirements": "· 담당업무\n· 1) 경영전략 및 사업계획 수립\n· ㆍ전사 중장기\n· 전략 및 연간 사업계획 수립•운영\n· 사업 신설 및 주요 투자 건에 대한 타당성 검토\n· 2) 수익성 분석 및 성과(KPI) 관리\n· ㆍ전사 및 사업부별 수익성•손익 분석 및 개선점 도출\n· ㆍ전사 주요 성과 및 KPI 관리\n· 3) 시장 리서치 및 경영 프로세스 개선\n· ㆍ국내외 시장, 산업 동향 및 경쟁사 리서치 분석\n· ㆍ전사 경영 프로세스 점검 및 개선 과제 추진\n· 4) 그룹사 대응 및 자회사 관리",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55681244",
@@ -37614,7 +37615,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55687307",
@@ -37644,7 +37645,7 @@
    "requirements": "· ㆍ학사 이상\n· ㆍ신입 또는 HR 관련 경력 2년 이하\n· ㆍ경영·심리·교육·인사 관련 전공 / IT 전공\n· ㆍHR 분야에 대한 관심과 성장 의지를 보유한 분\n· ㆍ원활한 문서 작성 및 커뮤니케이션 역량을 보유한 분",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55687461",
@@ -38128,7 +38129,7 @@
    "requirements": "· 경력 5년 이상\r\n· 학사 이상의 학위 필수\r\n· 제조 대기업 AI/디지털 기술 트렌드 분석 및 전략수립 경험 보유\r\n· 제조 대기업 AI/디지털 기반 업무 자동화/지능화 프로젝트 수행경험 보유",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55689258",
@@ -38158,7 +38159,7 @@
    "requirements": "· N배송 정책은 판매자와 구매자 모두에게 영향을 줍니다. 커머스 환경에서 다양한 정책을 직접 기획하고 운영해 본 경험이 필요합니다.\r\n· 기존 정책을 개선하는 데 그치지 않고, 신규 성장 기회를 발굴하는 등 전략 기획 업무를 별도로 수행해 본 경험이 필요합니다.\r\n· 정해진 방향을 실행 가능한 과제와 로드맵으로 구조화할 수 있어야 합니다.\r\n· 데이터와 논리를 근거로 물류나 이커머스 영역의 정책을 설계하고, 전략 과제를 수립해 실행해 본 경험이 중요합니다.\r\n· 해결해야 할 과제를 먼저 찾아 제기하고, 이해관계자 간 이견을 조율해 도출한 해결 방안을 정책에 반영해 본 경험이 필요합니다.\r\n· 문제를 논리적으로 정의하고 해결 방안을 찾아가는 문제 해결 역량을 갖춘 분을 찾습니다.",
    "req_checked": true,
    "last_seen": "2026-12-30",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55689260",
@@ -38764,7 +38765,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-14",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55691322",
@@ -39487,7 +39488,7 @@
    "requirements": "· 경력 (연수 무관)\n· 대학졸업(2,3년)이상\n·  관련 분야 실무 경험 보유자\n·  기획 및 전략 수립 역량 필수\n·  데이터 분석 및 해석 능력 보유자\n·  연구개발(R&D) 프로젝트 관리 경험자\n·  원활한 커뮤니케이션 역량 보유자",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55693152",
@@ -40362,7 +40363,7 @@
    "requirements": "· 이런 동료를 만나고 싶어요!\n· ㆍHR 전반(채용·평가·보상·조직문화) 실무 경력 5년 이상\n· ㆍ스타트업 또는 중소기업에서 HR 리드/매니저급 총괄 경험자\n· ㆍ데이터 기반의 인사제도 설계 및 인력운영 리포트 작성 역량\n· ㆍ리더십/조직 커뮤니케이션 경험 (CEO·팀장 직보고/조율 경험)\n· ㆍ근로기준법·노동관계법 등 관련 법규 실무 이해",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55699052",
@@ -40392,7 +40393,7 @@
    "requirements": "· 요건 : 이런 동료를 만나고 싶어요!\n· ㆍHR 전반(채용·평가·보상·조직문화) 실무 경력\n· 5년 이상\n· ㆍ스타트업 또는 중소기업에서\n· HR 리드/매니저급 총괄 경험자\n· ㆍ데이터 기반의 인사제도 설계 및 인력운영 리포트 작성 역량\n· ㆍ리더십/조직 커뮤니케이션 경험 (CEO·팀장 직보고/조율 경험)\n· ㆍ근로기준법·노동관계법 등 관련 법규 실무 이해",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55699203",
@@ -41238,7 +41239,7 @@
    "requirements": "· 학사 이상의 학위 필수",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55701277",
@@ -41358,7 +41359,7 @@
    "requirements": "· 담당 업무\n· 자격요건 및",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55701819",
@@ -41448,7 +41449,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-07",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55702363",
@@ -41508,7 +41509,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-07",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55702810",
@@ -41598,7 +41599,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-07",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55703611",
@@ -41628,7 +41629,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-07",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55703723",
@@ -42260,7 +42261,7 @@
    "requirements": "· ㆍ채용 프로세스 (Full Cycle) 이해도가 있는 분\n· ㆍ서치펌/헤드헌터 혹은 다이렉트 소싱 경험\n· ㆍ온라인 커머스 인사관리 경험이 있으신 분\n· ㆍ신뢰를 구축할 수 있는 커뮤니케이션 스킬을 가지신 분\n· ㆍ주도적으로 문제를 분석하고 해결하는 자세와 역량을 갖추신 분\n· ㆍ디테일한 부분까지 꼼꼼하게 업무를 수행할 수 있는 분\n· [지원 전 확인해주세요!]\n· ㆍHR 파트 구성원은 총 3명이며, 사세확장 추가 채용 건입니다.\n· ㆍ구성원 목표\n· 파트 합류 시 , 속도감 있는 대규모 인원 채용 및 인사 프로세스 0 to 1 시스템 정립 경험 가능합니다.\n· 글로벌 시장 확장으로 인해 영어 가능자 우대 중 입니다.",
    "req_checked": true,
    "last_seen": "2026-12-18",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55708164",
@@ -42441,7 +42442,7 @@
    "requirements": "· ㆍPython, JavaScript, Node.js 등 하나 이상의 개발 언어 활용 경험이 있으신 분\n· ㆍAPI 연동, 웹 크롤링, 데이터 수집/가공 자동화 경험이 있으신 분\n· ㆍChatGPT, LLM, AI Agent, RPA 등 AI 기반 자동화 도구 활용 경험이 있으신 분\n· ㆍGoogle Sheet, Slack, Notion, Airtable, Zapier, Make 등 업무 도구 연동 경험이 있으신 분\n· ㆍ실무 부서의 요구 사항을 이해하고 자동화 가능한 형태로 설계할 수 있으신 분\n· ㆍ기획자/마케터와 협업하여 비개발 조직의 업무 문제를 해결한 경험이 있으신 분",
    "req_checked": true,
    "last_seen": "2026-12-28",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55708472",
@@ -42561,7 +42562,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-07",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55708742",
@@ -42621,7 +42622,7 @@
    "requirements": "· ㆍPython, JavaScript, Node.js 등 하나 이상의 개발 언어 활용 경험이 있으신 분\n· ㆍAPI 연동, 웹 크롤링, 데이터 수집/가공 자동화 경험이 있으신 분\n· ㆍChatGPT, LLM, AI Agent, RPA 등 AI 기반 자동화 도구 활용 경험이 있으신 분\n· ㆍGoogle Sheet, Slack, Notion, Airtable, Zapier, Make 등 업무 도구 연동 경험이 있으신 분\n· ㆍ실무 부서의 요구 사항을 이해하고 자동화 가능한 형태로 설계할 수 있으신 분\n· ㆍ기획자/마케터와 협업하여 비개발 조직의 업무 문제를 해결한 경험이 있으신 분",
    "req_checked": true,
    "last_seen": "2026-12-28",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55708936",
@@ -43191,7 +43192,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-28",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55709231",
@@ -43402,7 +43403,7 @@
    "requirements": "· 경력 3년 이상\n· 대학교졸업(4년)이상\n· ㆍ생성형 AI 관련 지식 보유자\n· ㆍ원활한 커뮤니케이션 능력",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55709963",
@@ -43522,7 +43523,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55710584",
@@ -43612,7 +43613,7 @@
    "requirements": "· 1. Python, SQL 등 기본적인 코딩 역량 보유\r\n· 2. API 연동 및 데이터 수집 경험\r\n· 3. 데이터를 구조화하고 논리적으로 분석하는 역량\r\n· 4. 유관부서 및 외부 업체와의 원활한 커뮤니케이션 역량\r\n· 5. 처음 접하는 업무도 스스로 조사하고 해결 방법을 찾는 자세",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55713473",
@@ -43642,7 +43643,7 @@
    "requirements": "· 경력 5년 이상 ~ 15년 이하\n· 대학교졸업(4년)이상\n·  경영기획·경영관리·사업관리·경영지원 등 관련 경력 5년 이상\n·  월간 경영실적을 직접 분석하고 경영진 보고자료를 작성한 경험\n·  부서 간 협의가 필요한 업무에서 쟁점과 일정을 조율하고 후속 조치를 관리한 경험\n·  AI, Excel을 활용한 데이터 검증·분석 및 PowerPoint 보고자료 작성 역량",
    "req_checked": true,
    "last_seen": "2026-12-25",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55713481",
@@ -43672,7 +43673,7 @@
    "requirements": "· 신입 / 경력 (연수 무관)\n· 대학졸업(2,3년)이상, 졸업 예정자 지원가능\n· 운전가능자\n· 엑셀 고급능력자\n· PPT능력 우수자",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55713493",
@@ -43763,7 +43764,7 @@
    "requirements": "· 경영지원본부 성장전략팀(과장~부장/팀원)\n· 담당업무\n·  전사 단기 및 중장기 사업계획 수립, 연계 KPI 수립 및 평가\n·  관리 회계 주책임자\n·  수익성 관리체계 구축/운영 (VRB, PRB 운영)\n·  사업 중장기 전략 수립 및 전략과제 프로젝트 구체화(경영진 미래 전략)\n·  경영/손익/예산관리 업무 & 사업계획 수립 및 구체화 및 정기적 실적 관리\n·  PMI Project 실무\n· 필수자격\n·  경력 : 유관 경력 7년 이상 경력자\n·  학력 : 학사 이상",
    "req_checked": true,
    "last_seen": "2026-12-14",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55713695",
@@ -43853,7 +43854,7 @@
    "requirements": "· HR 분야 4년 이상 경력 보유\n· 인사 업무 중 2개 이상 영역을 기획부터 실행까지 주도한 경험\n· 사내 교육 과정 설계 및 직접 강의 진행 가능자\n· 생성형 AI 도구를 실무 프로세스에 적용해 본 경험",
    "req_checked": true,
    "last_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55714114",
@@ -44093,7 +44094,7 @@
    "requirements": "· IT/소프트웨어 분야 관련 경력 7년 이상\n· 대학교졸업(4년)이상\n· AI 기술 구조 및 최신 트렌드 이해 보유자\n· 대기업 및 그룹사 대상 IT/업무 컨설팅 프로세스 주도자\n· 대기업 SI 대상 프로젝트 컨설팅 경험자",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55715000",
@@ -44123,7 +44124,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55715095",
@@ -44153,7 +44154,7 @@
    "requirements": "· 신입 / 경력 1년 이상\n· 대학교졸업(4년)이상\n· ㆍ학력 : 대졸(4년)이상\n· ㆍ경력 및 신입 : 유관 경력 보유자\n· ㆍ필요 스킬 : 업무상 AI 활용 능력",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55715098",
@@ -44183,7 +44184,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-23",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55715278",
@@ -44306,7 +44307,7 @@
    "requirements": "·  학력 : 학사 이상\n·  경력 : 학사 2년 이상, 석사 이상 (신입 지원 가능)\n·  전공 : 전기/전자 및 전파, 통신 관련 전공자\n·  비고 \n·  Ansys Electronics 소프트웨어(HFSS, SIwave, Q3D 등) or 타사 전자기 시뮬레이션 소프트웨어 제품 해석 경험 필수\n·  SI/PI/RF/EMC 업무 중 최소한 1가지 이상 실무 경험 필수",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55715843",
@@ -44338,7 +44339,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-21",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55715889",
@@ -44398,7 +44399,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-18",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55716188",
@@ -44458,7 +44459,7 @@
    "requirements": "· 법인카드·인감·비용 처리 등 회사 자산을 높은 윤리의식과 책임감을 가지고 꼼꼼하게 다룰 수 있는 분\n· 구성원 및 외부 업체와 원활하게 소통하고 협업할 수 있는 분\n· 여러 업무를 동시에 진행하면서도 우선순위를 정해 일정 안에 처리할 수 있는 분\n· 반복되는 업무에서도 더 나은 방법을 찾아 실행하는 분\n· 처음 접하는 업무도 빠르게 배우고 적극적으로 시도하는 분\n· 이런 분이라면 더 좋아요!\n· 인사총무 관련 인턴, 아르바이트 또는 실무 경험이 있는 분\n· Notion, Slack, Google Workspace, 다우오피스 등 협업 도구 활용에 익숙한 분\n· 구성원을 지원하고 더 나은 업무환경을 만드는 일에 보람을 느끼는 분\n· 지원서에서 확인하고 싶어요\n· 기존 방식에서 불편한 점을 발견하고 직접 개선해 본 경험\n· 여러 업무를 동시에 진행하며 우선순위를 정해 처리해 본 경험",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55716313",
@@ -44519,7 +44520,7 @@
    "requirements": "· 대학교졸업(4년)이상\n·  상기 모집 분야 4년 이상 20년 이하의 UX 리서치, CX 컨설팅 경력, B2B 시스템 구축 기획을 경험하신 분\n·  긍정적인 마인드와 팀 융화력을 가진 분\n·  원활한 커뮤니케이션 능력을 가진 분",
    "req_checked": true,
    "last_seen": "2026-12-28",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55716755",
@@ -44759,7 +44760,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55717274",
@@ -44879,7 +44880,7 @@
    "requirements": "· ㆍ학력 : 대졸 이상 (4년)\n· 경영부문 경력직\n· 용인 2명\n· 주요업무\n· 담당업무  (입사지원서 제목에 희망직무 기재 필수)\n· ■ 기획 / 사업부 관리 / 용인\n· ㆍ중단기 사업계획 작성\n· ㆍ손익 분석, 사업 타당성 분석\n· ㆍ투자 심의\n· ㆍ견적/원가 심의\n· ■ 기획 / 조직전략 / 용인\n· ㆍ재무/회계 기반 (회계 업무 경력 우대)",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55718168",
@@ -44939,7 +44940,7 @@
    "requirements": "· HRD(기업교육) 관련 3년 이상 업무 경력자",
    "req_checked": true,
    "last_seen": "2026-12-28",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55718364",
@@ -45182,7 +45183,7 @@
    "requirements": "·  Python(pandas, 엑셀 처리 등) 기반 데이터 가공·분석 경험\n·  Claude·OpenAI 등 LLM API 코드 연동을 통한 업무 자동화 구축 경험\n·  Claude Code 등 AI 에이전트 설계·구축 및 MCP·Skills 기반 외부 도구 연동 경험\n· 금융·자산운용 업무에 관심이 있고, 운용 실무를 배우려는 의지가 있는 분\n· 개인 프로젝트, 공모전 등 경험이 있으며, 특정 업무에 한정하지 않고, 회사 전반의 문제를 찾아 해결하려는",
    "req_checked": true,
    "last_seen": "2026-12-10",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55719534",
@@ -45212,7 +45213,7 @@
    "requirements": "· 경력 3년 이상 ~ 9년 이하\n· 대학교졸업(4년)이상\n·  학사 학위 이상이신 분 (전공 무관)\n·  컨설팅 Firm 또는 이에 준하는 조직에서 3년 이상의 컨설팅 경험을 보유하신 분\n·  현업 SCM 운영 경력 5년 이상이신 분\n·  논리적 사고 및 문제 해결 능력, 탁월한 커뮤니케이션 역량을 보유한 분",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55719631",
@@ -45242,7 +45243,7 @@
    "requirements": "· 경영지원\n· 인사(HR)\n· 근무형태\n· 1년 6개월 계약직(육아휴직 대체인력)\n· 담당 업무\n· 급여 및 퇴직금 관련 자료 취합 및 검토\n· 외부 노무법인 커뮤니케이션\n· 원천세 신고 및 지급명세서 제출\n· 4대보험 및 연말정산 관련 업무\n· 근태, 연차 및 휴직 관리\n· 채용 및 입퇴사자 관리\n· 인사정보 및 인사 관련 문서 관리",
    "req_checked": true,
    "last_seen": "2026-12-16",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55719695",
@@ -45272,7 +45273,7 @@
    "requirements": "· 경력 무관 (신입 지원 가능)\n· 대학졸업(2,3년)이상\n·  재무제표를 읽고 분석할 수 있는 분\n·  기업금융 기본지식 갖추신 분\n·  경험이 없으셔도 충분히 가능합니다. -- 체계적인 신입사원 교육프로그램 운영중\n·  고객 커뮤니케이션이 원활하신 분\n·  윤리의식 갖고 책임감 있게 일하실 분",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55719908",
@@ -45392,7 +45393,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55720482",
@@ -45545,7 +45546,7 @@
    "requirements": "· 경력 3년 이상 ~ 5년 이하\n· 학력무관\n·  인사·총무 실무 경력 3년~5년 (대리급)\n·  급여 작업, 4대보험 신고, 원천세 신고 및 연말정산 경험이 있는 분\n·  수도권 내 근무지 조정에 유연하게 대응 가능한 분\n· (사업장 운영 여건에 따라 서울 동남권 등 수도권 내 근무지 조정 가능)\n·  즉시 입사 가능자로 입사 일정 협의 가능한 분 (경력직 특성상 인수인계 일정 고려)\n·  주도적으로 프로세스를 개선하고 업무를 진행할 수 있는 분\n·  책임감이 강하고 문제 해결에서 성취감을 느끼는 분\n·  원활한 대인관계와 커뮤니케이션 능력이 있는 분",
    "req_checked": true,
    "last_seen": "2026-12-24",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55720875",
@@ -45575,7 +45576,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-21",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55721041",
@@ -45605,7 +45606,7 @@
    "requirements": "· 학력 : 대학 졸업 이상 (경영 · 법학 · 산업공학 계열 우대)\n· 경력 : 인사 실무 경력자 (인사 기획 · 운영 전반 경험)\n· 노동 관련 법령 및 인사 제도에 대한 이해가 있는 분\n· 인사 데이터 분석이 가능한 분\n· 개인정보 · 인사 정보 보안 의식과 책임감을 갖춘 분\n· AI 활용 능력이 우수한 분\n· 주도적으로 업무의 선봉장 역할을 수행할 수 있는 분",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55721152",
@@ -45756,7 +45757,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-13",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55721691",
@@ -45816,7 +45817,7 @@
    "requirements": "· 신입 / 경력 3년 이하\n· 대학교졸업(4년)이상\n·  기업 또는 교육기관에서 집체(오프라인) 교육 운영 실무 경력 1년 이상\n·  집체 교육 운영 전반을 혼자서 주도적으로 수행한 경험 보유자\n·  집체교육 출석,수료 현황을 직접 관리하고 운영 결과를 엑셀, PPT 등으로 정리한 경험\n·  내부 유관부서 및 외부 강사와의 실무 커뮤니케이션 경험",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55722112",
@@ -45876,7 +45877,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-28",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55722407",
@@ -46026,7 +46027,7 @@
    "requirements": "·  | 자격요건\n· 이런 역량을 갖춘 분을 찾습니다.\n· 사업 기획 및 경영지원 업무에 대한 이해도가 있으신 분\n· 사업계획서, 제안서 등 문서 작성 역량을 갖추신 분\n· MS Office(Excel, PowerPoint, Word) 및 한글(HWP) 활용이 가능하신 분\n· 원활한 의사소통 및 협업 능력을 갖추신 분",
    "req_checked": true,
    "last_seen": "2026-12-08",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55722740",
@@ -46146,7 +46147,7 @@
    "requirements": "· 대학졸업(2,3년)이상, 졸업 예정자 지원가능",
    "req_checked": true,
    "last_seen": "2026-12-13",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55727061",
@@ -46327,7 +46328,7 @@
    "requirements": "· 경력 1년 이상\n· 대학교졸업(4년)이상 (관련 대학원 학위 이상 우대)",
    "req_checked": true,
    "last_seen": "2026-12-28",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55727533",
@@ -46387,7 +46388,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-07",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55728079",
@@ -46747,7 +46748,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-18",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55729888",
@@ -47745,7 +47746,7 @@
    "requirements": "· 경력 10년 이상\n· 학사 졸업",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55732441",
@@ -47805,7 +47806,7 @@
    "requirements": "· 경력 무관 (신입 지원 가능)\n· 대학교졸업(4년)이상\n·  이공계열 전공 학사 학위 소지자(화장품 책임판매관리자 자격 요건 충족자)\n·  신규 화장품 사업 기획 및 뷰티 트렌드 분석에 관심이 있으신 분\n·  유관 부서 및 외부 파트너(제조사 등)와의 원활한 커뮤니케이션 능력을 갖추신 분\n·  기획서 및 비즈니스 문서 작성이 능숙하신 분\n·  운전 가능하신 분(실제 운전 가능자)",
    "req_checked": true,
    "last_seen": "2026-12-07",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55732462",
@@ -48526,7 +48527,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55735475",
@@ -49036,7 +49037,7 @@
    "requirements": "· IT 기획/운영, ITSM, IT 거버넌스 또는 유관 분야 경력 5년 이상 보유하신 분\r\n· ITSM 프로세스 (Incident, Problem, Change, Request, Asset 등)를 설계하거나 운영 개선한 경험을 보유하신 분\r\n· BCM/BCP, DR, 백업, 복구훈련 또는 IT 리스크 관리 업무 경험을 보유하신 분\r\n· IT 자산, S/W 라이선스, SaaS 또는 클라우드 비용 관리 경험을 보유하신 분\r\n· IT 정책, 가이드, 표준 운영 절차를 수립하고 조직에 정착시킨 경험을 보유하신 분\r\n· 여러 기술 및 비기술 조직과 협업하여 과제를 주도적으로 완료한 경험을 보유하신 분\r\n· 데이터와 지표를 기반으로 운영 문제를 분석하고 개선안을 제시하는 역량을 보유하신 분\r\n· 문서 작성, 논리적 커뮤니케이션 및 이해관계자 조율 역량을 보유하신 분\n· [이런분을 찾습니다.]\n· 복잡한 IT 운영 환경에서 문제를 구조화하고, 여러 조직에 실제로 적용할 수 있는 정책과 프로세스를 설계, 정착시킨 분을 찾습니다. 문서를 만드는 데 그치지 않고, 운영 데이터와 현장 의견을 바탕으로 제도를 개선하며 끝까지 실행을 이끌어야 합니다.",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55739772",
@@ -49126,7 +49127,7 @@
    "requirements": "· 해외여행에 결격사유가 없는 자\r\n· 남자의 경우, 병역필 또는 면제자",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55739835",
@@ -50150,7 +50151,7 @@
    "requirements": "· 회사 재직 경력이 아닌, 지원 분야 직무경험 3년 이상 必,  자기소개서 內 정확한 직무 경험 기간을 작성 바랍니다.\r\n· 정보보안 컴플라이언스 관리 경험자\r\n· 정보보호 관리체계(ISMS) 기획 및 운영 경험자\r\n· 정보보호 및 개인정보보호 관련 법령을 높은 수준으로 이해한 자\r\n· 정보보안 위험평가 기획 및 실행 경험자\r\n· 위 항목 중 일부 항목에 해당되어도 지원 가능",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55743363",
@@ -51296,7 +51297,7 @@
    "requirements": "· 경력 1년 이상\n· 대학교졸업(4년)이상",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55751572",
@@ -51416,7 +51417,7 @@
    "requirements": "·  유관업무 경력 3~15년 경력",
    "req_checked": true,
    "last_seen": "2026-12-17",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55752021",
@@ -51446,7 +51447,7 @@
    "requirements": "·  대학교(4년제 학사) 졸업 이상\n·  관련 업무 경력 4년 이상 15년 이하(주임급 4~8년차, 대리~과장급 9~15년차 채용)\n·  데이터 기반 분석 및 문제 해결 역량 보유한 분\n·  재무제표 및 실적 데이터를 이해하고 분석이 가능한 분\n·  경영진 보고서 및 문서 작성 역량 보유한 분\n·  논리적 사고 및 커뮤니케이션 역량 보유한 분\n·  다양한 유관 부서와의 협업 경험 보유한",
    "req_checked": true,
    "last_seen": "2026-12-05",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55752390",
@@ -51506,7 +51507,7 @@
    "requirements": "· 재무기획, 경영관리(FP&A) 또는 관련 경력 5년 ~ 10년 이하\n· 사업계획 및 예산 수립, 경영실적·손익 분석 역량을 보유하신 분\n· 재무제표 분석 및 재무모델링 역량을 보유하신 분\n· Excel, PowerPoint 등을 활용한 재무 분석 및 보고자료 작성이 가능하신 분\n· 경영진 및 유관부서와 원활한 커뮤니케이션이 가능하신 분",
    "req_checked": true,
    "last_seen": "2026-12-28",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55753097",
@@ -52592,7 +52593,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-14",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55757320",
@@ -52742,7 +52743,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-28",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55757650",
@@ -54621,7 +54622,7 @@
    "requirements": "· 경영·경제·산업공학 등 관련 전공 학사 이상\n· 제조업 경영기획 또는 사업기획 경력 5년 이상\n· 사업계획·예산 수립과 실적 분석 경험\n· 경영진 보고자료 작성 경험\n· 엑셀·PPT 고급 활용, ERP 활용 능력",
    "req_checked": true,
    "last_seen": "2026-12-11",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55766508",
@@ -54863,7 +54864,7 @@
    "requirements": "· 경력 4년 이상\n· 대학교졸업(4년)이상",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55768626",
@@ -55795,7 +55796,7 @@
    "requirements": "· 경력 8년 이상\n· 대학졸업(2,3년)이상\n·  인사·총무 관련 실무경력 8년 이상 또는 이에 준하는 역량 보유자\n·  인사·노무·급여·총무 전반의 실무 경험자\n·  외국인 근로자 고용관리 및 공장 인허가 업무 경험자\n·  독립적인 업무수행 및 문제해결 능력을 갖춘 분",
    "req_checked": true,
    "last_seen": "2026-12-28",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55772045",
@@ -57241,7 +57242,7 @@
    "requirements": "· 해외여행에 결격사유가 없는 자\r\n· 남자의 경우, 병역필 또는 면제자",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55780968",
@@ -57662,7 +57663,7 @@
    "requirements": "· 학력 : 대졸 학사 이상\r\n· 경력 : HR 관련 경력 1~3년\r\n· PPT를 활용한 인사 관련 보고자료 작성 및 지원 경험이 있는 분\r\n· 인사운영 등 HR 실무 경험을 보유하신 분\r\n· HR 전반에 대한 관심과 이해를 바탕으로 다양한 영역의 업무 경험을 쌓고자 하시는 분\r\n· 원활한 커뮤니케이션을 바탕으로 유관부서와 협업할 수 있는 분\r\n· 맡은 업무를 꼼꼼하고 책임감 있게 수행하시는 분",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55783235",
@@ -58656,7 +58657,7 @@
    "requirements": "· 경력 무관\n· 대학교졸업(4년)이상, 졸업 예정자 지원가능\n· 보유역량: 영어가능자, 영어능통자, 해당직무 근무경험",
    "req_checked": true,
    "last_seen": "2026-12-28",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55787046",
@@ -60281,7 +60282,7 @@
    "requirements": "· 경력 6년 이상\n· 학력무관\n· 고용형태\n· 12개월\n· 면접 후 결정\n· 경기 평택시 진위면 동천1길 60\n· 근무일수/시간\n· 🎁 복지 및",
    "req_checked": true,
    "last_seen": "2026-12-14",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55797491",
@@ -61934,7 +61935,7 @@
    "requirements": "· 경력 1년 이상 ~ 8년 이하\n· 대학교졸업(4년)이상",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55807512",
@@ -63200,7 +63201,7 @@
    "requirements": "· 4년 이상의 콘텐츠, 음악 혹은 마케팅 데이터 분석, 리서치 등 유관 직무 경력을 보유한 분\r\n· 학사 이상의 학위를 소지한 분\r\n· 비정형, 멀티소스 데이터를 정제해 분석 가능한 구조로 체계화해 본 경험이 있는 분\r\n· 가설 수립부터 검증까지 분석 전 과정을 주도해 본 경험이 있는 분\r\n· 데이터 비전문가인 이해관계자에게 분석 결과를 전달해 본 경험이 있는 분 (시각화 자료 제작 포함)\r\n· 스프레드시트 고급 활용 능력을 보유한 분",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55813664",
@@ -63621,7 +63622,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55815163",
@@ -65125,7 +65126,7 @@
    "requirements": "· 고 있어요.\n· B2B 기술영업, 솔루션 컨설팅, 기술지원 등 고객 대면 업무 경험이 있으신 분\n· 고객의 비즈니스 문제를 정확하게 파악하고, 적합한 기술적 해결 방안을 주도적으로 제안할 수 있으신 분\n· AI 및 데이터 기술에 대한 이해를 바탕으로 새로운 기술을 빠르게 학습할 수 있으신 분\n· 복잡한 기술적 개념을 고객사 현업 담당자, 엔지니어, 경영진 등 다양한 이해관계자가 쉽게 이해하도록 전달할 수 있으신 분\n· 📋 이런 경험이 있으면 더욱 좋아요\n· 제조 산업 고객사를 대상으로 기술영업 또는 솔루션 컨설팅을 수행한 경험이 있으신 분\n· B2B 엔터프라이즈 솔루션 구축 또는 고객 대면 PoC 프로젝트를 리딩한 경험이 있으신 분\n· 제조 AX·DX, 스마트팩토리, MES·ERP 등 제조 산업의 디지털 전환에 대한 이해 또는 경험이 있으신 분\n· 고객 교육 자료를 제작하고, 고객 온보딩 교육을 직접 진행한 경험이 있으신 분\n· 📋 경력과 학력 기준\n· 경력 1년 이상 ~ 7년 이하 (1년 이하도 유사한 도메인 경험이 있는 경우 지원이 가능합니다.)",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55820662",
@@ -65275,7 +65276,7 @@
    "requirements": "· 경력 1년 이상\n· 대학교졸업(4년)이상\n· 전공: 사회과학계열, 상경계열, 경영학\n· 보유역량: 컴퓨터활용능력 우수, 인근거주자, 운전가능자, 해당직무 근무경험, 석사학위 수여자, 박사학위 수여자, 문서작성 우수자, 엑셀 고급능력자, PPT능력 우수자, 야간근무 가능자, 1년 이상 관련 분야 경력자",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55821246",
@@ -67187,7 +67188,7 @@
    "requirements": "· [공통 지원자격]\r\n· ㆍ 4년제 정규 대학교 졸업자(학사) 이상 지원 가능합니다.\r\n· ㆍ 공인 어학 성적 보유자\r\n· 이공계: TOEIC 600점 이상 또는 TOEIC Speaking / OPIc IM1 이상\r\n· 인문계: TOEIC 700점 이상 또는 TOEIC Speaking / OPIc IM2 이상\r\n· 어학 성적은 2027년 1월 기준 유효한 성적만 제출 가능합니다. (추후 전형시 증명 확인)\r\n· 어학 성적을 보유하고 있지 않은 경우에도 지원 가능하지만, 미보유시 추후 전형에서 별도 영어 레벨 테스트를 진행할 수 있습니다.\r\n· ㆍ 남성의 경우 병역필 또는 면제자이어야 합니다.\r\n· ㆍ 해외여행에 결격사유가 없는 자이어야 합니다.\r\n· [필수조건]\r\n· ㆍ 유관 경력 4년 이상 보유자",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55827351",
@@ -67310,7 +67311,7 @@
    "requirements": "· 학사 이상\r\n· 유관 경력 5년 이상\r\n· 배터리 또는 배터리 소재 사업 (기획/연구/기술영업) 경력자\r\n· 해외여행 결격 사유 없는 분",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55827849",
@@ -67461,7 +67462,7 @@
    "requirements": "· 남성의 경우, 병역을 필하거나 면제된 분\r\n· 해외 여행 또는 해외 근무에 결격 사유가 없는 분",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55828138",
@@ -67641,7 +67642,7 @@
    "requirements": "· 경영기획, 전략기획, M&A·투자 관련 실무 경력 4년 이상\n· 해외여행에 결격 사유가 없는 분\n· 남성의 경우, 병역필 또는 면제\n· 취업보호대상자(장애/보훈)는 채용 시 우대\n· 경기도 과천시 거주자의 경우 서류 전형 시 가점 부여\n· 이런 일을 해요\n· 1. 경영기획: 회사의 중장기 경영전략 수립, 손익 관리, M&A 및 신사업 추진 업무를 수행합니다.\n· 중장기 경영전략 및 연간 사업계획을 수립하고 실행 현황을 점검합니다.\n· 연간 예산을 편성하고 사업부문별·월별·분기별 손익 실적을 분석하며, 향후 실적을 전망(Forecast)합니다.\n· 사업부문별(자회사 포함) 성과를 관리하고 경영진 보고자료(경영회의, 이사회 보고 등)를 작성합니다.\n· M&A, 지분투자, 합작투자(JV) 등 투자 검토 및 실행 업무(투자 대상 발굴, 실사, 기업가치 평가, 계약 협상, PMI)를 수행합니다.\n· 신사업 기회를 발굴하고 사업타당성 검토 및 사업계획(Biz Plan) 수립을 지원합니다.",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55829428",
@@ -67762,7 +67763,7 @@
    "requirements": "· 학사 이상\r\n· 유관 경력 5년 이상 8년 이하\r\n· 타 부문과 협업 시 원활한 Communication Skill 보유\r\n· 보고서 작성 능력",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55829689",
@@ -67883,7 +67884,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55830265",
@@ -68064,7 +68065,7 @@
    "requirements": "· ㆍ학력 : 대졸 이상\n· ㆍ경력 : 전략. 경영기획 관련 경력 7년 이상(과장, 차장, 부장)\n· ㆍ 전사 전략기획을 주도적으로 수행한 경험\n· ㆍ 전략 수립부터 기획 조직 전반을 총괄할 수 있는 분\n· ㆍ 기업회계에 대한 이해도가 우수한 분\n· 전략기획실\n· 경력사원 모집\n· (전략기획실 00명)\n· 담당업무\n· 경영전략, 중장기 전략, 사업계획 및 실적관리\n· 신규사업 제안 및 검토\n· 경영현황 및 경쟁환경 분석",
    "req_checked": true,
    "last_seen": "2026-12-22",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55831478",
@@ -68637,7 +68638,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-28",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55834348",
@@ -68938,7 +68939,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-18",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55834946",
@@ -69756,7 +69757,7 @@
    "requirements": "· ▪ 울산\r\n· 학사 이상\r\n· 생산/생산유관 시스템 구축 프로젝트 기획/실행/운영 역량\r\n· 이해관계자간 커뮤니케이션 및 Consensus 역량\r\n· 프레젠테이션 및 보고서 작성 역량\r\n· Data 거버넌스/아키텍쳐에 대한 기본적인 이해\r\n· ▪ 서울\r\n· 학사 이상\r\n· ERP(SAP) 및 ERP 연관시스템 구축 프로젝트 기획/실행/운영 역량\r\n· 이해관계자간 커뮤니케이션 및 Consensus 역량\r\n· 프레젠테이션 및 보고서 작성 역량\r\n· Data 거버넌스/아키텍쳐에 대한 기본적인 이해",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55840712",
@@ -70717,7 +70718,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55845274",
@@ -70747,7 +70748,7 @@
    "requirements": "· 경력 7년 이상\n· 대학졸업(2,3년)이상",
    "req_checked": true,
    "last_seen": "2026-12-22",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55845441",
@@ -71377,7 +71378,7 @@
    "requirements": "· 경력 5년 이상 ~ 12년 이하 (대리~과장)\n· 대학교졸업(4년)이상",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55847790",
@@ -71827,7 +71828,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55852672",
@@ -71857,7 +71858,7 @@
    "requirements": "· 평가보상직/진급인재육성조직문화 등 HR업무 전반 경험 보유\n· 인사제도 기획 및 운영 경험\n· 유관부서 및 구성원과의 원활한 커뮤니케이션 역량",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55852823",
@@ -72097,7 +72098,7 @@
    "requirements": "· 경력 12년 이상 ~ 18년 이하\n· 대학교졸업(4년)이상",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55853808",
@@ -72277,7 +72278,7 @@
    "requirements": "· Experience in hotels, resorts, restaurant groups, QSR, café chains and multi-site F&B operations\n· Background in other customer-facing service industries with substantial frontline workforces and multi-site operational complexity\n· Proven country-level or senior HR leadership experience with full-function HR responsibility\n· Experience in succession planning, talent development and organisational change\n· Strong business acumen and experience partnering directly with CEOs or senior business leaders\n· Demonstrated ownership of organisational transformation, including measurable business impact\n· Hands-on leadership style with genuine willingness to engage directly with frontline operations\n· Strong employee relations, stakeholder management and problem-solving capabilities\n· Mature, proactive and resilient leadership approach with sound judgment and accountability\n· Genuine motivation t",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55854334",
@@ -72307,7 +72308,7 @@
    "requirements": "· Bachelor’s degree or above in Human Resources, Management, or a related area is ",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55854371",
@@ -72458,7 +72459,7 @@
    "requirements": "· 학력: 4년제 대졸 이상\n·  경력: 10년~13년\n·  기획 또는 재무 관련 업무 경력 5년 이상\n· ) 예산 편성 또는 사업계획 수립 실무 경력 5년 이상\n· ) 재무제표 이해도 및 손익구조 분석",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55855609",
@@ -72488,7 +72489,7 @@
    "requirements": "· 경력: 5년~10년\n· 학력: 4년제 대졸\n· 식품·축산·농업 등 관련 산업에 대한 이해 또는 관심 보유자\n· 전략기획, 경영기획, 신사업개발, M&A 등 관련 업무 경력 보유자\n· 산업 및 시장 분석을 통한 사업기회 발굴 및 전략적 사고 역량 보유자\n· 재무제표 분석 및 사업성 검토에 대한 기본 이해와 실무 역량 보유자",
    "req_checked": true,
    "last_seen": "2026-12-17",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55855705",
@@ -72548,7 +72549,7 @@
    "requirements": "· 아래 영역 중 하나 이상 경험 보유자\n· 회계/재무\n· 관리회계(원가관리, 수익성관리)\n· 예산/경영계획\n· 결산 및 연결회계\n· SAP FI/CO\n· ERP 구축 프로젝트\n· 재무 프로세스 혁신 프로젝트",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55855795",
@@ -72608,7 +72609,7 @@
    "requirements": "· 학사 이상, 전공 무관\n· IT 또는 디지털·AI 전환 관련 경력 2년 이상\n· 중견·대기업 환경에서 ERP, MES, 그룹웨어 등 기업 시스템 운영·관리 또는 통합 경험\n· 현업 요구사항을 파악하고 업무 문제를 분석해 개선 과제를 도출할 수 있는 분\n· 외부 IT 벤더, 서비스 수준 협약(SLA) 및 운영비 관리 경험\n· 유관부서와 협업해 시스템 통합·분리·전환 프로젝트를 수행한 경험",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55856026",
@@ -72639,7 +72640,7 @@
    "requirements": "· Python 개발 역량\n· SQL 활용 능력\n· 아래 중 1개 이상 실무 경험\n· o LLM 기반 서비스 개발\n· o 생성형 AI 서비스 개발\n· o Machine Learning\n· o Deep Learning\n· o AI Agent 구축\n· o Data Engineering\n· 고객 및 현업과의 커뮤니케이션 역량\n· 대 사항\n· 재무/회계 Domain Knowledge",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55856113",
@@ -72789,7 +72790,7 @@
    "requirements": "· 경력 무관 (신입 지원 가능)\n· 대학교졸업(4년)이상, 졸업 예정자 지원가능\n·  학사이상 학위 소지자\n·  공학계열 전공자\n·  컴퓨터, 전산, 산업공학, 전기전자, 기계, 물리학,\n· 에너지, 데이터/AI 관련 전공\n·  AI 분야 등 최신 기술 트렌드 학 습 의지 및 기술⦁특허⦁산업 분 석 역량 보유자\n· 경력에 따라 필요시 계약직 평가기간 진행",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55856741",
@@ -72941,7 +72942,7 @@
    "requirements": "· 경력 무관 (신입 지원 가능)\n· 대학교졸업(4년)이상\n·  고객의 요청을 파악하고 전화와 글로 정확하고 따뜻하게 안내할 수 있는 분\n·  여러 일정을 꼼꼼히 관리하고 고객의 개인정보를 신중하게 다루는 분\n·  온보딩, 미팅, 행사가 있는 날 서울 사무소로 출근할 수 있는 분\n·  입사 후 브레튼에서만 4대보험 가입이 가능한 분",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55857738",
@@ -72971,7 +72972,7 @@
    "requirements": "·  및 해당업무\n·  4년제 대졸, 디지털 서비스 포렌식 관련 사업기획 담당, 경력은 3년이상, 직급은 대리급\n·  디지털 포렌식 서비스 서비스 관련 프로젝트 관리 (제안, 계약, 매출, 인보이스 관리)\n·  통역, 번역, 리뷰 프로젝트 관리, 고객 소통 및 아웃소싱 풀 관리\n·  시장동향 조사, 신규 소송 조사, 미국 지사 관리\n·  영어 필수, 미국 소송 관련 비즈니스 경험자 우대\n· 3. 근무지 : 역삼동 위치, 역삼역 1번 출구에서 도보로 6분 거리\n· 4. 급여 : 4,500-5천만원 / 인센티브 및 퇴직금 별도\n· 5. 워드파일로 작성된 국문 이력서 및 자기소개서 작성\n· 6. 서류전형후 면접 2회 진행\n· TEDDY, Consultant in HANS CONSULTING\n· Tel : 02-566-7487 / 010-5361-7487",
    "req_checked": true,
    "last_seen": "2026-12-17",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55857797",
@@ -73001,7 +73002,7 @@
    "requirements": "· ㆍ학력 : 대졸 이상 (4년)\n· 경영기획\n· 경영기획팀  0명\n· 주요업무\n· 경영기획\n· 관리 전반\n· 중단기 사업계획 수립 및 이행관리\n· 담당업무\n· 지원자격\n· ㆍ경력 : 5-10년\n· (대리, 과장급)\n· 회사 소개",
    "req_checked": true,
    "last_seen": "2026-12-17",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55857856",
@@ -73031,7 +73032,7 @@
    "requirements": "·  및 해당업무\n· 학력은 대졸, 전략기획 담당, 경력은 5년이상, 직급은 대리급\n· 전사 사업관리, 연간 사업계획, 실적 및 손익분석, 성과 관리\n· 이사회 및 주주총회 운영, 안건준비, 이사록 작성, 언론 대응\n· 3. 근무지 : 마포구 서교동 위치, 합정역 9번 출구에서 도보로 8분거리\n· 4. 급여 : 5-6천만원  / 인센티브 및 퇴직금 별도\n· 5. 워드파일로 작성된 국문 이력서 및 자기소개서 작성\n· 6. 서류전형후 면접 2회 진행\n· TEDDY, Consultant in HANS CONSULTING\n· Tel : 02-566-7487 / 010-5361-7487\n· E-Mail : TEDDY@EHANSC.CO.KR\n· 📋 자격요건",
    "req_checked": true,
    "last_seen": "2026-12-17",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55857893",
@@ -73061,7 +73062,7 @@
    "requirements": "·  및 해당업무\n· 학력은 대졸, 전략기획, 경력은 10년 이상, 직급은 과-차장급\n· 공공•금융•엔터프라이즈 프라이빗 클라우드 사업의 제안 및 수주 전략 수립\n· 사업 특성, 고객 환경, 평가방식 및 경쟁구도를 고려한 제안 방향 및 핵심 전략 수립\n· 3. 근무지 : 을지로 위치, 을지로3가역 12번 출구에서 도보로 5분거리\n· 4. 급여 : 7-8천만원 / 인센티브 및 퇴직금 별도\n· 5. 워드파일로 작성된 국문 이력서 및 자기소개서 작성\n· 6. 서류전형후 면접 2회 진행\n· TEDDY, Consultant in HANS CONSULTING\n· Tel : 02-566-7487 / 010-5361-7487\n· E-Mail : TEDDY@EHANSC.CO.KR\n· 📋 자격요건",
    "req_checked": true,
    "last_seen": "2026-12-18",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55857907",
@@ -73091,7 +73092,7 @@
    "requirements": "·  및 해당업무\n· 학력은 대졸, 경영기획, 경력은 7년 이상, 직급은 과-차장급\n·  전사 단기 및 중장기 사업계획 수립, 연계 KPI 수립 및 평가\n·  수익성 관리체계 구축/운영 (VRB, PRB 운영)\n·  사업 중장기 전략 수립 및 전략과제 프로젝트 구체화 (경영진 미래 전략)\n·  경영/손익/예산관리 업무 & 사업계획 수립 및 구체화 및 정기적 실적 관리\n· 3. 근무지 : 을지로 위치, 을지로3가역 12번 출구에서 도보로 5분거리\n· 4. 급여 : 6,500-8,500만원 / 인센티브 및 퇴직금 별도\n· 5. 워드파일로 작성된 국문 이력서 및 자기소개서 작성\n· 6. 서류전형후 면접 2회 진행\n· TEDDY, Consultant in HANS CONSULTING\n· Tel : 02-566-7487 / 010-5361-7487",
    "req_checked": true,
    "last_seen": "2026-12-18",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55858051",
@@ -73121,7 +73122,7 @@
    "requirements": "· ㆍ학력 : 대졸 이상 (4년)\n· 경영기획\n· 주요업무\n· 담당업무\n· 지원자격\n· ㆍ경력 : 경력 5년 ~ 10년\n· ㆍ기타 필수 사항",
    "req_checked": true,
    "last_seen": "2026-12-17",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55858070",
@@ -73151,7 +73152,7 @@
    "requirements": "· ㆍ학력 : 국/내외 대졸 이상 (4년)\n· ㆍ나이/성별 : 무관\n· 상세내용\n· 담당업무\n· ㆍ정보보호 및 IT 보안 정책/정보보호 관리체계 운영 업무/관련 법령/규제 대응 업무\n· ㆍIT 프로젝트 관리(시스템 구축, 전환 및 보안설정)\n· ㆍ임직원 PC, 네트워크, 소프트웨어 등 IT관련 사용자 지원\n· ㆍIT 자산, 소프트웨어 라이센스, 유지보수 계약 및 장비 반/출입\n· 폐기 관리\n· ㆍ보안패치, 백신, 백업, 로그 등 정보보안 운영 점금\n· ㆍIT 장애 접수 및 처리 이력, 벤더 문의\n· 조치결과 등 관리",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55858325",
@@ -73332,7 +73333,7 @@
    "requirements": "·  4년제 대학 이상 학위 소지자로 전공 무관\n·  인사기획 역량 기반 채용/육성/HRM/HRD를 총관관리 파트장/또는 팀장 경력 최소 3년 포함\n· 총경력  16년 ~ 20년 이내인 자\n·  임원 인사관리, 보상제도 설계/실행 경력 보유자\n·  해외법인(생산,판매) HR관리 경험자\n·  경영진 및 그룹 HR 조직과의 업무 의사소통, 경영보고 및 소통 우수자\n·  글로벌 의사소통 중상급 이상 가능자 (",
    "req_checked": true,
    "last_seen": "2026-12-17",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55858948",
@@ -73363,7 +73364,7 @@
    "requirements": "· 에 해당되시는 분만 지원 부탁드립니다\n· [모집분야] AI. AX 컨설턴트 (삼성그룹사 정규직임)\n· [자격요건]\n· 학력 : 학사(4년제)이상, 석박사 우대\n· 기본 자격\n· 컨설팅 펌에서 AI.\n· 프로젝트 (과제도출 등)  컨설팅 경험 있는 자로  총 경력 5년이상 20년이하인자",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55858972",
@@ -73513,7 +73514,7 @@
    "requirements": "· 해외 현지법인 TV 등 디스플레이 제품군 전략 기획 , 마케팅 및 지원 담당\n· 매월 손익 분석 및 판매 지원 등\n· 매출 성과 집계 , 분석 및 매출 계획 취합 정리, 보고\n· 비용 실적 집계 및 차월 집행계획 수립, 보고\n· 디스플레이 제품 관련 주요 보고서 작성 및 계획 / 전략 수립\n· 전략기획 / 마케팅 / 영업지원 / 영업기획 / 마케팅기획 / SCM 등 실무경력 5년~15년\n· 전자 제품군, 채널 등 비즈니스 및 매출 관리 경험자\n· 기본 OA 활용 능숙자 (엑셀 pivot tables , advanced formulas , etc., 파워포인트, 워드 등)\n· 영어 소통 가능자 (중상급 이상)\n· 4년제 학사 이상\n· 아시아 , 중동 , 아프리카 등 해외법인 / 해외근무 유경험자\n· 해외 출장에 결격 사유가 없는 자.",
    "req_checked": true,
    "last_seen": "2026-12-17",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55860006",
@@ -76438,7 +76439,7 @@
    "requirements": "· 담당 업무\n· 자격요건 및",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55878410",
@@ -76651,7 +76652,7 @@
    "requirements": "·  전략기획, 사업기획, 경영컨설팅 등 관련 경력 6~10년\n·  복잡하고 정형화되지 않은 문제를 논리적으로 구조화할 수 있는 분\n·  정량적 데이터를 기반으로 사업적 인사이트를 도출할 수 있는 분\n·  사업의 수익구조 및 재무적 성과에 대한 이해를 보유한 분\n·  독립적으로 가설을 수립하고 검증하여 실행방안을 제시할 수 있는 분\n·  우수한 문서 작성 및 커뮤니케이션 역량을 보유한 분",
    "req_checked": true,
    "last_seen": "2026-12-28",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55879347",
@@ -76891,7 +76892,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-24",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55880203",
@@ -77042,7 +77043,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55880579",
@@ -78102,7 +78103,7 @@
    "requirements": "· 경력 무관 (신입 지원 가능)\n· 학력무관",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55888420",
@@ -78796,7 +78797,7 @@
    "requirements": "·  4년제 학사 이상으로, 유관 경력을 5년 이상 보유하신 분\n·  관리회계 및 전사 손익관리 경력을 보유하신 분\n·  반도체/화학 제조업 분야 경력을 보유하신 분",
    "req_checked": true,
    "last_seen": "2026-12-28",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55892267",
@@ -78826,7 +78827,7 @@
    "requirements": "·  학사 이상\n·  전략기획, 경영기획, 사업기획 관련 경력 6년 이상\n·  사업계획 수립 및 경영분석 업무 경험자\n·  재무 및 회계에 대한 기본적인 이해도 보유자\n·  꼼꼼하고 책임감 있으며 원활한 커뮤니케이션이 가능한 분",
    "req_checked": true,
    "last_seen": "2026-12-28",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55892329",
@@ -79006,7 +79007,7 @@
    "requirements": "· 경력 : 신입 또는 경력 1년 미만\n· 학력 : 학사 이상(졸업예정자 포함)\n· [이런 분과 함께하고 싶어요]\n· 학사 이상 학위를 소지한 분(졸업예정자 포함)\n· MS Office 또는 구글 워크스페이스를 능숙하게 다룰 수 있는 분(참조 함수, 정렬, 필터 등)\n· 업무 내용을 꼼꼼히 기록하고 동료와 공유할 수 있는 분\n· 임직원의 개인정보 등 민감한 정보를 신중하게 다룰 수 있는 분",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55893817",
@@ -79338,7 +79339,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55895307",
@@ -80119,7 +80120,7 @@
    "requirements": "· CS/CX 도메인에 대한 이해가 있으신 분.\n· 상담을 직접 처리했거나, CS/CX팀을 운영했거나, 상담 프로세스를 설계해 본 경험이 있어 고객이 어느 지점(배송, 교환, 반품 등)에서 막히고 답답해하는지 몸으로 아시는 분\n· 챗봇 및 자동화 시나리오를 직접 구축·운영해본 분.\n· 기획에만 그치지 않고 챗봇, AI 상담봇, 혹은 상담 자동화 룰셋을 직접 손으로 세팅하고 운영해 본 경험이 있으신 분 (문제가 생기면 로그를 뒤져서라도 끝내 해결해내는 실행력)\n· 마케팅 실무 경험이 있으신 분.\n· 퍼포먼스 마케팅, 브랜드 마케팅, CRM 마케팅 중 하나 이상을 직접 기획·운영해 본 경험이 있어, 고객 획득부터 전환, 리텐션까지 이어지는 여정을 이해하고 고객사에 실행 가능한 마케팅 시나리오를 제안할 수 있는 분\n· AI를 활용해 업무를 효율화해 본 분.\n· 생성형 AI나 AI 기반 툴을 실제 업무에 적용해 반복 작업을 줄이거나 성과를 개선해 본 경험이 있고, 그 과정과 결과를 구체적으로 설명할 수 있는 분\n· 데이터로 문제를 정의하고 설명할 수 있는 분.\n· 상담·운영·고객 데이터를 보고 어디가 문제인지 짚어내고, 이를 고객사가 납득할 수 있는 리포트와 개선안으로 정리할 수 있는 분\n· 정답이 없는 문제를 파고들어 명쾌한 해법을 찾는 분.\n· 정형화되지 않은 고객사의 비즈니스 프로세스를 빠르게 파악하고, \"여기에 AI를 이렇게 적용하면 풀리겠다\"는 실질적인 솔루션을 제시할 수 있는 분",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55901143",
@@ -80721,7 +80722,7 @@
    "requirements": "· 경력 5년 이상 ~ 10년 이하\n· 대학교졸업(4년)이상\n·  IR 및 유관 경력 5년 이상 보유하신 분\n·  비즈니스 영어 커뮤니케이션이 가능하신 분\n·  공시 업무 경험이 있으신 분\n·  해외 출장에 결격 사유가 없으신 분",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55903260",
@@ -80962,7 +80963,7 @@
    "requirements": "· 경력 9년 이상 ~ 15년 이하\n· 대학교졸업(4년)이상\n· 핼스케어 또는 제약 분야 경력 우대\n· HRBP 분야 또는 유관 경력 보유자 선호\n· 커뮤니케이션 원활한 분\n· 영어 가능자",
    "req_checked": true,
    "last_seen": "2026-12-28",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55904213",
@@ -80992,7 +80993,7 @@
    "requirements": "· 4년제 대졸 이상\n· 경력 9~15년 (차/부장급)\n· HR Business Partnering 분야 또는 유관 경력 보유자 선호\n· TA 업무 경험 보유자\n· 원활한 소통 역량 보유자\n· 영어 가능자",
    "req_checked": true,
    "last_seen": "2026-12-28",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55904289",
@@ -81835,7 +81836,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55908099",
@@ -81865,7 +81866,7 @@
    "requirements": "· 경력 7년 이상\n· 대학교졸업(4년)이상\n·  병역필 또는 면제자\n·  인사 관련 업무 경력 7년~10년 이상\n·  인사기획 및 제도 개선 업무 경험자",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55908545",
@@ -82136,7 +82137,7 @@
    "requirements": "· [공통]\r\n· 4년제 학사 이상 (상경/법학/통계/심리학 또는 유관계열 전공)\r\n· 해외여행에 결격사유가 없는 사람\r\n· [경력]\r\n· 제조업 HR 경력 3년~6년\r\n· AI 활용능력 우수자 우대\r\n· [인턴]\r\n· 대인관계 및 커뮤니케이션 역량 보유\r\n· 유효한 어학성적 보유 (토익스피킹/오픽 IM1 또는 토익 700점 이상, 접수일 기준 2년 이내)\r\n· 인턴 기간(3개월) 동안 풀타임 근무가 가능하고, 정규직 전환 시 바로 근무가 가능한 사람",
    "req_checked": true,
    "last_seen": "2026-12-30",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55913692",
@@ -82347,7 +82348,7 @@
    "requirements": "· 학사 이상의 학위 필수\r\n· 관련 분야 업무 경험 5년 이상",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55915364",
@@ -83431,7 +83432,7 @@
    "requirements": "·  대학교졸업(4년)이상 (경영학 등 상경계열 우대)\n·  해당 경력 10년 이상\n·  제조 회사 출신인 분\n· [전형방법]\n· 서류전형 > 면접진행 > 최종심사 > 최종합격\n· [제출서류 및 방법]\n·  MS WORD로 작성된 경력중심의 국문이력서\n·  richard@topcareerinsight.co.kr로 제출바랍니다./탑커리어인사이트 김태경 / 010-4214-3118\n·  이력서는 지원분야_이름으로 작성 (예:기획_홍길동)\n· 📋 자격요건\n· 경력 10년 이상\n· 대학교졸업(4년)이상",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55919379",
@@ -84034,7 +84035,7 @@
    "requirements": "· 경력 무관 (신입 지원 가능)\n· 대학교졸업(4년)이상\n·  새로운 AI 기술과 산업 동향을 빠르게 학습하고 업무에 적용할 수 있는 분\n·  다양한 이해관계자의 요구를 조율하고 명확하게 커뮤니케이션할 수 있는 분",
    "req_checked": true,
    "last_seen": "2026-12-26",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55922568",
@@ -85056,7 +85057,7 @@
    "requirements": "· 신입 / 경력 4년 이하\n· 대학교졸업(4년)이상",
    "req_checked": true,
    "last_seen": "2026-12-29",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55925336",
@@ -85808,7 +85809,7 @@
    "requirements": "· 전략기획, 신사업기획, 사업개발 또는 투자 관련 경력 8~15년 내외\n· 신사업 발굴 및 사업타당성 검토 경험\n· 사업계획 수립, 재무·손익 분석 및 투자수익성 검토 역량\n· 경영진 대상 전략 보고서 작성 및 프레젠테이션 역량",
    "req_checked": true,
    "last_seen": "2026-12-28",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55934104",
@@ -86880,7 +86881,7 @@
    "requirements": "· 경력 5년 이상 ~ 12년 이하\n· 대학교졸업(4년)이상",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55936234",
@@ -86910,7 +86911,7 @@
    "requirements": null,
    "req_checked": true,
    "last_seen": "2026-12-28",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55936298",
@@ -87000,7 +87001,7 @@
    "requirements": "·  대학 4년 학사 이상(전공무관)\n·  업무 경력 5년이상(대리~과장급)\n·  인사 전반에 대한 업무 경험 필수\n·  데이터 기반 분석력 및 보고서 작성 역량\n·  원활한 커뮤니케이션 및 협업능력\n· [ 우대 ]\n·  상장사/제약 바이오 업종 경험\n· 📋 자격요건\n· 경력 5년 이상 ~ 11년 이하\n· 대학교졸업(4년)이상",
    "req_checked": true,
    "last_seen": "2026-12-31",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55936485",
@@ -87781,7 +87782,7 @@
    "requirements": "· 경력 2년 이상\n· 대학교졸업(4년)이상",
    "req_checked": true,
    "last_seen": "2026-12-28",
-   "closed": false
+   "closed": true
   },
   {
    "id": "saramin-55940041",
@@ -91667,7 +91668,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -91699,7 +91700,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -91791,7 +91792,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -91821,7 +91822,7 @@
    "initial": false,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -91851,7 +91852,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -91911,7 +91912,7 @@
    "initial": false,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -91941,7 +91942,7 @@
    "initial": false,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -91971,7 +91972,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -92001,7 +92002,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -92032,7 +92033,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -92094,7 +92095,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -92154,7 +92155,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -92184,7 +92185,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -92246,7 +92247,7 @@
    "initial": true,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -92276,7 +92277,7 @@
    "initial": false,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -92306,7 +92307,7 @@
    "initial": false,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   },
   {
@@ -92366,7 +92367,7 @@
    "initial": false,
    "requirements": null,
    "req_checked": false,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "closed": false
   }
  ]
