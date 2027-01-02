@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T11:46+09:00",
+ "updated": "2027-01-02T10:13+09:00",
  "companies": {
   "__alio__": {
    "ok": true,
    "count": 4,
-   "total_api": 382,
+   "total_api": 380,
    "matched": [
     "세종학당재단",
     "한국저작권보호원"
